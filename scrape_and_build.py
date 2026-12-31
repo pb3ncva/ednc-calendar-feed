@@ -106,9 +106,12 @@ def fetch_monthly_all_judges_criminal_html(session: requests.Session) -> str:
     soup = BeautifulSoup(r.text, "html.parser")
     fields = _extract_hidden_fields(soup)
 
-    # Postback 1: select "Monthly View" (RadioButtonList1 = M)
+    # Postback 1: select "Monthly View" (RadioButtonList1 = M). The real
+    # onclick handler targets the per-item control id (index 2 = "M"), not
+    # the bare group name -- posting the group name silently falls through
+    # to some default selection instead of actually switching views.
     data = {
-        "__EVENTTARGET": "ctl00$ContentPlaceHolder2$RadioButtonList1",
+        "__EVENTTARGET": "ctl00$ContentPlaceHolder2$RadioButtonList1$2",
         "__EVENTARGUMENT": "",
         "__LASTFOCUS": "",
         "__VIEWSTATE": fields["__VIEWSTATE"],
