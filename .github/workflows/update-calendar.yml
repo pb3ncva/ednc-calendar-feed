@@ -2,11 +2,14 @@ name: Update EDNC criminal calendar
 
 on:
   schedule:
-    # Mondays 06:45 America/New_York. GitHub Actions cron is UTC; NY is
-    # UTC-5 (EST) most of the year and UTC-4 (EDT) in summer, so two
-    # entries cover both -- only one will actually match a given week.
-    - cron: '45 11 * * 1'  # 6:45 AM EST
-    - cron: '45 10 * * 1'  # 6:45 AM EDT
+    # Daily at 6:45 AM America/New_York. GitHub Actions cron is UTC; NY is
+    # UTC-5 (EST) most of the year and UTC-4 (EDT) in summer, so two entries
+    # cover both -- only one will actually match a given day. The script
+    # itself (is_scheduled_day()) decides whether today is an actual
+    # every-other-day run or a no-op, by exact US/Eastern calendar-day
+    # parity -- not this cron schedule.
+    - cron: '45 11 * * *'  # 6:45 AM EST
+    - cron: '45 10 * * *'  # 6:45 AM EDT
   workflow_dispatch: {}
 
 permissions:
@@ -34,8 +37,8 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add ednc_criminal_calendar.ics
           if git diff --cached --quiet; then
-            echo "No changes to the calendar this week."
+            echo "No changes to the calendar this run."
           else
-            git commit -m "Weekly calendar refresh ($(date -u +%Y-%m-%d))"
+            git commit -m "Calendar refresh ($(date -u +%Y-%m-%d))"
             git push
           fi
