@@ -86,6 +86,35 @@ def esc(s: str) -> str:
     )
 
 
+def fold_line(line: str) -> str:
+    """RFC 5545 line folding: a content line must not exceed 75 octets
+    (excluding the CRLF); longer lines are split across multiple physical
+    lines, each continuation prefixed with a single leading space. Without
+    this, a long DESCRIPTION (common on big-docket entries) becomes one
+    huge unfolded line, which some calendar clients -- Outlook included --
+    will fail to parse at all, rejecting the entire file rather than just
+    that event.
+    """
+    encoded = line.encode("utf-8")
+    if len(encoded) <= 75:
+        return line
+    parts = []
+    i = 0
+    n = len(encoded)
+    first = True
+    while i < n:
+        limit = 75 if first else 74  # continuation reserves 1 octet for the leading space
+        end = min(i + limit, n)
+        # don't split a multi-byte UTF-8 character across the fold
+        while end < n and (encoded[end] & 0xC0) == 0x80:
+            end -= 1
+        chunk = encoded[i:end].decode("utf-8")
+        parts.append(chunk if first else " " + chunk)
+        i = end
+        first = False
+    return "\r\n".join(parts)
+
+
 # --------------------------------------------------------------------------
 # Scraping: replicate the browser's two postbacks (select Monthly, then
 # select "All Judges - criminal") against the ASP.NET WebForms page.
@@ -330,7 +359,9 @@ def build_ics(entries) -> str:
         ] + STATUS_PROPS[status] + ["END:VEVENT"]
 
     lines.append("END:VCALENDAR")
-    return "\n".join(lines) + "\n"
+    # RFC 5545 requires CRLF line breaks, and each content line folded per
+    # fold_line() above.
+    return "\r\n".join(fold_line(l) for l in lines) + "\r\n"
 
 
 def main():
