@@ -149,7 +149,17 @@ def extract_raw_schedule_text(page_html: str) -> str:
             "Could not find the schedule label (ctl00_ContentPlaceHolder2_lblDaily) "
             "in the court site's response -- the site's page structure may have changed."
         )
-    return label.get_text("\n")
+    # Field labels (Date and Time, Judge, Desc, Party, AUSA, ATTY) are each
+    # wrapped in their own <strong> tag, separate from the ": value" text
+    # that immediately follows -- only <br> actually marks a line break in
+    # the real rendering. get_text("\n") would insert a spurious newline
+    # between every such tag boundary (splitting "Date and Time" from
+    # ": 1/5/2027 9:30 AM"), so instead convert <br> to real newlines and
+    # concatenate everything else with no separator, which matches what a
+    # browser actually renders.
+    for br in label.find_all("br"):
+        br.replace_with("\n")
+    return label.get_text()
 
 
 # --------------------------------------------------------------------------
@@ -178,7 +188,11 @@ def parse_entries(raw_text: str):
     AUSA and the interpreter flag are optional; everything else is not.
     """
     entries = []
-    blocks = re.split(r"\n(?=Date and Time:)", raw_text)
+    # Split right before each "Date and Time:" occurrence -- there can be
+    # stray whitespace (source-HTML indentation) between the previous
+    # entry's trailing newline and the next one's label, so anchoring the
+    # split to an exact "\n" prefix misses most entries.
+    blocks = re.split(r"(?=Date and Time:)", raw_text)
     for block in blocks:
         lines = [l.strip() for l in block.splitlines() if l.strip()]
         if not lines or not lines[0].startswith("Date and Time:"):
