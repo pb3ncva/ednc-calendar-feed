@@ -1,0 +1,41 @@
+name: Update EDNC criminal calendar
+
+on:
+  schedule:
+    # Mondays 06:45 America/New_York. GitHub Actions cron is UTC; NY is
+    # UTC-5 (EST) most of the year and UTC-4 (EDT) in summer, so two
+    # entries cover both -- only one will actually match a given week.
+    - cron: '45 11 * * 1'  # 6:45 AM EST
+    - cron: '45 10 * * 1'  # 6:45 AM EDT
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Scrape court site and rebuild calendar
+        run: python scrape_and_build.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- ednc_criminal_calendar.ics; then
+            echo "No changes to the calendar this week."
+          else
+            git add ednc_criminal_calendar.ics
+            git commit -m "Weekly calendar refresh ($(date -u +%Y-%m-%d))"
+            git push
+          fi
