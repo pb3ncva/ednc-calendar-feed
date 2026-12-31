@@ -32,10 +32,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- ednc_criminal_calendar.ics; then
+          git add ednc_criminal_calendar.ics
+          if git diff --cached --quiet; then
             echo "No changes to the calendar this week."
           else
-            git add ednc_criminal_calendar.ics
             git commit -m "Weekly calendar refresh ($(date -u +%Y-%m-%d))"
             git push
           fi
