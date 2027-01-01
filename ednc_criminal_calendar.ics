@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:21951c9a-c9e0-5916-9539-183ff0eaa04d@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270105T093000
 DTEND;TZID=America/New_York:20270105T113000
 SUMMARY:Judge Flanagan: Sentencing / Revocation Superv Rls-FinalHrg
@@ -54,7 +54,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:677725bb-9dfb-5676-bd4d-15d7f1308c1d@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270105T133000
 DTEND;TZID=America/New_York:20270105T153000
 SUMMARY:Judge Flanagan: Sentencing / Revocation Superv Rls-FinalHrg
@@ -100,7 +100,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:d330b811-9c45-5e4f-82dc-24178f988654@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T093000
 DTEND;TZID=America/New_York:20270106T113000
 SUMMARY:Judge Flanagan: Sentencing / Revocation Superv Rls-FinalHrg
@@ -141,7 +141,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:e0f1c79f-14e2-51f1-9d84-be36e7134ae2@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T133000
 DTEND;TZID=America/New_York:20270106T153000
 SUMMARY:Judge Flanagan: Sentencing
@@ -174,7 +174,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:eaadd30d-1887-545f-89fe-5ce5bf3c8d65@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270107T093000
 DTEND;TZID=America/New_York:20270107T113000
 SUMMARY:Judge Flanagan: Sentencing / Revocation Superv Rls-FinalHrg
@@ -208,7 +208,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:5cec4cb8-9fd7-5614-aebb-739f5dbbe630@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270108T093000
 DTEND;TZID=America/New_York:20270108T113000
 SUMMARY:Judge Flanagan: Sentencing / Revocation Superv Rls-FinalHrg
@@ -242,15 +242,15 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:ba4a7e8b-1d20-519b-acc8-e08ae42b0a8a@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270108T133000
 DTEND;TZID=America/New_York:20270108T153000
 SUMMARY:Judge Flanagan: Sentencing / Revocation Superv Rls-FinalHrg
 LOCATION:United States Courthouse\, 413 Middle Street\, New Bern\, NC 28560
-DESCRIPTION:Case: 7:26-cr-00052-FL\nLocation: Courtroom\nDescription: Sente
- ncing\nParty: Gonzalez-Payan\, Carlos (*Interpreter Needed)\nAUSA: Devney\
- nATTY: Todd\n\nCase: 2:26-cr-00012-FL\nLocation: Courtroom\nDescription: S
- entencing\nParty: McGill\, Rudolf\nAUSA: Souza\nATTY: Crow\n\nCase: 5:26-c
+DESCRIPTION:Case: 2:26-cr-00012-FL\nLocation: Courtroom\nDescription: Sente
+ ncing\nParty: McGill\, Rudolf\nAUSA: Souza\nATTY: Crow\n\nCase: 7:26-cr-00
+ 052-FL\nLocation: Courtroom\nDescription: Sentencing\nParty: Gonzalez-Paya
+ n\, Carlos (*Interpreter Needed)\nAUSA: Devney\nATTY: Todd\n\nCase: 5:26-c
  r-00079-FL\nLocation: Courtroom\nDescription: Sentencing\nParty: Tovar-Arg
  ueta\, Saul Alberto (*Interpreter Needed)\nAUSA: James / Dixon\nATTY: Morr
  ison\n\nCase: 5:24-cr-00345-FL\nLocation: Courtroom\nDescription: Sentenci
@@ -259,12 +259,12 @@ DESCRIPTION:Case: 7:26-cr-00052-FL\nLocation: Courtroom\nDescription: Sente
  s-FinalHrg\nParty: O'Dwyer\, Patrick Christopher\nAUSA: Peaden\nATTY: Crow
  \n\nSource: EDNC Court Schedule (unofficial - subject to change\; verify w
  ith judge's case manager).
-X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 7:26-cr-00052-FL<br><b>Location:<
- /b> Courtroom<br><b>Description:</b> Sentencing<br><b>Party:</b> Gonzalez-
- Payan\, Carlos (*Interpreter Needed)<br><b>AUSA:</b> Devney<br><b>ATTY:</b
- > Todd<br><br><b>Case:</b> 2:26-cr-00012-FL<br><b>Location:</b> Courtroom<
- br><b>Description:</b> Sentencing<br><b>Party:</b> McGill\, Rudolf<br><b>A
- USA:</b> Souza<br><b>ATTY:</b> Crow<br><br><b>Case:</b> 5:26-cr-00079-FL<b
+X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 2:26-cr-00012-FL<br><b>Location:<
+ /b> Courtroom<br><b>Description:</b> Sentencing<br><b>Party:</b> McGill\, 
+ Rudolf<br><b>AUSA:</b> Souza<br><b>ATTY:</b> Crow<br><br><b>Case:</b> 7:26
+ -cr-00052-FL<br><b>Location:</b> Courtroom<br><b>Description:</b> Sentenci
+ ng<br><b>Party:</b> Gonzalez-Payan\, Carlos (*Interpreter Needed)<br><b>AU
+ SA:</b> Devney<br><b>ATTY:</b> Todd<br><br><b>Case:</b> 5:26-cr-00079-FL<b
  r><b>Location:</b> Courtroom<br><b>Description:</b> Sentencing<br><b>Party
  :</b> Tovar-Argueta\, Saul Alberto (*Interpreter Needed)<br><b>AUSA:</b> J
  ames / Dixon<br><b>ATTY:</b> Morrison<br><br><b>Case:</b> 5:24-cr-00345-FL
@@ -281,7 +281,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:c05fe68c-b970-5391-bb09-7930eb81521d@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270129T100000
 DTEND;TZID=America/New_York:20270129T120000
 SUMMARY:Judge Dever: Arraignment
@@ -309,7 +309,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:a9c0a572-a4c4-5338-ba75-f86b07d36f77@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T110000
 SUMMARY:Judge Dever: Sentencing
@@ -345,7 +345,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:7b6f35e2-4496-5521-90ac-187701dfe40b@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270107T130000
 DTEND;TZID=America/New_York:20270107T150000
 SUMMARY:Judge Dever: Sentencing
@@ -377,7 +377,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:85d42b35-1914-5f2b-89fc-306608e44735@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T110000
 SUMMARY:Judge Dever: Sentencing
@@ -413,7 +413,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:5d511e7c-80f4-5b5d-8504-ed0afeca3dfc@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270108T130000
 DTEND;TZID=America/New_York:20270108T150000
 SUMMARY:Judge Dever: Sentencing / Revocation Superv Rls-FinalHrg
@@ -421,23 +421,23 @@ LOCATION:Terry Sanford Federal Building\, 310 New Bern Ave\, Raleigh\, NC 2
  7601
 DESCRIPTION:Case: 7:25-cr-00100-D-BM\nLocation: 7th Floor - Courtroom 1\nDe
  scription: Sentencing\nParty: Caldwell\, Anthony\nAUSA: Dixon\nATTY: Finn\
- n\nCase: 4:18-cr-00080-D\nLocation: 7th Floor - Courtroom 1\nDescription: 
- Revocation Superv Rls-FinalHrg\nParty: Harrison\, Antoine\nAUSA: Fesak / C
- oleman\nATTY: Hill\, Jr. / Johnson\n\nCase: 5:17-cr-00235-D\nLocation: 7th
-  Floor - Courtroom 1\nDescription: Revocation Superv Rls-FinalHrg\nParty: 
- Rouse\, Wendell\nAUSA: Golden / James / West / DeVoe\nATTY: Greene / Johns
+ n\nCase: 5:17-cr-00235-D\nLocation: 7th Floor - Courtroom 1\nDescription: 
+ Revocation Superv Rls-FinalHrg\nParty: Rouse\, Wendell\nAUSA: Golden / Jam
+ es / West / DeVoe\nATTY: Greene / Johnson\n\nCase: 4:18-cr-00080-D\nLocati
+ on: 7th Floor - Courtroom 1\nDescription: Revocation Superv Rls-FinalHrg\n
+ Party: Harrison\, Antoine\nAUSA: Fesak / Coleman\nATTY: Hill\, Jr. / Johns
  on\n\nSource: EDNC Court Schedule (unofficial - subject to change\; verify
   with judge's case manager).
 X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 7:25-cr-00100-D-BM<br><b>Location
  :</b> 7th Floor - Courtroom 1<br><b>Description:</b> Sentencing<br><b>Part
  y:</b> Caldwell\, Anthony<br><b>AUSA:</b> Dixon<br><b>ATTY:</b> Finn<br><b
- r><b>Case:</b> 4:18-cr-00080-D<br><b>Location:</b> 7th Floor - Courtroom 1
- <br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b>Party:</b> Ha
- rrison\, Antoine<br><b>AUSA:</b> Fesak / Coleman<br><b>ATTY:</b> Hill\, Jr
- . / Johnson<br><br><b>Case:</b> 5:17-cr-00235-D<br><b>Location:</b> 7th Fl
- oor - Courtroom 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<br
- ><b>Party:</b> Rouse\, Wendell<br><b>AUSA:</b> Golden / James / West / DeV
- oe<br><b>ATTY:</b> Greene / Johnson<br><br>Source: EDNC Court Schedule (un
+ r><b>Case:</b> 5:17-cr-00235-D<br><b>Location:</b> 7th Floor - Courtroom 1
+ <br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b>Party:</b> Ro
+ use\, Wendell<br><b>AUSA:</b> Golden / James / West / DeVoe<br><b>ATTY:</b
+ > Greene / Johnson<br><br><b>Case:</b> 4:18-cr-00080-D<br><b>Location:</b>
+  7th Floor - Courtroom 1<br><b>Description:</b> Revocation Superv Rls-Fina
+ lHrg<br><b>Party:</b> Harrison\, Antoine<br><b>AUSA:</b> Fesak / Coleman<b
+ r><b>ATTY:</b> Hill\, Jr. / Johnson<br><br>Source: EDNC Court Schedule (un
  official - subject to change\; verify with judge's case manager).
 TRANSP:OPAQUE
 X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
@@ -445,7 +445,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:5c9b7783-daef-5887-abcd-e46968d149a9@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270111T130000
 DTEND;TZID=America/New_York:20270111T150000
 SUMMARY:Judge Dever: Revocation Superv Rls-FinalHrg
@@ -484,7 +484,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:f4bd48d2-32bb-5daa-8207-fb6c3c329759@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270118T090000
 DTEND;TZID=America/New_York:20270118T110000
 SUMMARY:Judge Dever: Arraignment / Sentencing / Revocation Superv Rls-Final
@@ -506,15 +506,15 @@ DESCRIPTION:Case: 4:26-cr-00019-D-RJ\nLocation: 7th Floor - Courtroom 1\nDe
  mes Malcolm-Jamal\nAUSA: Rubin\nATTY: Dominguez\n\nCase: 7:25-cr-00119-D-R
  N\nLocation: 7th Floor - Courtroom 1\nDescription: Arraignment\nParty: Eva
  ns\, Matthew Walter\nAUSA: Cyrus / James / Lemmon\nATTY: Bell\n\nCase: 5:2
- 3-cr-00134-D-BM\nLocation: 7th Floor - Courtroom 1\nDescription: Sentencin
- g\nParty: Leach\, Jullian\nAUSA: James / Fesak / Dodson / Dixon\nATTY: Wal
- ker\n\nCase: 7:25-cr-00021-D-RJ\nLocation: 7th Floor - Courtroom 1\nDescri
- ption: Sentencing\nParty: Rush\, Dyron\nAUSA: Lemons - DO NOT USE - AUSA A
- CCOUNT / Gerarde / Zaytoun\nATTY: Wilson\n\nCase: 5:24-cr-00044-D-RN\nLoca
- tion: 7th Floor - Courtroom 1\nDescription: Sentencing\nParty: Hall\, Anto
- nio\nAUSA: Fesak / James / Lemmon / Van Trigt\nATTY: Smith\n\nCase: 5:25-c
- r-00248-D-RN\nLocation: 7th Floor - Courtroom 1\nDescription: Sentencing\n
- Party: Hampton\, Keisha\nAUSA: Ward\nATTY: Dominguez\n\nCase: 5:24-cr-0031
+ 4-cr-00044-D-RN\nLocation: 7th Floor - Courtroom 1\nDescription: Sentencin
+ g\nParty: Hall\, Antonio\nAUSA: Fesak / James / Lemmon / Van Trigt\nATTY: 
+ Smith\n\nCase: 5:25-cr-00248-D-RN\nLocation: 7th Floor - Courtroom 1\nDesc
+ ription: Sentencing\nParty: Hampton\, Keisha\nAUSA: Ward\nATTY: Dominguez\
+ n\nCase: 5:23-cr-00134-D-BM\nLocation: 7th Floor - Courtroom 1\nDescriptio
+ n: Sentencing\nParty: Leach\, Jullian\nAUSA: James / Fesak / Dodson / Dixo
+ n\nATTY: Walker\n\nCase: 7:25-cr-00021-D-RJ\nLocation: 7th Floor - Courtro
+ om 1\nDescription: Sentencing\nParty: Rush\, Dyron\nAUSA: Lemons - DO NOT 
+ USE - AUSA ACCOUNT / Gerarde / Zaytoun\nATTY: Wilson\n\nCase: 5:24-cr-0031
  8-D-RN\nLocation: 7th Floor - Courtroom 1\nDescription: Sentencing\nParty:
   Coleman\, Juan Amante\nAUSA: Kelly / Blondel / Harding\nATTY: Gray / Parr
  ott -AFPD\n\nCase: 5:26-cr-00180-D\nLocation: 7th Floor - Courtroom 1\nDes
@@ -532,11 +532,11 @@ DESCRIPTION:Case: 4:26-cr-00019-D-RJ\nLocation: 7th Floor - Courtroom 1\nDe
  aulk\, Dartez Omar\nAUSA: Blondel / Foxx\nATTY: Moore / Gray\n\nCase: 7:26
  -cr-00011-D-KS\nLocation: 7th Floor - Courtroom 1\nDescription: Sentencing
  \nParty: Green\, Shannon Theodore\nAUSA: Dodson / Blondel\nATTY: Godwin / 
- Driscoll\n\nCase: 7:13-cr-00006-D\nLocation: 7th Floor - Courtroom 1\nDesc
- ription: Revocation Superv Rls-FinalHrg\nParty: Muldrow\, Avery\nAUSA: Kin
- g / Anderson\nATTY: Herring / Waters--DO NOT USE / Johnson\n\nCase: 5:20-c
- r-00498-D\nLocation: 7th Floor - Courtroom 1\nDescription: Revocation Supe
- rv Rls-FinalHrg\nParty: Cannady\, Eric\nAUSA: Haughton\nATTY: Wicclair / J
+ Driscoll\n\nCase: 5:20-cr-00498-D\nLocation: 7th Floor - Courtroom 1\nDesc
+ ription: Revocation Superv Rls-FinalHrg\nParty: Cannady\, Eric\nAUSA: Haug
+ hton\nATTY: Wicclair / Johnson\n\nCase: 7:13-cr-00006-D\nLocation: 7th Flo
+ or - Courtroom 1\nDescription: Revocation Superv Rls-FinalHrg\nParty: Muld
+ row\, Avery\nAUSA: King / Anderson\nATTY: Herring / Waters--DO NOT USE / J
  ohnson\n\nCase: 5:04-cr-00338-D\nLocation: 7th Floor - Courtroom 1\nDescri
  ption: Revocation Superv Rls-FinalHrg\nParty: Sanders\, Jeffrey Alexander\
  nAUSA: Champaign\nATTY: Alspaugh / Johnson\n\nCase: 5:13-cr-00185-D\nLocat
@@ -580,19 +580,19 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 4:26-cr-00019-D-RJ<br><b>Location
  <br><b>ATTY:</b> Dominguez<br><br><b>Case:</b> 7:25-cr-00119-D-RN<br><b>Lo
  cation:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Arraignment<br>
  <b>Party:</b> Evans\, Matthew Walter<br><b>AUSA:</b> Cyrus / James / Lemmo
- n<br><b>ATTY:</b> Bell<br><br><b>Case:</b> 5:23-cr-00134-D-BM<br><b>Locati
+ n<br><b>ATTY:</b> Bell<br><br><b>Case:</b> 5:24-cr-00044-D-RN<br><b>Locati
  on:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Sentencing<br><b>Pa
- rty:</b> Leach\, Jullian<br><b>AUSA:</b> James / Fesak / Dodson / Dixon<br
- ><b>ATTY:</b> Walker<br><br><b>Case:</b> 7:25-cr-00021-D-RJ<br><b>Location
- :</b> 7th Floor - Courtroom 1<br><b>Description:</b> Sentencing<br><b>Part
- y:</b> Rush\, Dyron<br><b>AUSA:</b> Lemons - DO NOT USE - AUSA ACCOUNT / G
- erarde / Zaytoun<br><b>ATTY:</b> Wilson<br><br><b>Case:</b> 5:24-cr-00044-
- D-RN<br><b>Location:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Se
- ntencing<br><b>Party:</b> Hall\, Antonio<br><b>AUSA:</b> Fesak / James / L
- emmon / Van Trigt<br><b>ATTY:</b> Smith<br><br><b>Case:</b> 5:25-cr-00248-
- D-RN<br><b>Location:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Se
- ntencing<br><b>Party:</b> Hampton\, Keisha<br><b>AUSA:</b> Ward<br><b>ATTY
- :</b> Dominguez<br><br><b>Case:</b> 5:24-cr-00318-D-RN<br><b>Location:</b>
+ rty:</b> Hall\, Antonio<br><b>AUSA:</b> Fesak / James / Lemmon / Van Trigt
+ <br><b>ATTY:</b> Smith<br><br><b>Case:</b> 5:25-cr-00248-D-RN<br><b>Locati
+ on:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Sentencing<br><b>Pa
+ rty:</b> Hampton\, Keisha<br><b>AUSA:</b> Ward<br><b>ATTY:</b> Dominguez<b
+ r><br><b>Case:</b> 5:23-cr-00134-D-BM<br><b>Location:</b> 7th Floor - Cour
+ troom 1<br><b>Description:</b> Sentencing<br><b>Party:</b> Leach\, Jullian
+ <br><b>AUSA:</b> James / Fesak / Dodson / Dixon<br><b>ATTY:</b> Walker<br>
+ <br><b>Case:</b> 7:25-cr-00021-D-RJ<br><b>Location:</b> 7th Floor - Courtr
+ oom 1<br><b>Description:</b> Sentencing<br><b>Party:</b> Rush\, Dyron<br><
+ b>AUSA:</b> Lemons - DO NOT USE - AUSA ACCOUNT / Gerarde / Zaytoun<br><b>A
+ TTY:</b> Wilson<br><br><b>Case:</b> 5:24-cr-00318-D-RN<br><b>Location:</b>
   7th Floor - Courtroom 1<br><b>Description:</b> Sentencing<br><b>Party:</b
  > Coleman\, Juan Amante<br><b>AUSA:</b> Kelly / Blondel / Harding<br><b>AT
  TY:</b> Gray / Parrott -AFPD<br><br><b>Case:</b> 5:26-cr-00180-D<br><b>Loc
@@ -615,14 +615,14 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 4:26-cr-00019-D-RJ<br><b>Location
  > Blondel / Foxx<br><b>ATTY:</b> Moore / Gray<br><br><b>Case:</b> 7:26-cr-
  00011-D-KS<br><b>Location:</b> 7th Floor - Courtroom 1<br><b>Description:<
  /b> Sentencing<br><b>Party:</b> Green\, Shannon Theodore<br><b>AUSA:</b> D
- odson / Blondel<br><b>ATTY:</b> Godwin / Driscoll<br><br><b>Case:</b> 7:13
- -cr-00006-D<br><b>Location:</b> 7th Floor - Courtroom 1<br><b>Description:
- </b> Revocation Superv Rls-FinalHrg<br><b>Party:</b> Muldrow\, Avery<br><b
- >AUSA:</b> King / Anderson<br><b>ATTY:</b> Herring / Waters--DO NOT USE / 
- Johnson<br><br><b>Case:</b> 5:20-cr-00498-D<br><b>Location:</b> 7th Floor 
- - Courtroom 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b>
- Party:</b> Cannady\, Eric<br><b>AUSA:</b> Haughton<br><b>ATTY:</b> Wicclai
- r / Johnson<br><br><b>Case:</b> 5:04-cr-00338-D<br><b>Location:</b> 7th Fl
+ odson / Blondel<br><b>ATTY:</b> Godwin / Driscoll<br><br><b>Case:</b> 5:20
+ -cr-00498-D<br><b>Location:</b> 7th Floor - Courtroom 1<br><b>Description:
+ </b> Revocation Superv Rls-FinalHrg<br><b>Party:</b> Cannady\, Eric<br><b>
+ AUSA:</b> Haughton<br><b>ATTY:</b> Wicclair / Johnson<br><br><b>Case:</b> 
+ 7:13-cr-00006-D<br><b>Location:</b> 7th Floor - Courtroom 1<br><b>Descript
+ ion:</b> Revocation Superv Rls-FinalHrg<br><b>Party:</b> Muldrow\, Avery<b
+ r><b>AUSA:</b> King / Anderson<br><b>ATTY:</b> Herring / Waters--DO NOT US
+ E / Johnson<br><br><b>Case:</b> 5:04-cr-00338-D<br><b>Location:</b> 7th Fl
  oor - Courtroom 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<br
  ><b>Party:</b> Sanders\, Jeffrey Alexander<br><b>AUSA:</b> Champaign<br><b
  >ATTY:</b> Alspaugh / Johnson<br><br><b>Case:</b> 5:13-cr-00185-D<br><b>Lo
@@ -656,7 +656,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:a8bd3ed6-0c03-53d6-a596-29d2b822db01@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270119T090000
 DTEND;TZID=America/New_York:20270119T110000
 SUMMARY:Judge Dever: Arraignment / Sentencing
@@ -736,7 +736,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:c2b50133-dab5-5f38-8051-99e062db6223@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270125T090000
 DTEND;TZID=America/New_York:20270125T110000
 SUMMARY:Judge Dever: Arraignment / Sentencing / Revocation Superv Rls-Final
@@ -757,36 +757,36 @@ DESCRIPTION:Case: 5:26-cr-00080-D-RN\nLocation: 7th Floor - Courtroom 1\nDe
  n: 7th Floor - Courtroom 1\nDescription: Arraignment\nParty: Whitfield\, P
  reante Montrell\nAUSA: Hinderliter\nATTY: Polk\n\nCase: 7:26-cr-00076-D-RN
  \nLocation: 7th Floor - Courtroom 1\nDescription: Arraignment\nParty: Jack
- son\, Jennifer Robin\nAUSA: Ontjes\nATTY: Pereira\n\nCase: 5:26-cr-00146-D
- -RJ\nLocation: 7th Floor - Courtroom 1\nDescription: Sentencing\nParty: Fl
- eming\, Jonathan\nAUSA: Beraka\nATTY: Saunders - FPD\n\nCase: 5:23-cr-0013
- 3-D-RJ\nLocation: 7th Floor - Courtroom 1\nDescription: Sentencing\nParty:
-  Lopez-Gomez\, Roberto (*Interpreter Needed)\nAUSA: Petracca / Warlick / L
- emmon\nATTY: Guirguis / McGregor / Waters\n\nCase: 5:26-cr-00202-D\nLocati
+ son\, Jennifer Robin\nAUSA: Ontjes\nATTY: Pereira\n\nCase: 5:23-cr-00133-D
+ -RJ\nLocation: 7th Floor - Courtroom 1\nDescription: Sentencing\nParty: Lo
+ pez-Gomez\, Roberto (*Interpreter Needed)\nAUSA: Petracca / Warlick / Lemm
+ on\nATTY: Guirguis / McGregor / Waters\n\nCase: 5:26-cr-00146-D-RJ\nLocati
+ on: 7th Floor - Courtroom 1\nDescription: Sentencing\nParty: Fleming\, Jon
+ athan\nAUSA: Beraka\nATTY: Saunders - FPD\n\nCase: 5:26-cr-00202-D\nLocati
  on: 7th Floor - Courtroom 1\nDescription: Sentencing\nParty: Crowder\, Tam
  my\nAUSA: Van Trigt\nATTY: Webb\n\nCase: 5:25-cr-00038-D-BM\nLocation: 7th
   Floor - Courtroom 1\nDescription: Sentencing\nParty: Flores\, Victor Albi
  no\nAUSA: King / James / Cyrus\nATTY: Waters / Guirguis / McGregor\n\nCase
  : 5:24-cr-00155-D-RN\nLocation: 7th Floor - Courtroom 1\nDescription: Sent
  encing\nParty: Cardona-Ramirez\, Delmer Andres (*Interpreter Needed)\nAUSA
- : Van Trigt\nATTY: Waters / Guirguis / McGregor\n\nCase: 7:26-cr-00016-D-K
+ : Van Trigt\nATTY: Waters / Guirguis / McGregor\n\nCase: 5:26-cr-00012-D-K
+ S\nLocation: 7th Floor - Courtroom 1\nDescription: Sentencing\nParty: Wood
+ s\, Jordan Antonio\nAUSA: Kelly\nATTY: Vavonese\n\nCase: 7:26-cr-00016-D-K
  S\nLocation: 7th Floor - Courtroom 1\nDescription: Sentencing\nParty: Garc
  ia-Avila\, Sergio Antonio (*Interpreter Needed)\nAUSA: King / Dixon / Jame
- s\nATTY: Hosford\n\nCase: 5:26-cr-00012-D-KS\nLocation: 7th Floor - Courtr
- oom 1\nDescription: Sentencing\nParty: Woods\, Jordan Antonio\nAUSA: Kelly
- \nATTY: Vavonese\n\nCase: 7:24-cr-00098-D-BM\nLocation: 7th Floor - Courtr
+ s\nATTY: Hosford\n\nCase: 7:24-cr-00098-D-BM\nLocation: 7th Floor - Courtr
  oom 1\nDescription: Sentencing\nParty: Johnson\, Maurice Lamar\nAUSA: Van 
- Trigt / Cassidy\nATTY: Hosford\n\nCase: 5:14-cr-00234-D\nLocation: 7th Flo
- or - Courtroom 1\nDescription: Revocation Superv Rls-FinalHrg\nParty: Lope
- z-Gomez\, Roberto (*Interpreter Needed)\nAUSA: Warlick\nATTY: Zeszotarski 
- / Guirguis / McGregor / Waters\n\nCase: 5:15-cr-00261-D\nLocation: 7th Flo
+ Trigt / Cassidy\nATTY: Hosford\n\nCase: 5:15-cr-00261-D\nLocation: 7th Flo
  or - Courtroom 1\nDescription: Revocation Superv Rls-FinalHrg\nParty: Thom
  as\, Lancaster\nAUSA: Wood / Gray / May-Parker / Champaign\nATTY: Roberts 
- / Johnson\n\nCase: 7:19-cr-00009-D\nLocation: 7th Floor - Courtroom 1\nDes
- cription: Revocation Superv Rls-FinalHrg\nParty: Williams\, Antonio\nAUSA:
-  Fesak / Wilson / King\nATTY: Ross / Johnson\n\nCase: 7:20-cr-00202-D\nLoc
- ation: 7th Floor - Courtroom 1\nDescription: Revocation Superv Rls-FinalHr
- g\nParty: Cox\, Corrie\nAUSA: Champaign\nATTY: Wentz / Davison\n\nCase: 7:
+ / Johnson\n\nCase: 5:14-cr-00234-D\nLocation: 7th Floor - Courtroom 1\nDes
+ cription: Revocation Superv Rls-FinalHrg\nParty: Lopez-Gomez\, Roberto (*I
+ nterpreter Needed)\nAUSA: Warlick\nATTY: Zeszotarski / Guirguis / McGregor
+  / Waters\n\nCase: 7:20-cr-00202-D\nLocation: 7th Floor - Courtroom 1\nDes
+ cription: Revocation Superv Rls-FinalHrg\nParty: Cox\, Corrie\nAUSA: Champ
+ aign\nATTY: Wentz / Davison\n\nCase: 7:19-cr-00009-D\nLocation: 7th Floor 
+ - Courtroom 1\nDescription: Revocation Superv Rls-FinalHrg\nParty: William
+ s\, Antonio\nAUSA: Fesak / Wilson / King\nATTY: Ross / Johnson\n\nCase: 7:
  17-cr-00020-D\nLocation: 7th Floor - Courtroom 1\nDescription: Revocation 
  Superv Rls-FinalHrg\nParty: Miller\, Russell Earl\nAUSA: Fritz\nATTY: Went
  z\n\nCase: 7:22-cr-00108-D\nLocation: 7th Floor - Courtroom 1\nDescription
@@ -822,13 +822,13 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-cr-00080-D-RN<br><b>Location
  iter<br><b>ATTY:</b> Polk<br><br><b>Case:</b> 7:26-cr-00076-D-RN<br><b>Loc
  ation:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Arraignment<br><
  b>Party:</b> Jackson\, Jennifer Robin<br><b>AUSA:</b> Ontjes<br><b>ATTY:</
- b> Pereira<br><br><b>Case:</b> 5:26-cr-00146-D-RJ<br><b>Location:</b> 7th 
- Floor - Courtroom 1<br><b>Description:</b> Sentencing<br><b>Party:</b> Fle
- ming\, Jonathan<br><b>AUSA:</b> Beraka<br><b>ATTY:</b> Saunders - FPD<br><
- br><b>Case:</b> 5:23-cr-00133-D-RJ<br><b>Location:</b> 7th Floor - Courtro
- om 1<br><b>Description:</b> Sentencing<br><b>Party:</b> Lopez-Gomez\, Robe
- rto (*Interpreter Needed)<br><b>AUSA:</b> Petracca / Warlick / Lemmon<br><
- b>ATTY:</b> Guirguis / McGregor / Waters<br><br><b>Case:</b> 5:26-cr-00202
+ b> Pereira<br><br><b>Case:</b> 5:23-cr-00133-D-RJ<br><b>Location:</b> 7th 
+ Floor - Courtroom 1<br><b>Description:</b> Sentencing<br><b>Party:</b> Lop
+ ez-Gomez\, Roberto (*Interpreter Needed)<br><b>AUSA:</b> Petracca / Warlic
+ k / Lemmon<br><b>ATTY:</b> Guirguis / McGregor / Waters<br><br><b>Case:</b
+ > 5:26-cr-00146-D-RJ<br><b>Location:</b> 7th Floor - Courtroom 1<br><b>Des
+ cription:</b> Sentencing<br><b>Party:</b> Fleming\, Jonathan<br><b>AUSA:</
+ b> Beraka<br><b>ATTY:</b> Saunders - FPD<br><br><b>Case:</b> 5:26-cr-00202
  -D<br><b>Location:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Sent
  encing<br><b>Party:</b> Crowder\, Tammy<br><b>AUSA:</b> Van Trigt<br><b>AT
  TY:</b> Webb<br><br><b>Case:</b> 5:25-cr-00038-D-BM<br><b>Location:</b> 7t
@@ -838,29 +838,29 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-cr-00080-D-RN<br><b>Location
  >Location:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Sentencing<b
  r><b>Party:</b> Cardona-Ramirez\, Delmer Andres (*Interpreter Needed)<br><
  b>AUSA:</b> Van Trigt<br><b>ATTY:</b> Waters / Guirguis / McGregor<br><br>
- <b>Case:</b> 7:26-cr-00016-D-KS<br><b>Location:</b> 7th Floor - Courtroom 
- 1<br><b>Description:</b> Sentencing<br><b>Party:</b> Garcia-Avila\, Sergio
-  Antonio (*Interpreter Needed)<br><b>AUSA:</b> King / Dixon / James<br><b>
- ATTY:</b> Hosford<br><br><b>Case:</b> 5:26-cr-00012-D-KS<br><b>Location:</
- b> 7th Floor - Courtroom 1<br><b>Description:</b> Sentencing<br><b>Party:<
- /b> Woods\, Jordan Antonio<br><b>AUSA:</b> Kelly<br><b>ATTY:</b> Vavonese<
+ <b>Case:</b> 5:26-cr-00012-D-KS<br><b>Location:</b> 7th Floor - Courtroom 
+ 1<br><b>Description:</b> Sentencing<br><b>Party:</b> Woods\, Jordan Antoni
+ o<br><b>AUSA:</b> Kelly<br><b>ATTY:</b> Vavonese<br><br><b>Case:</b> 7:26-
+ cr-00016-D-KS<br><b>Location:</b> 7th Floor - Courtroom 1<br><b>Descriptio
+ n:</b> Sentencing<br><b>Party:</b> Garcia-Avila\, Sergio Antonio (*Interpr
+ eter Needed)<br><b>AUSA:</b> King / Dixon / James<br><b>ATTY:</b> Hosford<
  br><br><b>Case:</b> 7:24-cr-00098-D-BM<br><b>Location:</b> 7th Floor - Cou
  rtroom 1<br><b>Description:</b> Sentencing<br><b>Party:</b> Johnson\, Maur
  ice Lamar<br><b>AUSA:</b> Van Trigt / Cassidy<br><b>ATTY:</b> Hosford<br><
- br><b>Case:</b> 5:14-cr-00234-D<br><b>Location:</b> 7th Floor - Courtroom 
- 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b>Party:</b> L
- opez-Gomez\, Roberto (*Interpreter Needed)<br><b>AUSA:</b> Warlick<br><b>A
- TTY:</b> Zeszotarski / Guirguis / McGregor / Waters<br><br><b>Case:</b> 5:
- 15-cr-00261-D<br><b>Location:</b> 7th Floor - Courtroom 1<br><b>Descriptio
- n:</b> Revocation Superv Rls-FinalHrg<br><b>Party:</b> Thomas\, Lancaster<
- br><b>AUSA:</b> Wood / Gray / May-Parker / Champaign<br><b>ATTY:</b> Rober
- ts / Johnson<br><br><b>Case:</b> 7:19-cr-00009-D<br><b>Location:</b> 7th F
+ br><b>Case:</b> 5:15-cr-00261-D<br><b>Location:</b> 7th Floor - Courtroom 
+ 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b>Party:</b> T
+ homas\, Lancaster<br><b>AUSA:</b> Wood / Gray / May-Parker / Champaign<br>
+ <b>ATTY:</b> Roberts / Johnson<br><br><b>Case:</b> 5:14-cr-00234-D<br><b>L
+ ocation:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Revocation Sup
+ erv Rls-FinalHrg<br><b>Party:</b> Lopez-Gomez\, Roberto (*Interpreter Need
+ ed)<br><b>AUSA:</b> Warlick<br><b>ATTY:</b> Zeszotarski / Guirguis / McGre
+ gor / Waters<br><br><b>Case:</b> 7:20-cr-00202-D<br><b>Location:</b> 7th F
+ loor - Courtroom 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<b
+ r><b>Party:</b> Cox\, Corrie<br><b>AUSA:</b> Champaign<br><b>ATTY:</b> Wen
+ tz / Davison<br><br><b>Case:</b> 7:19-cr-00009-D<br><b>Location:</b> 7th F
  loor - Courtroom 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<b
  r><b>Party:</b> Williams\, Antonio<br><b>AUSA:</b> Fesak / Wilson / King<b
- r><b>ATTY:</b> Ross / Johnson<br><br><b>Case:</b> 7:20-cr-00202-D<br><b>Lo
- cation:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Revocation Supe
- rv Rls-FinalHrg<br><b>Party:</b> Cox\, Corrie<br><b>AUSA:</b> Champaign<br
- ><b>ATTY:</b> Wentz / Davison<br><br><b>Case:</b> 7:17-cr-00020-D<br><b>Lo
+ r><b>ATTY:</b> Ross / Johnson<br><br><b>Case:</b> 7:17-cr-00020-D<br><b>Lo
  cation:</b> 7th Floor - Courtroom 1<br><b>Description:</b> Revocation Supe
  rv Rls-FinalHrg<br><b>Party:</b> Miller\, Russell Earl<br><b>AUSA:</b> Fri
  tz<br><b>ATTY:</b> Wentz<br><br><b>Case:</b> 7:22-cr-00108-D<br><b>Locatio
@@ -885,7 +885,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:a2d1b4d4-398c-5189-b82f-d2474480bfd5@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270125T100000
 DTEND;TZID=America/New_York:20270125T120000
 SUMMARY:Judge Dever: Jury Selection
@@ -906,7 +906,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:67e6b3a1-7758-5935-9e30-a54733083bf7@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270125T100000
 DTEND;TZID=America/New_York:20270125T120000
 SUMMARY:Judge Swank: Jury Trial
@@ -927,7 +927,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:021ccae8-5232-565d-be9b-517cbfed949d@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T120000
 SUMMARY:Judge Swank: Bond Hearing
@@ -947,7 +947,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:ca3a8e4f-d0c9-5305-9cf8-4373f7b31eb0@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T080000
 DTEND;TZID=America/New_York:20270106T100000
 SUMMARY:Judge Swank: Arraignment / Initial Appearance / Motion Hearing / Pr
@@ -955,397 +955,398 @@ SUMMARY:Judge Swank: Arraignment / Initial Appearance / Motion Hearing / Pr
  ference
 LOCATION:United States Courthouse\, 301 Green Street\, Fayetteville\, NC 28
  302
-DESCRIPTION:Case: 5:26-mj-01754-KS\nLocation: Courtroom\nDescription: Arrai
- gnment\nParty: Williams\, Bobby\nAUSA: Devney / Duarte\nATTY: Crosby\n\nCa
- se: 5:26-mj-02426-KS\nLocation: Courtroom\nDescription: Arraignment\nParty
- : Marquez\, Jesse\nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5
- :26-mj-02587-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Wri
- ght\, Giovanni\nAUSA: Howard / Peterson / Emmi\n\nCase: 5:26-mj-02467-KS\n
- Location: Courtroom\nDescription: Arraignment\nParty: Santana\, Jeremy\nAU
- SA: Howard / Emmi / Peterson\n\nCase: 5:26-mj-02357-KS\nLocation: Courtroo
- m\nDescription: Arraignment\nParty: Barrera Aquino\, Edwin\nAUSA: Emmi / H
- oward / Peterson\nATTY: Dualan\n\nCase: 5:26-mj-02669-KS\nLocation: Courtr
- oom\nDescription: Arraignment\nParty: Stewart\, Devon A.\nAUSA: Emmi / How
- ard / Peterson\nATTY: Murray\n\nCase: 5:26-mj-02350-KS\nLocation: Courtroo
- m\nDescription: Arraignment\nParty: Lewis\, Barbara A.\nAUSA: Emmi / Howar
- d / Peterson\nATTY: McDonald\n\nCase: 5:26-mj-02471-KS\nLocation: Courtroo
- m\nDescription: Arraignment\nParty: Britt\, Blake A.\nAUSA: Emmi / Howard 
- / Peterson\nATTY: Bullard\n\nCase: 5:26-mj-02184-KS\nLocation: Courtroom\n
- Description: Arraignment\nParty: Diaz\, Andy A.\nAUSA: Peterson / Howard /
-  Emmi\nATTY: Courie\n\nCase: 5:26-mj-02022-KS\nLocation: Courtroom\nDescri
- ption: Arraignment\nParty: Flores\, Nicolas A.\nAUSA: Devney / Howard / Du
- arte\nATTY: Murray\n\nCase: 5:26-mj-02469-KS\nLocation: Courtroom\nDescrip
- tion: Arraignment\nParty: Gonzalez\, Bryan A.\nAUSA: Emmi / Howard / Peter
- son\nATTY: Bullard\n\nCase: 5:26-mj-02361-KS\nLocation: Courtroom\nDescrip
- tion: Arraignment\nParty: Sesay\, Kalil A.\nAUSA: Emmi / Howard / Peterson
- \nATTY: Murray\n\nCase: 5:26-mj-01938-KS\nLocation: Courtroom\nDescription
- : Arraignment\nParty: Mosley\, Aman A.\nAUSA: Devney / Duarte\nATTY: Duala
- n\n\nCase: 5:26-mj-02686-KS\nLocation: Courtroom\nDescription: Arraignment
- \nParty: Spencer\, Christian A.\nAUSA: Howard / Peterson / Emmi\n\nCase: 5
- :26-mj-02758-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: And
- rews\, Kimberly A.\nAUSA: Emmi / Howard / Peterson\nATTY: Dualan\n\nCase: 
+DESCRIPTION:Case: 5:26-mj-02357-KS\nLocation: Courtroom\nDescription: Arrai
+ gnment\nParty: Barrera Aquino\, Edwin\nAUSA: Emmi / Howard / Peterson\nATT
+ Y: Dualan\n\nCase: 5:26-mj-02467-KS\nLocation: Courtroom\nDescription: Arr
+ aignment\nParty: Santana\, Jeremy\nAUSA: Howard / Emmi / Peterson\n\nCase:
+  5:26-mj-02587-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: W
+ right\, Giovanni\nAUSA: Howard / Peterson / Emmi\n\nCase: 5:26-mj-01754-KS
+ \nLocation: Courtroom\nDescription: Arraignment\nParty: Williams\, Bobby\n
+ AUSA: Devney / Duarte\nATTY: Crosby\n\nCase: 5:26-mj-02426-KS\nLocation: C
+ ourtroom\nDescription: Arraignment\nParty: Marquez\, Jesse\nAUSA: Emmi / H
+ oward / Peterson\nATTY: Courie\n\nCase: 5:26-mj-02184-KS\nLocation: Courtr
+ oom\nDescription: Arraignment\nParty: Diaz\, Andy A.\nAUSA: Peterson / How
+ ard / Emmi\nATTY: Courie\n\nCase: 5:26-mj-02669-KS\nLocation: Courtroom\nD
+ escription: Arraignment\nParty: Stewart\, Devon A.\nAUSA: Emmi / Howard / 
+ Peterson\nATTY: Murray\n\nCase: 5:26-mj-02022-KS\nLocation: Courtroom\nDes
+ cription: Arraignment\nParty: Flores\, Nicolas A.\nAUSA: Devney / Howard /
+  Duarte\nATTY: Murray\n\nCase: 5:26-mj-02361-KS\nLocation: Courtroom\nDesc
+ ription: Arraignment\nParty: Sesay\, Kalil A.\nAUSA: Emmi / Howard / Peter
+ son\nATTY: Murray\n\nCase: 5:26-mj-02469-KS\nLocation: Courtroom\nDescript
+ ion: Arraignment\nParty: Gonzalez\, Bryan A.\nAUSA: Emmi / Howard / Peters
+ on\nATTY: Bullard\n\nCase: 5:26-mj-01938-KS\nLocation: Courtroom\nDescript
+ ion: Arraignment\nParty: Mosley\, Aman A.\nAUSA: Devney / Duarte\nATTY: Du
+ alan\n\nCase: 5:26-mj-02350-KS\nLocation: Courtroom\nDescription: Arraignm
+ ent\nParty: Lewis\, Barbara A.\nAUSA: Emmi / Howard / Peterson\nATTY: McDo
+ nald\n\nCase: 5:26-mj-02758-KS\nLocation: Courtroom\nDescription: Arraignm
+ ent\nParty: Andrews\, Kimberly A.\nAUSA: Emmi / Howard / Peterson\nATTY: D
+ ualan\n\nCase: 5:26-mj-02686-KS\nLocation: Courtroom\nDescription: Arraign
+ ment\nParty: Spencer\, Christian A.\nAUSA: Howard / Peterson / Emmi\n\nCas
+ e: 5:26-mj-02471-KS\nLocation: Courtroom\nDescription: Arraignment\nParty:
+  Britt\, Blake A.\nAUSA: Emmi / Howard / Peterson\nATTY: Bullard\n\nCase: 
  5:26-mj-01569-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Jo
  hnson\, Gaven B.\nAUSA: Devney / Howard / Duarte\nATTY: Courie\n\nCase: 5:
- 26-mj-02007-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Enso
- r\, Kevin C.\nAUSA: Duarte / Howard / Devney\nATTY: Murray\n\nCase: 5:26-m
+ 26-mj-02183-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Hunn
+ \, Jaleel C.\nAUSA: Peterson / Howard / Emmi\nATTY: Courie\n\nCase: 5:26-m
  j-02179-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Wallace\
  , John C.\nAUSA: Peterson / Howard / Emmi\nATTY: Courie\n\nCase: 5:26-mj-0
- 2183-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Hunn\, Jale
- el C.\nAUSA: Peterson / Howard / Emmi\nATTY: Courie\n\nCase: 5:26-mj-02013
- -KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Ritter\, Cory C
- .\nAUSA: Devney / Howard / Duarte\nATTY: Courie\n\nCase: 5:26-mj-01584-KS\
- nLocation: Courtroom\nDescription: Arraignment\nParty: Victor\, Marcus D.\
- nAUSA: Duarte\nATTY: Crosby\n\nCase: 5:26-mj-01937-KS\nLocation: Courtroom
- \nDescription: Arraignment\nParty: Matheis\, Michael D.\nAUSA: Devney / Du
- arte\nATTY: Bullard\n\nCase: 5:26-mj-01750-KS\nLocation: Courtroom\nDescri
- ption: Arraignment\nParty: Jones\, Monerville D.\nAUSA: Devney / Duarte\nA
- TTY: McDonald\n\nCase: 5:25-mj-02427-KS\nLocation: Courtroom\nDescription:
-  Arraignment\nParty: Jones\, Shelton D.\nAUSA: Duarte / Howard\nATTY: Cour
- ie\n\nCase: 5:26-mj-01608-KS\nLocation: Courtroom\nDescription: Arraignmen
- t\nParty: McDonald\, Jerry D.\nAUSA: Devney / Duarte\nATTY: Courie\n\nCase
- : 5:26-mj-01319-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: 
- Castro\, Victor Daniel\nAUSA: Devney\nATTY: McDonald\n\nCase: 5:26-mj-0217
- 6-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Hernandez\, Je
- sse Daniel\nAUSA: Peterson / Howard / Emmi\nATTY: Courie\n\nCase: 5:26-mj-
- 02006-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Dudley\, A
- nthony Demetrius\nAUSA: Duarte / Howard / Devney\nATTY: Courie\n\nCase: 5:
- 26-mj-01571-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Shar
- pe\, Trevor E.\nAUSA: Devney / Duarte\nATTY: Courie\n\nCase: 5:26-mj-02351
- -KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Dutart\, Charle
- s E.\nAUSA: Emmi / Howard / Peterson\nATTY: Vidunas\n\nCase: 5:26-mj-01572
- -KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Felton-Rose\, K
- ala F.\nAUSA: Devney / Duarte\nATTY: Plyler\n\nCase: 5:26-mj-02628-KS\nLoc
- ation: Courtroom\nDescription: Arraignment\nParty: Maldonado\, Darien G.\n
- AUSA: Emmi / Howard / Peterson\nATTY: Murray\n\nCase: 5:26-mj-02671-KS\nLo
- cation: Courtroom\nDescription: Arraignment\nParty: Abernethy\, Jennifer H
- .\nAUSA: Howard\nATTY: Courie\n\nCase: 5:26-mj-02123-KS\nLocation: Courtro
- om\nDescription: Arraignment\nParty: Barbosa\, Hector I.\nAUSA: Howard\nAT
- TY: Murray\n\nCase: 5:26-mj-02582-KS\nLocation: Courtroom\nDescription: Ar
- raignment\nParty: Arrington\, Maria I.\nAUSA: Peterson / Howard / Emmi\nAT
- TY: Dualan\n\nCase: 5:26-mj-02631-KS\nLocation: Courtroom\nDescription: Ar
- raignment\nParty: Thomas\, Keeland J.\nAUSA: Howard / Emmi / Peterson\n\nC
- ase: 5:26-mj-02373-KS\nLocation: Courtroom\nDescription: Arraignment\nPart
- y: Brown\, Eugene J.\nAUSA: Howard\nATTY: Courie\n\nCase: 5:26-mj-01578-KS
- \nLocation: Courtroom\nDescription: Arraignment\nParty: Horodnick\, Jackso
- n J.\nAUSA: Duarte\nATTY: Courie\n\nCase: 5:26-mj-01753-KS\nLocation: Cour
- troom\nDescription: Arraignment\nParty: Webb-Powell\, Joseph K.\nAUSA: Dev
- ney / Duarte\nATTY: Dualan\n\nCase: 5:26-mj-01567-KS\nLocation: Courtroom\
- nDescription: Arraignment\nParty: Felton-Rose\, Dreshon K.\nAUSA: Devney /
-  Howard / Duarte\nATTY: Courie\n\nCase: 5:26-mj-02126-KS\nLocation: Courtr
- oom\nDescription: Arraignment\nParty: Kinere\, Wadel L.\nAUSA: Howard\nATT
- Y: Courie\n\nCase: 5:26-mj-02672-KS\nLocation: Courtroom\nDescription: Arr
- aignment\nParty: Boliaris\, Jace L.\nAUSA: Peterson / Howard / Emmi\nATTY:
-  Dualan\n\nCase: 5:25-mj-01051-KS\nLocation: Courtroom\nDescription: Arrai
- gnment\nParty: Chavis Cummings\, D'Coda L.\nAUSA: Hulse\nATTY: McDonald / 
- Anstead\n\nCase: 5:26-mj-01364-KS\nLocation: Courtroom\nDescription: Arrai
- gnment\nParty: Holmes\, Jayquan L.\nAUSA: Howard\nATTY: Murray\n\nCase: 5:
- 26-mj-02586-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Walk
- er\, Bryannia L.\nAUSA: Peterson / Howard / Emmi\nATTY: Crosby\n\nCase: 5:
- 26-mj-02124-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Diaz
- \, Sullivan L.\nAUSA: Howard\nATTY: McDonald\n\nCase: 5:26-mj-01638-KS\nLo
- cation: Courtroom\nDescription: Arraignment\nParty: Romero\, Richard L.\nA
- USA: Devney / Duarte\nATTY: Dualan\n\nCase: 5:26-mj-02427-KS\nLocation: Co
- urtroom\nDescription: Arraignment\nParty: Cutrer\, Zachary Lane\nAUSA: Emm
- i / Howard / Peterson\nATTY: Vidunas\n\nCase: 5:26-mj-02742-KS\nLocation: 
- Courtroom\nDescription: Arraignment\nParty: Olivarez\, Kaylin M.\nAUSA: Em
- mi / Howard\nATTY: Courie\n\nCase: 5:26-mj-02629-KS\nLocation: Courtroom\n
- Description: Arraignment\nParty: Matthews\, Alan M.\nAUSA: Emmi / Howard /
-  Peterson\nATTY: Kennedy\n\nCase: 5:26-mj-02415-KS\nLocation: Courtroom\nD
- escription: Arraignment\nParty: Brown\, Jacob M.\nAUSA: Emmi / Howard / Pe
- terson\nATTY: Courie\n\nCase: 5:26-mj-02182-KS\nLocation: Courtroom\nDescr
- iption: Arraignment\nParty: Hoegler\, Edward M.\nAUSA: Peterson / Howard /
-  Emmi\nATTY: Courie\n\nCase: 5:26-mj-02359-KS\nLocation: Courtroom\nDescri
- ption: Arraignment\nParty: Brown\, Avery N.\nAUSA: Emmi / Howard / Peterso
- n\nATTY: Murray\n\nCase: 5:26-mj-01356-KS\nLocation: Courtroom\nDescriptio
- n: Arraignment\nParty: Gautreaux\, Kevin P.\nAUSA: Devney\nATTY: Plyler\n\
- nCase: 5:26-mj-02087-KS\nLocation: Courtroom\nDescription: Arraignment\nPa
- rty: Smith\, Keldra Q.\nAUSA: Devney / Howard / Duarte\nATTY: Courie\n\nCa
- se: 5:26-mj-02017-KS\nLocation: Courtroom\nDescription: Arraignment\nParty
- : Smith\, Keldra Q.\nAUSA: Devney / Howard / Duarte\nATTY: Courie\n\nCase:
-  5:26-mj-02356-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: D
- evins\, Raheim R.\nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5
- :26-mj-02004-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Bur
- leson\, Tabatha R.\nAUSA: Devney / Howard / Duarte\nATTY: Dualan\n\nCase: 
- 5:26-mj-02353-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Bo
- roff\, Ashley R.\nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5:
- 26-mj-01570-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Mant
- ua\, Matthew R.\nAUSA: Devney / Duarte\nATTY: Courie\n\nCase: 5:26-mj-0176
- 4-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Rubio\, Matthe
- w R.\nAUSA: Devney / Duarte\nATTY: Murray\n\nCase: 5:26-mj-02414-KS\nLocat
- ion: Courtroom\nDescription: Arraignment\nParty: Boroff\, Ashley Renee\nAU
- SA: Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5:26-mj-02561-BM\nLoca
- tion: Courtroom\nDescription: Arraignment\nParty: Hefron\, William S.\nATT
- Y: Dualan\n\nCase: 5:26-mj-02054-KS\nLocation: Courtroom\nDescription: Arr
- aignment\nParty: Dean\, Gabrielle S.\nAUSA: Devney / Howard / Duarte\nATTY
- : McDonald\n\nCase: 5:25-mj-02476-KS\nLocation: Courtroom\nDescription: Ar
- raignment\nParty: Skillman\, Tevin S.\nAUSA: Stark\nATTY: McDonald\n\nCase
- : 5:26-mj-02372-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: 
- Phillips\, Vashod T.\nAUSA: Howard\nATTY: Murray / McDonald\n\nCase: 5:26-
- mj-01940-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Willard
- \, Taurus T.\nAUSA: Devney / Duarte\nATTY: Bullard\n\nCase: 5:26-mj-02625-
- KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Shadley\, Dante 
- T.\nAUSA: Emmi / Howard / Peterson\nATTY: Bullard\n\nCase: 5:26-mj-02178-K
- S\nLocation: Courtroom\nDescription: Arraignment\nParty: Harding\, Joshua 
- T.\nAUSA: Peterson / Howard / Emmi\nATTY: Courie\n\nCase: 5:26-mj-01625-KS
- \nLocation: Courtroom\nDescription: Arraignment\nParty: Hunt\, John W.\nAU
- SA: Devney / Duarte\nATTY: McDonald\n\nCase: 5:26-mj-02585-KS\nLocation: C
- ourtroom\nDescription: Initial Appearance\nParty: Velasco-Garcia\, Oscar\n
- AUSA: Peterson / Howard / Emmi\nATTY: Bullard\n\nCase: 5:26-mj-02685-KS\nL
- ocation: Courtroom\nDescription: Initial Appearance\nParty: Harris\, John 
- D.\nAUSA: Howard / Peterson / Emmi\n\nCase: 5:26-mj-02583-KS\nLocation: Co
- urtroom\nDescription: Initial Appearance\nParty: Ruiz Suarez\, Giovana D.\
- nAUSA: Howard / Peterson / Emmi\n\nCase: 5:26-mj-02632-KS\nLocation: Court
- room\nDescription: Initial Appearance\nParty: Nichols\, Darin Kyree\nAUSA:
-  Howard / Emmi / Peterson\n\nCase: 5:26-mj-02627-KS\nLocation: Courtroom\n
- Description: Initial Appearance\nParty: Louine\, Emmanuel P.J.\nAUSA: Howa
- rd / Emmi / Peterson\n\nCase: 5:26-mj-02673-KS\nLocation: Courtroom\nDescr
- iption: Initial Appearance\nParty: Gagliardi\, William T.\nAUSA: Peterson 
- / Howard / Emmi\nATTY: Vidunas\n\nCase: 5:26-mj-02007-KS\nLocation: Courtr
- oom\nDescription: Motion Hearing\nParty: Ensor\, Kevin C.\nAUSA: Duarte / 
- Howard / Devney\nATTY: Murray\n\nCase: 5:25-mj-02288-KS\nLocation: Courtro
- om\nDescription: Preliminary Revocation Hearing\nParty: Clarida\, Andra T.
- \nATTY: Vidunas\n\nCase: 5:26-mj-01001-KS\nLocation: Courtroom\nDescriptio
- n: Preliminary Revocation Hearing\nParty: Cannon\, Dylan Wayne\nAUSA: Devn
- ey / King\nATTY: McDonald\n\nCase: 5:26-mj-01750-KS\nLocation: Courtroom\n
- Description: Revocation Probation-Final Hrg\nParty: Jones\, Monerville D.\
- nAUSA: Devney / Duarte\nATTY: McDonald\n\nCase: 5:26-mj-01245-KS\nLocation
- : Courtroom\nDescription: Revocation Probation-Final Hrg\nParty: Diggs\, T
- imothy E.\nAUSA: Devney\nATTY: McDonald\n\nCase: 5:25-mj-02055-KS\nLocatio
- n: Courtroom\nDescription: Revocation Probation-Final Hrg\nParty: Zabokrts
- ky\, Lane G.\nAUSA: Stark\nATTY: McDonald\n\nCase: 5:25-mj-02449-KS\nLocat
- ion: Courtroom\nDescription: Status Conference\nParty: Matthews\, Rebecca 
- A.\nAUSA: Duarte / Howard\nATTY: Courie\n\nSource: EDNC Court Schedule (un
- official - subject to change\; verify with judge's case manager).
-X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-01754-KS<br><b>Location:<
- /b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Williams
- \, Bobby<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Crosby<br><br><b>
- Case:</b> 5:26-mj-02426-KS<br><b>Location:</b> Courtroom<br><b>Description
- :</b> Arraignment<br><b>Party:</b> Marquez\, Jesse<br><b>AUSA:</b> Emmi / 
- Howard / Peterson<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02587
- -KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b
- >Party:</b> Wright\, Giovanni<br><b>AUSA:</b> Howard / Peterson / Emmi<br>
- <br><b>Case:</b> 5:26-mj-02467-KS<br><b>Location:</b> Courtroom<br><b>Desc
- ription:</b> Arraignment<br><b>Party:</b> Santana\, Jeremy<br><b>AUSA:</b>
-  Howard / Emmi / Peterson<br><br><b>Case:</b> 5:26-mj-02357-KS<br><b>Locat
- ion:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Bar
- rera Aquino\, Edwin<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</
- b> Dualan<br><br><b>Case:</b> 5:26-mj-02669-KS<br><b>Location:</b> Courtro
- om<br><b>Description:</b> Arraignment<br><b>Party:</b> Stewart\, Devon A.<
- br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Murray<br><br><b>
- Case:</b> 5:26-mj-02350-KS<br><b>Location:</b> Courtroom<br><b>Description
- :</b> Arraignment<br><b>Party:</b> Lewis\, Barbara A.<br><b>AUSA:</b> Emmi
-  / Howard / Peterson<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:26-mj-
- 02471-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<
- br><b>Party:</b> Britt\, Blake A.<br><b>AUSA:</b> Emmi / Howard / Peterson
- <br><b>ATTY:</b> Bullard<br><br><b>Case:</b> 5:26-mj-02184-KS<br><b>Locati
- on:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Diaz
- \, Andy A.<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b> Courie
- <br><br><b>Case:</b> 5:26-mj-02022-KS<br><b>Location:</b> Courtroom<br><b>
- Description:</b> Arraignment<br><b>Party:</b> Flores\, Nicolas A.<br><b>AU
- SA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> Murray<br><br><b>Case:</b
- > 5:26-mj-02469-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Ar
- raignment<br><b>Party:</b> Gonzalez\, Bryan A.<br><b>AUSA:</b> Emmi / Howa
- rd / Peterson<br><b>ATTY:</b> Bullard<br><br><b>Case:</b> 5:26-mj-02361-KS
- <br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Pa
- rty:</b> Sesay\, Kalil A.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>A
- TTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-01938-KS<br><b>Location:</b> C
- ourtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Mosley\, Aman
-  A.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Dualan<br><br><b>Case:
- </b> 5:26-mj-02686-KS<br><b>Location:</b> Courtroom<br><b>Description:</b>
-  Arraignment<br><b>Party:</b> Spencer\, Christian A.<br><b>AUSA:</b> Howar
- d / Peterson / Emmi<br><br><b>Case:</b> 5:26-mj-02758-KS<br><b>Location:</
- b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Andrews\,
-  Kimberly A.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Dual
- an<br><br><b>Case:</b> 5:26-mj-01569-KS<br><b>Location:</b> Courtroom<br><
+ 2013-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Ritter\, Co
+ ry C.\nAUSA: Devney / Howard / Duarte\nATTY: Courie\n\nCase: 5:26-mj-02007
+ -KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Ensor\, Kevin C
+ .\nAUSA: Duarte / Howard / Devney\nATTY: Murray\n\nCase: 5:25-mj-02427-KS\
+ nLocation: Courtroom\nDescription: Arraignment\nParty: Jones\, Shelton D.\
+ nAUSA: Duarte / Howard\nATTY: Courie\n\nCase: 5:26-mj-01937-KS\nLocation: 
+ Courtroom\nDescription: Arraignment\nParty: Matheis\, Michael D.\nAUSA: De
+ vney / Duarte\nATTY: Bullard\n\nCase: 5:26-mj-01750-KS\nLocation: Courtroo
+ m\nDescription: Arraignment\nParty: Jones\, Monerville D.\nAUSA: Duarte / 
+ Devney\nATTY: Courie / McDonald\n\nCase: 5:26-mj-01584-KS\nLocation: Court
+ room\nDescription: Arraignment\nParty: Victor\, Marcus D.\nAUSA: Duarte\nA
+ TTY: Crosby\n\nCase: 5:26-mj-01608-KS\nLocation: Courtroom\nDescription: A
+ rraignment\nParty: McDonald\, Jerry D.\nAUSA: Devney / Duarte\nATTY: Couri
+ e\n\nCase: 5:26-mj-01319-KS\nLocation: Courtroom\nDescription: Arraignment
+ \nParty: Castro\, Victor Daniel\nAUSA: Devney\nATTY: McDonald\n\nCase: 5:2
+ 6-mj-02176-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Herna
+ ndez\, Jesse Daniel\nAUSA: Peterson / Howard / Emmi\nATTY: Courie\n\nCase:
+  5:26-mj-02006-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: D
+ udley\, Anthony Demetrius\nAUSA: Duarte / Howard / Devney\nATTY: Courie\n\
+ nCase: 5:26-mj-01571-KS\nLocation: Courtroom\nDescription: Arraignment\nPa
+ rty: Sharpe\, Trevor E.\nAUSA: Devney / Duarte\nATTY: Courie\n\nCase: 5:26
+ -mj-02351-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Dutart
+ \, Charles E.\nAUSA: Emmi / Howard / Peterson\nATTY: Vidunas\n\nCase: 5:26
+ -mj-01572-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Felton
+ -Rose\, Kala F.\nAUSA: Devney / Duarte\nATTY: Plyler\n\nCase: 5:26-mj-0262
+ 8-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Maldonado\, Da
+ rien G.\nAUSA: Emmi / Howard / Peterson\nATTY: Murray\n\nCase: 5:26-mj-026
+ 71-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Abernethy\, J
+ ennifer H.\nAUSA: Howard\nATTY: Courie\n\nCase: 5:26-mj-02123-KS\nLocation
+ : Courtroom\nDescription: Arraignment\nParty: Barbosa\, Hector I.\nAUSA: H
+ oward\nATTY: Murray\n\nCase: 5:26-mj-02582-KS\nLocation: Courtroom\nDescri
+ ption: Arraignment\nParty: Arrington\, Maria I.\nAUSA: Peterson / Howard /
+  Emmi\nATTY: Dualan\n\nCase: 5:26-mj-02631-KS\nLocation: Courtroom\nDescri
+ ption: Arraignment\nParty: Thomas\, Keeland J.\nAUSA: Howard / Emmi / Pete
+ rson\n\nCase: 5:26-mj-02373-KS\nLocation: Courtroom\nDescription: Arraignm
+ ent\nParty: Brown\, Eugene J.\nAUSA: Howard\nATTY: Courie\n\nCase: 5:26-mj
+ -01578-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Horodnick
+ \, Jackson J.\nAUSA: Duarte\nATTY: Courie\n\nCase: 5:26-mj-01567-KS\nLocat
+ ion: Courtroom\nDescription: Arraignment\nParty: Felton-Rose\, Dreshon K.\
+ nAUSA: Devney / Howard / Duarte\nATTY: Courie\n\nCase: 5:26-mj-01753-KS\nL
+ ocation: Courtroom\nDescription: Arraignment\nParty: Webb-Powell\, Joseph 
+ K.\nAUSA: Devney / Duarte\nATTY: Dualan\n\nCase: 5:26-mj-02126-KS\nLocatio
+ n: Courtroom\nDescription: Arraignment\nParty: Kinere\, Wadel L.\nAUSA: Ho
+ ward\nATTY: Courie\n\nCase: 5:26-mj-02672-KS\nLocation: Courtroom\nDescrip
+ tion: Arraignment\nParty: Boliaris\, Jace L.\nAUSA: Peterson / Howard / Em
+ mi\nATTY: Dualan\n\nCase: 5:26-mj-01638-KS\nLocation: Courtroom\nDescripti
+ on: Arraignment\nParty: Romero\, Richard L.\nAUSA: Devney / Duarte\nATTY: 
+ Dualan\n\nCase: 5:26-mj-02586-KS\nLocation: Courtroom\nDescription: Arraig
+ nment\nParty: Walker\, Bryannia L.\nAUSA: Peterson / Howard / Emmi\nATTY: 
+ Crosby\n\nCase: 5:26-mj-02124-KS\nLocation: Courtroom\nDescription: Arraig
+ nment\nParty: Diaz\, Sullivan L.\nAUSA: Howard\nATTY: McDonald\n\nCase: 5:
+ 25-mj-01051-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Chav
+ is Cummings\, D'Coda L.\nAUSA: Hulse\nATTY: McDonald / Anstead\n\nCase: 5:
+ 26-mj-01364-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Holm
+ es\, Jayquan L.\nAUSA: Howard\nATTY: Murray\n\nCase: 5:26-mj-02427-KS\nLoc
+ ation: Courtroom\nDescription: Arraignment\nParty: Cutrer\, Zachary Lane\n
+ AUSA: Emmi / Howard / Peterson\nATTY: Vidunas\n\nCase: 5:26-mj-02629-KS\nL
+ ocation: Courtroom\nDescription: Arraignment\nParty: Matthews\, Alan M.\nA
+ USA: Emmi / Howard / Peterson\nATTY: Kennedy\n\nCase: 5:26-mj-02182-KS\nLo
+ cation: Courtroom\nDescription: Arraignment\nParty: Hoegler\, Edward M.\nA
+ USA: Peterson / Howard / Emmi\nATTY: Courie\n\nCase: 5:26-mj-02415-KS\nLoc
+ ation: Courtroom\nDescription: Arraignment\nParty: Brown\, Jacob M.\nAUSA:
+  Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5:26-mj-02742-KS\nLocatio
+ n: Courtroom\nDescription: Arraignment\nParty: Olivarez\, Kaylin M.\nAUSA:
+  Emmi / Howard\nATTY: Courie\n\nCase: 5:26-mj-02359-KS\nLocation: Courtroo
+ m\nDescription: Arraignment\nParty: Brown\, Avery N.\nAUSA: Emmi / Howard 
+ / Peterson\nATTY: Murray\n\nCase: 5:26-mj-01356-KS\nLocation: Courtroom\nD
+ escription: Arraignment\nParty: Gautreaux\, Kevin P.\nAUSA: Devney\nATTY: 
+ Plyler\n\nCase: 5:26-mj-02017-KS\nLocation: Courtroom\nDescription: Arraig
+ nment\nParty: Smith\, Keldra Q.\nAUSA: Devney / Howard / Duarte\nATTY: Cou
+ rie\n\nCase: 5:26-mj-02087-KS\nLocation: Courtroom\nDescription: Arraignme
+ nt\nParty: Smith\, Keldra Q.\nAUSA: Devney / Howard / Duarte\nATTY: Courie
+ \n\nCase: 5:26-mj-01570-KS\nLocation: Courtroom\nDescription: Arraignment\
+ nParty: Mantua\, Matthew R.\nAUSA: Devney / Duarte\nATTY: Courie\n\nCase: 
+ 5:26-mj-01764-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Ru
+ bio\, Matthew R.\nAUSA: Devney / Duarte\nATTY: Murray\n\nCase: 5:26-mj-020
+ 04-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Burleson\, Ta
+ batha R.\nAUSA: Devney / Howard / Duarte\nATTY: Dualan\n\nCase: 5:26-mj-02
+ 353-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Boroff\, Ash
+ ley R.\nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5:26-mj-0235
+ 6-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Devins\, Rahei
+ m R.\nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5:26-mj-02414-
+ KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Boroff\, Ashley 
+ Renee\nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5:25-mj-02476
+ -KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Skillman\, Tevi
+ n S.\nAUSA: Stark\nATTY: McDonald\n\nCase: 5:26-mj-02561-BM\nLocation: Cou
+ rtroom\nDescription: Arraignment\nParty: Hefron\, William S.\nATTY: Dualan
+ \n\nCase: 5:26-mj-02054-KS\nLocation: Courtroom\nDescription: Arraignment\
+ nParty: Dean\, Gabrielle S.\nAUSA: Devney / Howard / Duarte\nATTY: McDonal
+ d\n\nCase: 5:26-mj-02625-KS\nLocation: Courtroom\nDescription: Arraignment
+ \nParty: Shadley\, Dante T.\nAUSA: Emmi / Howard / Peterson\nATTY: Bullard
+ \n\nCase: 5:26-mj-01940-KS\nLocation: Courtroom\nDescription: Arraignment\
+ nParty: Willard\, Taurus T.\nAUSA: Devney / Duarte\nATTY: Bullard\n\nCase:
+  5:26-mj-02372-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: P
+ hillips\, Vashod T.\nAUSA: Howard\nATTY: Murray / McDonald\n\nCase: 5:26-m
+ j-02178-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Harding\
+ , Joshua T.\nAUSA: Peterson / Howard / Emmi\nATTY: Courie\n\nCase: 5:26-mj
+ -01625-KS\nLocation: Courtroom\nDescription: Arraignment\nParty: Hunt\, Jo
+ hn W.\nAUSA: Devney / Duarte\nATTY: McDonald\n\nCase: 5:26-mj-02585-KS\nLo
+ cation: Courtroom\nDescription: Initial Appearance\nParty: Velasco-Garcia\
+ , Oscar\nAUSA: Peterson / Howard / Emmi\nATTY: Bullard\n\nCase: 5:26-mj-02
+ 685-KS\nLocation: Courtroom\nDescription: Initial Appearance\nParty: Harri
+ s\, John D.\nAUSA: Howard / Peterson / Emmi\n\nCase: 5:26-mj-02583-KS\nLoc
+ ation: Courtroom\nDescription: Initial Appearance\nParty: Ruiz Suarez\, Gi
+ ovana D.\nAUSA: Howard / Peterson / Emmi\n\nCase: 5:26-mj-02632-KS\nLocati
+ on: Courtroom\nDescription: Initial Appearance\nParty: Nichols\, Darin Kyr
+ ee\nAUSA: Howard / Emmi / Peterson\n\nCase: 5:26-mj-02627-KS\nLocation: Co
+ urtroom\nDescription: Initial Appearance\nParty: Louine\, Emmanuel P.J.\nA
+ USA: Howard / Emmi / Peterson\n\nCase: 5:26-mj-02673-KS\nLocation: Courtro
+ om\nDescription: Initial Appearance\nParty: Gagliardi\, William T.\nAUSA: 
+ Peterson / Howard / Emmi\nATTY: Vidunas\n\nCase: 5:26-mj-02007-KS\nLocatio
+ n: Courtroom\nDescription: Motion Hearing\nParty: Ensor\, Kevin C.\nAUSA: 
+ Duarte / Howard / Devney\nATTY: Murray\n\nCase: 5:25-mj-02288-KS\nLocation
+ : Courtroom\nDescription: Preliminary Revocation Hearing\nParty: Clarida\,
+  Andra T.\nATTY: Vidunas\n\nCase: 5:26-mj-01001-KS\nLocation: Courtroom\nD
+ escription: Preliminary Revocation Hearing\nParty: Cannon\, Dylan Wayne\nA
+ USA: Devney / King\nATTY: McDonald\n\nCase: 5:26-mj-01750-KS\nLocation: Co
+ urtroom\nDescription: Revocation Probation-Final Hrg\nParty: Jones\, Moner
+ ville D.\nAUSA: Duarte / Devney\nATTY: Courie / McDonald\n\nCase: 5:26-mj-
+ 01245-KS\nLocation: Courtroom\nDescription: Revocation Probation-Final Hrg
+ \nParty: Diggs\, Timothy E.\nAUSA: Devney\nATTY: McDonald\n\nCase: 5:25-mj
+ -02055-KS\nLocation: Courtroom\nDescription: Revocation Probation-Final Hr
+ g\nParty: Zabokrtsky\, Lane G.\nAUSA: Stark\nATTY: McDonald\n\nCase: 5:25-
+ mj-02449-KS\nLocation: Courtroom\nDescription: Status Conference\nParty: M
+ atthews\, Rebecca A.\nAUSA: Duarte / Howard\nATTY: Courie\n\nSource: EDNC 
+ Court Schedule (unofficial - subject to change\; verify with judge's case 
+ manager).
+X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-02357-KS<br><b>Location:<
+ /b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Barrera 
+ Aquino\, Edwin<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Du
+ alan<br><br><b>Case:</b> 5:26-mj-02467-KS<br><b>Location:</b> Courtroom<br
+ ><b>Description:</b> Arraignment<br><b>Party:</b> Santana\, Jeremy<br><b>A
+ USA:</b> Howard / Emmi / Peterson<br><br><b>Case:</b> 5:26-mj-02587-KS<br>
+ <b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:
+ </b> Wright\, Giovanni<br><b>AUSA:</b> Howard / Peterson / Emmi<br><br><b>
+ Case:</b> 5:26-mj-01754-KS<br><b>Location:</b> Courtroom<br><b>Description
+ :</b> Arraignment<br><b>Party:</b> Williams\, Bobby<br><b>AUSA:</b> Devney
+  / Duarte<br><b>ATTY:</b> Crosby<br><br><b>Case:</b> 5:26-mj-02426-KS<br><
+ b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:<
+ /b> Marquez\, Jesse<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</
+ b> Courie<br><br><b>Case:</b> 5:26-mj-02184-KS<br><b>Location:</b> Courtro
+ om<br><b>Description:</b> Arraignment<br><b>Party:</b> Diaz\, Andy A.<br><
+ b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b> Courie<br><br><b>Case
+ :</b> 5:26-mj-02669-KS<br><b>Location:</b> Courtroom<br><b>Description:</b
+ > Arraignment<br><b>Party:</b> Stewart\, Devon A.<br><b>AUSA:</b> Emmi / H
+ oward / Peterson<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02022-
+ KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>
+ Party:</b> Flores\, Nicolas A.<br><b>AUSA:</b> Devney / Howard / Duarte<br
+ ><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02361-KS<br><b>Location:<
+ /b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Sesay\, 
+ Kalil A.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Murray<b
+ r><br><b>Case:</b> 5:26-mj-02469-KS<br><b>Location:</b> Courtroom<br><b>De
+ scription:</b> Arraignment<br><b>Party:</b> Gonzalez\, Bryan A.<br><b>AUSA
+ :</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Bullard<br><br><b>Case:</b>
+  5:26-mj-01938-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arr
+ aignment<br><b>Party:</b> Mosley\, Aman A.<br><b>AUSA:</b> Devney / Duarte
+ <br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-02350-KS<br><b>Locatio
+ n:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Lewis
+ \, Barbara A.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> McD
+ onald<br><br><b>Case:</b> 5:26-mj-02758-KS<br><b>Location:</b> Courtroom<b
+ r><b>Description:</b> Arraignment<br><b>Party:</b> Andrews\, Kimberly A.<b
+ r><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Dualan<br><br><b>C
+ ase:</b> 5:26-mj-02686-KS<br><b>Location:</b> Courtroom<br><b>Description:
+ </b> Arraignment<br><b>Party:</b> Spencer\, Christian A.<br><b>AUSA:</b> H
+ oward / Peterson / Emmi<br><br><b>Case:</b> 5:26-mj-02471-KS<br><b>Locatio
+ n:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Britt
+ \, Blake A.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Bulla
+ rd<br><br><b>Case:</b> 5:26-mj-01569-KS<br><b>Location:</b> Courtroom<br><
  b>Description:</b> Arraignment<br><b>Party:</b> Johnson\, Gaven B.<br><b>A
  USA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</
- b> 5:26-mj-02007-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> A
- rraignment<br><b>Party:</b> Ensor\, Kevin C.<br><b>AUSA:</b> Duarte / Howa
- rd / Devney<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02179-KS<br
+ b> 5:26-mj-02183-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> A
+ rraignment<br><b>Party:</b> Hunn\, Jaleel C.<br><b>AUSA:</b> Peterson / Ho
+ ward / Emmi<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02179-KS<br
  ><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party
  :</b> Wallace\, John C.<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATT
- Y:</b> Courie<br><br><b>Case:</b> 5:26-mj-02183-KS<br><b>Location:</b> Cou
- rtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Hunn\, Jaleel C
- .<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b> Courie<br><br><
- b>Case:</b> 5:26-mj-02013-KS<br><b>Location:</b> Courtroom<br><b>Descripti
- on:</b> Arraignment<br><b>Party:</b> Ritter\, Cory C.<br><b>AUSA:</b> Devn
- ey / Howard / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-01
- 584-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br
- ><b>Party:</b> Victor\, Marcus D.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> C
- rosby<br><br><b>Case:</b> 5:26-mj-01937-KS<br><b>Location:</b> Courtroom<b
- r><b>Description:</b> Arraignment<br><b>Party:</b> Matheis\, Michael D.<br
- ><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Bullard<br><br><b>Case:</b> 
- 5:26-mj-01750-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arra
- ignment<br><b>Party:</b> Jones\, Monerville D.<br><b>AUSA:</b> Devney / Du
- arte<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:25-mj-02427-KS<br><b>L
- ocation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b>
-  Jones\, Shelton D.<br><b>AUSA:</b> Duarte / Howard<br><b>ATTY:</b> Courie
- <br><br><b>Case:</b> 5:26-mj-01608-KS<br><b>Location:</b> Courtroom<br><b>
- Description:</b> Arraignment<br><b>Party:</b> McDonald\, Jerry D.<br><b>AU
- SA:</b> Devney / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj
- -01319-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment
- <br><b>Party:</b> Castro\, Victor Daniel<br><b>AUSA:</b> Devney<br><b>ATTY
- :</b> McDonald<br><br><b>Case:</b> 5:26-mj-02176-KS<br><b>Location:</b> Co
- urtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Hernandez\, Je
- sse Daniel<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b> Courie
- <br><br><b>Case:</b> 5:26-mj-02006-KS<br><b>Location:</b> Courtroom<br><b>
- Description:</b> Arraignment<br><b>Party:</b> Dudley\, Anthony Demetrius<b
- r><b>AUSA:</b> Duarte / Howard / Devney<br><b>ATTY:</b> Courie<br><br><b>C
- ase:</b> 5:26-mj-01571-KS<br><b>Location:</b> Courtroom<br><b>Description:
- </b> Arraignment<br><b>Party:</b> Sharpe\, Trevor E.<br><b>AUSA:</b> Devne
- y / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02351-KS<br>
- <b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:
- </b> Dutart\, Charles E.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>AT
- TY:</b> Vidunas<br><br><b>Case:</b> 5:26-mj-01572-KS<br><b>Location:</b> C
- ourtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Felton-Rose\,
-  Kala F.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Plyler<br><br><b>
- Case:</b> 5:26-mj-02628-KS<br><b>Location:</b> Courtroom<br><b>Description
- :</b> Arraignment<br><b>Party:</b> Maldonado\, Darien G.<br><b>AUSA:</b> E
- mmi / Howard / Peterson<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj
- -02671-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment
- <br><b>Party:</b> Abernethy\, Jennifer H.<br><b>AUSA:</b> Howard<br><b>ATT
- Y:</b> Courie<br><br><b>Case:</b> 5:26-mj-02123-KS<br><b>Location:</b> Cou
- rtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Barbosa\, Hecto
- r I.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:2
- 6-mj-02582-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraign
- ment<br><b>Party:</b> Arrington\, Maria I.<br><b>AUSA:</b> Peterson / Howa
- rd / Emmi<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-02631-KS<br><
- b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:<
- /b> Thomas\, Keeland J.<br><b>AUSA:</b> Howard / Emmi / Peterson<br><br><b
- >Case:</b> 5:26-mj-02373-KS<br><b>Location:</b> Courtroom<br><b>Descriptio
- n:</b> Arraignment<br><b>Party:</b> Brown\, Eugene J.<br><b>AUSA:</b> Howa
- rd<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-01578-KS<br><b>Locat
- ion:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Hor
- odnick\, Jackson J.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Courie<br><br><
- b>Case:</b> 5:26-mj-01753-KS<br><b>Location:</b> Courtroom<br><b>Descripti
- on:</b> Arraignment<br><b>Party:</b> Webb-Powell\, Joseph K.<br><b>AUSA:</
- b> Devney / Duarte<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-0156
- 7-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><
- b>Party:</b> Felton-Rose\, Dreshon K.<br><b>AUSA:</b> Devney / Howard / Du
- arte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02126-KS<br><b>Loc
- ation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> K
- inere\, Wadel L.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Courie<br><br><b>C
- ase:</b> 5:26-mj-02672-KS<br><b>Location:</b> Courtroom<br><b>Description:
- </b> Arraignment<br><b>Party:</b> Boliaris\, Jace L.<br><b>AUSA:</b> Peter
- son / Howard / Emmi<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:25-mj-010
+ Y:</b> Courie<br><br><b>Case:</b> 5:26-mj-02013-KS<br><b>Location:</b> Cou
+ rtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Ritter\, Cory C
+ .<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> Courie<br><br><
+ b>Case:</b> 5:26-mj-02007-KS<br><b>Location:</b> Courtroom<br><b>Descripti
+ on:</b> Arraignment<br><b>Party:</b> Ensor\, Kevin C.<br><b>AUSA:</b> Duar
+ te / Howard / Devney<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:25-mj-02
+ 427-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br
+ ><b>Party:</b> Jones\, Shelton D.<br><b>AUSA:</b> Duarte / Howard<br><b>AT
+ TY:</b> Courie<br><br><b>Case:</b> 5:26-mj-01937-KS<br><b>Location:</b> Co
+ urtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Matheis\, Mich
+ ael D.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Bullard<br><br><b>C
+ ase:</b> 5:26-mj-01750-KS<br><b>Location:</b> Courtroom<br><b>Description:
+ </b> Arraignment<br><b>Party:</b> Jones\, Monerville D.<br><b>AUSA:</b> Du
+ arte / Devney<br><b>ATTY:</b> Courie / McDonald<br><br><b>Case:</b> 5:26-m
+ j-01584-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignmen
+ t<br><b>Party:</b> Victor\, Marcus D.<br><b>AUSA:</b> Duarte<br><b>ATTY:</
+ b> Crosby<br><br><b>Case:</b> 5:26-mj-01608-KS<br><b>Location:</b> Courtro
+ om<br><b>Description:</b> Arraignment<br><b>Party:</b> McDonald\, Jerry D.
+ <br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b
+ > 5:26-mj-01319-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Ar
+ raignment<br><b>Party:</b> Castro\, Victor Daniel<br><b>AUSA:</b> Devney<b
+ r><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:26-mj-02176-KS<br><b>Locatio
+ n:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Herna
+ ndez\, Jesse Daniel<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</
+ b> Courie<br><br><b>Case:</b> 5:26-mj-02006-KS<br><b>Location:</b> Courtro
+ om<br><b>Description:</b> Arraignment<br><b>Party:</b> Dudley\, Anthony De
+ metrius<br><b>AUSA:</b> Duarte / Howard / Devney<br><b>ATTY:</b> Courie<br
+ ><br><b>Case:</b> 5:26-mj-01571-KS<br><b>Location:</b> Courtroom<br><b>Des
+ cription:</b> Arraignment<br><b>Party:</b> Sharpe\, Trevor E.<br><b>AUSA:<
+ /b> Devney / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-023
  51-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br>
- <b>Party:</b> Chavis Cummings\, D'Coda L.<br><b>AUSA:</b> Hulse<br><b>ATTY
- :</b> McDonald / Anstead<br><br><b>Case:</b> 5:26-mj-01364-KS<br><b>Locati
- on:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Holm
- es\, Jayquan L.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Murray<br><br><b>Ca
- se:</b> 5:26-mj-02586-KS<br><b>Location:</b> Courtroom<br><b>Description:<
- /b> Arraignment<br><b>Party:</b> Walker\, Bryannia L.<br><b>AUSA:</b> Pete
- rson / Howard / Emmi<br><b>ATTY:</b> Crosby<br><br><b>Case:</b> 5:26-mj-02
- 124-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br
- ><b>Party:</b> Diaz\, Sullivan L.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> M
- cDonald<br><br><b>Case:</b> 5:26-mj-01638-KS<br><b>Location:</b> Courtroom
- <br><b>Description:</b> Arraignment<br><b>Party:</b> Romero\, Richard L.<b
- r><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 
- 5:26-mj-02427-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arra
- ignment<br><b>Party:</b> Cutrer\, Zachary Lane<br><b>AUSA:</b> Emmi / Howa
- rd / Peterson<br><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:26-mj-02742-KS
- <br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Pa
- rty:</b> Olivarez\, Kaylin M.<br><b>AUSA:</b> Emmi / Howard<br><b>ATTY:</b
- > Courie<br><br><b>Case:</b> 5:26-mj-02629-KS<br><b>Location:</b> Courtroo
- m<br><b>Description:</b> Arraignment<br><b>Party:</b> Matthews\, Alan M.<b
- r><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Kennedy<br><br><b>
- Case:</b> 5:26-mj-02415-KS<br><b>Location:</b> Courtroom<br><b>Description
- :</b> Arraignment<br><b>Party:</b> Brown\, Jacob M.<br><b>AUSA:</b> Emmi /
-  Howard / Peterson<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-0218
- 2-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><
- b>Party:</b> Hoegler\, Edward M.<br><b>AUSA:</b> Peterson / Howard / Emmi<
- br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02359-KS<br><b>Location
- :</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Brown\
- , Avery N.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Murray
- <br><br><b>Case:</b> 5:26-mj-01356-KS<br><b>Location:</b> Courtroom<br><b>
- Description:</b> Arraignment<br><b>Party:</b> Gautreaux\, Kevin P.<br><b>A
- USA:</b> Devney<br><b>ATTY:</b> Plyler<br><br><b>Case:</b> 5:26-mj-02087-K
+ <b>Party:</b> Dutart\, Charles E.<br><b>AUSA:</b> Emmi / Howard / Peterson
+ <br><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:26-mj-01572-KS<br><b>Locati
+ on:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Felt
+ on-Rose\, Kala F.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Plyler<b
+ r><br><b>Case:</b> 5:26-mj-02628-KS<br><b>Location:</b> Courtroom<br><b>De
+ scription:</b> Arraignment<br><b>Party:</b> Maldonado\, Darien G.<br><b>AU
+ SA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Murray<br><br><b>Case:</b
+ > 5:26-mj-02671-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Ar
+ raignment<br><b>Party:</b> Abernethy\, Jennifer H.<br><b>AUSA:</b> Howard<
+ br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02123-KS<br><b>Location
+ :</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Barbos
+ a\, Hector I.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Murray<br><br><b>Case
+ :</b> 5:26-mj-02582-KS<br><b>Location:</b> Courtroom<br><b>Description:</b
+ > Arraignment<br><b>Party:</b> Arrington\, Maria I.<br><b>AUSA:</b> Peters
+ on / Howard / Emmi<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-0263
+ 1-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><
+ b>Party:</b> Thomas\, Keeland J.<br><b>AUSA:</b> Howard / Emmi / Peterson<
+ br><br><b>Case:</b> 5:26-mj-02373-KS<br><b>Location:</b> Courtroom<br><b>D
+ escription:</b> Arraignment<br><b>Party:</b> Brown\, Eugene J.<br><b>AUSA:
+ </b> Howard<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-01578-KS<br
+ ><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party
+ :</b> Horodnick\, Jackson J.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Courie
+ <br><br><b>Case:</b> 5:26-mj-01567-KS<br><b>Location:</b> Courtroom<br><b>
+ Description:</b> Arraignment<br><b>Party:</b> Felton-Rose\, Dreshon K.<br>
+ <b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> Courie<br><br><b>Cas
+ e:</b> 5:26-mj-01753-KS<br><b>Location:</b> Courtroom<br><b>Description:</
+ b> Arraignment<br><b>Party:</b> Webb-Powell\, Joseph K.<br><b>AUSA:</b> De
+ vney / Duarte<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-02126-KS<
+ br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Par
+ ty:</b> Kinere\, Wadel L.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Courie<br
+ ><br><b>Case:</b> 5:26-mj-02672-KS<br><b>Location:</b> Courtroom<br><b>Des
+ cription:</b> Arraignment<br><b>Party:</b> Boliaris\, Jace L.<br><b>AUSA:<
+ /b> Peterson / Howard / Emmi<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:
+ 26-mj-01638-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraig
+ nment<br><b>Party:</b> Romero\, Richard L.<br><b>AUSA:</b> Devney / Duarte
+ <br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-02586-KS<br><b>Locatio
+ n:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Walke
+ r\, Bryannia L.<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b> C
+ rosby<br><br><b>Case:</b> 5:26-mj-02124-KS<br><b>Location:</b> Courtroom<b
+ r><b>Description:</b> Arraignment<br><b>Party:</b> Diaz\, Sullivan L.<br><
+ b>AUSA:</b> Howard<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:25-mj-01
+ 051-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br
+ ><b>Party:</b> Chavis Cummings\, D'Coda L.<br><b>AUSA:</b> Hulse<br><b>ATT
+ Y:</b> McDonald / Anstead<br><br><b>Case:</b> 5:26-mj-01364-KS<br><b>Locat
+ ion:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Hol
+ mes\, Jayquan L.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Murray<br><br><b>C
+ ase:</b> 5:26-mj-02427-KS<br><b>Location:</b> Courtroom<br><b>Description:
+ </b> Arraignment<br><b>Party:</b> Cutrer\, Zachary Lane<br><b>AUSA:</b> Em
+ mi / Howard / Peterson<br><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:26-mj
+ -02629-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment
+ <br><b>Party:</b> Matthews\, Alan M.<br><b>AUSA:</b> Emmi / Howard / Peter
+ son<br><b>ATTY:</b> Kennedy<br><br><b>Case:</b> 5:26-mj-02182-KS<br><b>Loc
+ ation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> H
+ oegler\, Edward M.<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b
+ > Courie<br><br><b>Case:</b> 5:26-mj-02415-KS<br><b>Location:</b> Courtroo
+ m<br><b>Description:</b> Arraignment<br><b>Party:</b> Brown\, Jacob M.<br>
+ <b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Courie<br><br><b>Cas
+ e:</b> 5:26-mj-02742-KS<br><b>Location:</b> Courtroom<br><b>Description:</
+ b> Arraignment<br><b>Party:</b> Olivarez\, Kaylin M.<br><b>AUSA:</b> Emmi 
+ / Howard<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02359-KS<br><b
+ >Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</
+ b> Brown\, Avery N.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</
+ b> Murray<br><br><b>Case:</b> 5:26-mj-01356-KS<br><b>Location:</b> Courtro
+ om<br><b>Description:</b> Arraignment<br><b>Party:</b> Gautreaux\, Kevin P
+ .<br><b>AUSA:</b> Devney<br><b>ATTY:</b> Plyler<br><br><b>Case:</b> 5:26-m
+ j-02017-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignmen
+ t<br><b>Party:</b> Smith\, Keldra Q.<br><b>AUSA:</b> Devney / Howard / Dua
+ rte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02087-KS<br><b>Loca
+ tion:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Sm
+ ith\, Keldra Q.<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> C
+ ourie<br><br><b>Case:</b> 5:26-mj-01570-KS<br><b>Location:</b> Courtroom<b
+ r><b>Description:</b> Arraignment<br><b>Party:</b> Mantua\, Matthew R.<br>
+ <b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:
+ 26-mj-01764-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraig
+ nment<br><b>Party:</b> Rubio\, Matthew R.<br><b>AUSA:</b> Devney / Duarte<
+ br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02004-KS<br><b>Location
+ :</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Burles
+ on\, Tabatha R.<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> D
+ ualan<br><br><b>Case:</b> 5:26-mj-02353-KS<br><b>Location:</b> Courtroom<b
+ r><b>Description:</b> Arraignment<br><b>Party:</b> Boroff\, Ashley R.<br><
+ b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Courie<br><br><b>Case
+ :</b> 5:26-mj-02356-KS<br><b>Location:</b> Courtroom<br><b>Description:</b
+ > Arraignment<br><b>Party:</b> Devins\, Raheim R.<br><b>AUSA:</b> Emmi / H
+ oward / Peterson<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02414-
+ KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>
+ Party:</b> Boroff\, Ashley Renee<br><b>AUSA:</b> Emmi / Howard / Peterson<
+ br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:25-mj-02476-KS<br><b>Location
+ :</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Skillm
+ an\, Tevin S.<br><b>AUSA:</b> Stark<br><b>ATTY:</b> McDonald<br><br><b>Cas
+ e:</b> 5:26-mj-02561-BM<br><b>Location:</b> Courtroom<br><b>Description:</
+ b> Arraignment<br><b>Party:</b> Hefron\, William S.<br><b>ATTY:</b> Dualan
+ <br><br><b>Case:</b> 5:26-mj-02054-KS<br><b>Location:</b> Courtroom<br><b>
+ Description:</b> Arraignment<br><b>Party:</b> Dean\, Gabrielle S.<br><b>AU
+ SA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> McDonald<br><br><b>Case:<
+ /b> 5:26-mj-02625-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> 
+ Arraignment<br><b>Party:</b> Shadley\, Dante T.<br><b>AUSA:</b> Emmi / How
+ ard / Peterson<br><b>ATTY:</b> Bullard<br><br><b>Case:</b> 5:26-mj-01940-K
  S<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>P
- arty:</b> Smith\, Keldra Q.<br><b>AUSA:</b> Devney / Howard / Duarte<br><b
- >ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02017-KS<br><b>Location:</b>
-  Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Smith\, Kel
- dra Q.<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> Courie<br>
- <br><b>Case:</b> 5:26-mj-02356-KS<br><b>Location:</b> Courtroom<br><b>Desc
- ription:</b> Arraignment<br><b>Party:</b> Devins\, Raheim R.<br><b>AUSA:</
- b> Emmi / Howard / Peterson<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:2
- 6-mj-02004-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraign
- ment<br><b>Party:</b> Burleson\, Tabatha R.<br><b>AUSA:</b> Devney / Howar
- d / Duarte<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-02353-KS<br>
- <b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:
- </b> Boroff\, Ashley R.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATT
- Y:</b> Courie<br><br><b>Case:</b> 5:26-mj-01570-KS<br><b>Location:</b> Cou
- rtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Mantua\, Matthe
- w R.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case
- :</b> 5:26-mj-01764-KS<br><b>Location:</b> Courtroom<br><b>Description:</b
- > Arraignment<br><b>Party:</b> Rubio\, Matthew R.<br><b>AUSA:</b> Devney /
-  Duarte<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02414-KS<br><b>
- Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b
- > Boroff\, Ashley Renee<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATT
- Y:</b> Courie<br><br><b>Case:</b> 5:26-mj-02561-BM<br><b>Location:</b> Cou
- rtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Hefron\, Willia
- m S.<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-02054-KS<br><b>Loc
- ation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> D
- ean\, Gabrielle S.<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b
- > McDonald<br><br><b>Case:</b> 5:25-mj-02476-KS<br><b>Location:</b> Courtr
- oom<br><b>Description:</b> Arraignment<br><b>Party:</b> Skillman\, Tevin S
- .<br><b>AUSA:</b> Stark<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:26-
- mj-02372-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignme
- nt<br><b>Party:</b> Phillips\, Vashod T.<br><b>AUSA:</b> Howard<br><b>ATTY
- :</b> Murray / McDonald<br><br><b>Case:</b> 5:26-mj-01940-KS<br><b>Locatio
- n:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Willa
- rd\, Taurus T.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Bullard<br>
- <br><b>Case:</b> 5:26-mj-02625-KS<br><b>Location:</b> Courtroom<br><b>Desc
- ription:</b> Arraignment<br><b>Party:</b> Shadley\, Dante T.<br><b>AUSA:</
- b> Emmi / Howard / Peterson<br><b>ATTY:</b> Bullard<br><br><b>Case:</b> 5:
- 26-mj-02178-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraig
- nment<br><b>Party:</b> Harding\, Joshua T.<br><b>AUSA:</b> Peterson / Howa
- rd / Emmi<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-01625-KS<br><
- b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:<
- /b> Hunt\, John W.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> McDonal
- d<br><br><b>Case:</b> 5:26-mj-02585-KS<br><b>Location:</b> Courtroom<br><b
- >Description:</b> Initial Appearance<br><b>Party:</b> Velasco-Garcia\, Osc
- ar<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b> Bullard<br><br
- ><b>Case:</b> 5:26-mj-02685-KS<br><b>Location:</b> Courtroom<br><b>Descrip
- tion:</b> Initial Appearance<br><b>Party:</b> Harris\, John D.<br><b>AUSA:
- </b> Howard / Peterson / Emmi<br><br><b>Case:</b> 5:26-mj-02583-KS<br><b>L
- ocation:</b> Courtroom<br><b>Description:</b> Initial Appearance<br><b>Par
- ty:</b> Ruiz Suarez\, Giovana D.<br><b>AUSA:</b> Howard / Peterson / Emmi<
- br><br><b>Case:</b> 5:26-mj-02632-KS<br><b>Location:</b> Courtroom<br><b>D
- escription:</b> Initial Appearance<br><b>Party:</b> Nichols\, Darin Kyree<
- br><b>AUSA:</b> Howard / Emmi / Peterson<br><br><b>Case:</b> 5:26-mj-02627
- -KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Initial Appearanc
- e<br><b>Party:</b> Louine\, Emmanuel P.J.<br><b>AUSA:</b> Howard / Emmi / 
- Peterson<br><br><b>Case:</b> 5:26-mj-02673-KS<br><b>Location:</b> Courtroo
- m<br><b>Description:</b> Initial Appearance<br><b>Party:</b> Gagliardi\, W
- illiam T.<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b> Vidunas
- <br><br><b>Case:</b> 5:26-mj-02007-KS<br><b>Location:</b> Courtroom<br><b>
- Description:</b> Motion Hearing<br><b>Party:</b> Ensor\, Kevin C.<br><b>AU
- SA:</b> Duarte / Howard / Devney<br><b>ATTY:</b> Murray<br><br><b>Case:</b
- > 5:25-mj-02288-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Pr
- eliminary Revocation Hearing<br><b>Party:</b> Clarida\, Andra T.<br><b>ATT
- Y:</b> Vidunas<br><br><b>Case:</b> 5:26-mj-01001-KS<br><b>Location:</b> Co
- urtroom<br><b>Description:</b> Preliminary Revocation Hearing<br><b>Party:
- </b> Cannon\, Dylan Wayne<br><b>AUSA:</b> Devney / King<br><b>ATTY:</b> Mc
- Donald<br><br><b>Case:</b> 5:26-mj-01750-KS<br><b>Location:</b> Courtroom<
- br><b>Description:</b> Revocation Probation-Final Hrg<br><b>Party:</b> Jon
- es\, Monerville D.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> McDonal
- d<br><br><b>Case:</b> 5:26-mj-01245-KS<br><b>Location:</b> Courtroom<br><b
- >Description:</b> Revocation Probation-Final Hrg<br><b>Party:</b> Diggs\, 
- Timothy E.<br><b>AUSA:</b> Devney<br><b>ATTY:</b> McDonald<br><br><b>Case:
- </b> 5:25-mj-02055-KS<br><b>Location:</b> Courtroom<br><b>Description:</b>
-  Revocation Probation-Final Hrg<br><b>Party:</b> Zabokrtsky\, Lane G.<br><
- b>AUSA:</b> Stark<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:25-mj-024
- 49-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Status Conferen
- ce<br><b>Party:</b> Matthews\, Rebecca A.<br><b>AUSA:</b> Duarte / Howard<
- br><b>ATTY:</b> Courie<br><br>Source: EDNC Court Schedule (unofficial - su
- bject to change\; verify with judge's case manager).
+ arty:</b> Willard\, Taurus T.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:<
+ /b> Bullard<br><br><b>Case:</b> 5:26-mj-02372-KS<br><b>Location:</b> Court
+ room<br><b>Description:</b> Arraignment<br><b>Party:</b> Phillips\, Vashod
+  T.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Murray / McDonald<br><br><b>Cas
+ e:</b> 5:26-mj-02178-KS<br><b>Location:</b> Courtroom<br><b>Description:</
+ b> Arraignment<br><b>Party:</b> Harding\, Joshua T.<br><b>AUSA:</b> Peters
+ on / Howard / Emmi<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-0162
+ 5-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><
+ b>Party:</b> Hunt\, John W.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b
+ > McDonald<br><br><b>Case:</b> 5:26-mj-02585-KS<br><b>Location:</b> Courtr
+ oom<br><b>Description:</b> Initial Appearance<br><b>Party:</b> Velasco-Gar
+ cia\, Oscar<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b> Bulla
+ rd<br><br><b>Case:</b> 5:26-mj-02685-KS<br><b>Location:</b> Courtroom<br><
+ b>Description:</b> Initial Appearance<br><b>Party:</b> Harris\, John D.<br
+ ><b>AUSA:</b> Howard / Peterson / Emmi<br><br><b>Case:</b> 5:26-mj-02583-K
+ S<br><b>Location:</b> Courtroom<br><b>Description:</b> Initial Appearance<
+ br><b>Party:</b> Ruiz Suarez\, Giovana D.<br><b>AUSA:</b> Howard / Peterso
+ n / Emmi<br><br><b>Case:</b> 5:26-mj-02632-KS<br><b>Location:</b> Courtroo
+ m<br><b>Description:</b> Initial Appearance<br><b>Party:</b> Nichols\, Dar
+ in Kyree<br><b>AUSA:</b> Howard / Emmi / Peterson<br><br><b>Case:</b> 5:26
+ -mj-02627-KS<br><b>Location:</b> Courtroom<br><b>Description:</b> Initial 
+ Appearance<br><b>Party:</b> Louine\, Emmanuel P.J.<br><b>AUSA:</b> Howard 
+ / Emmi / Peterson<br><br><b>Case:</b> 5:26-mj-02673-KS<br><b>Location:</b>
+  Courtroom<br><b>Description:</b> Initial Appearance<br><b>Party:</b> Gagl
+ iardi\, William T.<br><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b
+ > Vidunas<br><br><b>Case:</b> 5:26-mj-02007-KS<br><b>Location:</b> Courtro
+ om<br><b>Description:</b> Motion Hearing<br><b>Party:</b> Ensor\, Kevin C.
+ <br><b>AUSA:</b> Duarte / Howard / Devney<br><b>ATTY:</b> Murray<br><br><b
+ >Case:</b> 5:25-mj-02288-KS<br><b>Location:</b> Courtroom<br><b>Descriptio
+ n:</b> Preliminary Revocation Hearing<br><b>Party:</b> Clarida\, Andra T.<
+ br><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:26-mj-01001-KS<br><b>Locatio
+ n:</b> Courtroom<br><b>Description:</b> Preliminary Revocation Hearing<br>
+ <b>Party:</b> Cannon\, Dylan Wayne<br><b>AUSA:</b> Devney / King<br><b>ATT
+ Y:</b> McDonald<br><br><b>Case:</b> 5:26-mj-01750-KS<br><b>Location:</b> C
+ ourtroom<br><b>Description:</b> Revocation Probation-Final Hrg<br><b>Party
+ :</b> Jones\, Monerville D.<br><b>AUSA:</b> Duarte / Devney<br><b>ATTY:</b
+ > Courie / McDonald<br><br><b>Case:</b> 5:26-mj-01245-KS<br><b>Location:</
+ b> Courtroom<br><b>Description:</b> Revocation Probation-Final Hrg<br><b>P
+ arty:</b> Diggs\, Timothy E.<br><b>AUSA:</b> Devney<br><b>ATTY:</b> McDona
+ ld<br><br><b>Case:</b> 5:25-mj-02055-KS<br><b>Location:</b> Courtroom<br><
+ b>Description:</b> Revocation Probation-Final Hrg<br><b>Party:</b> Zabokrt
+ sky\, Lane G.<br><b>AUSA:</b> Stark<br><b>ATTY:</b> McDonald<br><br><b>Cas
+ e:</b> 5:25-mj-02449-KS<br><b>Location:</b> Courtroom<br><b>Description:</
+ b> Status Conference<br><b>Party:</b> Matthews\, Rebecca A.<br><b>AUSA:</b
+ > Duarte / Howard<br><b>ATTY:</b> Courie<br><br>Source: EDNC Court Schedul
+ e (unofficial - subject to change\; verify with judge's case manager).
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:be81ae99-4ccf-5c5d-b77d-11191f6d377e@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T140000
 DTEND;TZID=America/New_York:20270112T160000
 SUMMARY:Judge Swank: Bench Trial
@@ -1365,7 +1366,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:66aab791-d4f4-5213-9546-449a29da328f@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270119T100000
 DTEND;TZID=America/New_York:20270119T120000
 SUMMARY:Judge Swank: Detention Hearing
@@ -1385,7 +1386,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:4bd9c4c8-0f1c-5e56-87d0-273c5e7c85a1@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270121T100000
 DTEND;TZID=America/New_York:20270121T120000
 SUMMARY:Judge Swank: Bench Trial
@@ -1405,7 +1406,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:af20de38-9194-59aa-8e4f-3b2a983e4401@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270126T100000
 DTEND;TZID=America/New_York:20270126T120000
 SUMMARY:Judge Gates: Bond Hearing
@@ -1425,7 +1426,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:f2181ed3-b8ce-5c4a-af07-bc63aa352846@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270104T103000
 DTEND;TZID=America/New_York:20270104T123000
 SUMMARY:Judge Gates: Initial Appearance
@@ -1446,16 +1447,16 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:3e9ef149-5034-58f9-b082-efcc78eb6a4d@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T103000
 DTEND;TZID=America/New_York:20270106T123000
 SUMMARY:Judge Gates: Detention Hearing / Preliminary Revocation Hearing
 LOCATION:Terry Sanford Federal Building\, 310 New Bern Ave\, Raleigh\, NC 2
  7601
-DESCRIPTION:Case: 5:26-cr-00277-M-KS\nLocation: 6th Floor Courtroom\nDescri
- ption: Detention Hearing\nParty: Fields\, Keshawn\nAUSA: Marsh\n\nCase: 5:
- 26-mj-02875-BM\nLocation: 6th Floor Courtroom\nDescription: Detention Hear
- ing\nParty: Mireles\, Cesar (*Interpreter Needed)\nAUSA: Cassidy\n\nCase: 
+DESCRIPTION:Case: 5:26-mj-02875-BM\nLocation: 6th Floor Courtroom\nDescript
+ ion: Detention Hearing\nParty: Mireles\, Cesar (*Interpreter Needed)\nAUSA
+ : Cassidy\n\nCase: 5:26-cr-00277-M-KS\nLocation: 6th Floor Courtroom\nDesc
+ ription: Detention Hearing\nParty: Fields\, Keshawn\nAUSA: Marsh\n\nCase: 
  5:26-cr-00283-M-RJ\nLocation: 6th Floor Courtroom\nDescription: Detention 
  Hearing\nParty: Mireles\, Cesar Enrique (*Interpreter Needed)\nAUSA: Colem
  an\n\nCase: 5:26-cr-00283-M-RJ\nLocation: 6th Floor Courtroom\nDescription
@@ -1466,12 +1467,12 @@ DESCRIPTION:Case: 5:26-cr-00277-M-KS\nLocation: 6th Floor Courtroom\nDescri
  reliminary Revocation Hearing\nParty: Mireles\, Cesar (*Interpreter Needed
  )\nAUSA: Cassidy\n\nSource: EDNC Court Schedule (unofficial - subject to c
  hange\; verify with judge's case manager).
-X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-cr-00277-M-KS<br><b>Location
- :</b> 6th Floor Courtroom<br><b>Description:</b> Detention Hearing<br><b>P
- arty:</b> Fields\, Keshawn<br><b>AUSA:</b> Marsh<br><br><b>Case:</b> 5:26-
- mj-02875-BM<br><b>Location:</b> 6th Floor Courtroom<br><b>Description:</b>
-  Detention Hearing<br><b>Party:</b> Mireles\, Cesar (*Interpreter Needed)<
- br><b>AUSA:</b> Cassidy<br><br><b>Case:</b> 5:26-cr-00283-M-RJ<br><b>Locat
+X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-02875-BM<br><b>Location:<
+ /b> 6th Floor Courtroom<br><b>Description:</b> Detention Hearing<br><b>Par
+ ty:</b> Mireles\, Cesar (*Interpreter Needed)<br><b>AUSA:</b> Cassidy<br><
+ br><b>Case:</b> 5:26-cr-00277-M-KS<br><b>Location:</b> 6th Floor Courtroom
+ <br><b>Description:</b> Detention Hearing<br><b>Party:</b> Fields\, Keshaw
+ n<br><b>AUSA:</b> Marsh<br><br><b>Case:</b> 5:26-cr-00283-M-RJ<br><b>Locat
  ion:</b> 6th Floor Courtroom<br><b>Description:</b> Detention Hearing<br><
  b>Party:</b> Mireles\, Cesar Enrique (*Interpreter Needed)<br><b>AUSA:</b>
   Coleman<br><br><b>Case:</b> 5:26-cr-00283-M-RJ<br><b>Location:</b> 6th Fl
@@ -1490,7 +1491,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:708c4456-bd68-57a0-a875-b09fa9356f42@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270107T103000
 DTEND;TZID=America/New_York:20270107T123000
 SUMMARY:Judge Gates: Detention Hearing
@@ -1511,7 +1512,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:bced12cc-cfc4-57f5-bdc1-9496e61e64d2@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270107T103000
 DTEND;TZID=America/New_York:20270107T123000
 SUMMARY:Judge Jones: Preliminary Revocation Hearing
@@ -1534,18 +1535,18 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:ab929be0-2228-5908-b771-dfa933f7638d@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270111T093000
 DTEND;TZID=America/New_York:20270111T113000
 SUMMARY:Judge Jones: Arraignment / Motion Hearing
 LOCATION:United States Courthouse\, 413 Middle Street\, New Bern\, NC 28560
 DESCRIPTION:Case: 5:26-cr-00254-FL-RN\nLocation: Hearing Room\nDescription:
   Arraignment\nParty: Castaneda-Orozco\, Gonzalo (*Interpreter Needed)\nAUS
- A: Cyrus\nATTY: Salmon\n\nCase: 5:26-cr-00026-FL-BM\nLocation: Hearing Roo
- m\nDescription: Arraignment\nParty: Lopez-Garcia\, Leonel (*Interpreter Ne
- eded)\nAUSA: Loeser\nATTY: Wilson\n\nCase: 7:25-cr-00043-FL-KS\nLocation: 
- Hearing Room\nDescription: Arraignment\nParty: Cintron\, John\nAUSA: Renz\
- nATTY: Greene\n\nCase: 5:19-cr-00347-FL\nLocation: Hearing Room\nDescripti
+ A: Cyrus\nATTY: Salmon\n\nCase: 7:25-cr-00043-FL-KS\nLocation: Hearing Roo
+ m\nDescription: Arraignment\nParty: Cintron\, John\nAUSA: Renz\nATTY: Gree
+ ne\n\nCase: 5:26-cr-00026-FL-BM\nLocation: Hearing Room\nDescription: Arra
+ ignment\nParty: Lopez-Garcia\, Leonel (*Interpreter Needed)\nAUSA: Loeser\
+ nATTY: Wilson\n\nCase: 5:19-cr-00347-FL\nLocation: Hearing Room\nDescripti
  on: Arraignment\nParty: Hernandez-Castellano\, Byron (*Interpreter Needed)
  \nAUSA: Warlick\nATTY: Todd\n\nCase: 5:25-cr-00139-FL-RJ\nLocation: Hearin
  g Room\nDescription: Arraignment\nParty: Lee\, Stacey Allan\nAUSA: Dodson\
@@ -1564,12 +1565,12 @@ DESCRIPTION:Case: 5:26-cr-00254-FL-RN\nLocation: Hearing Room\nDescription:
 X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-cr-00254-FL-RN<br><b>Locatio
  n:</b> Hearing Room<br><b>Description:</b> Arraignment<br><b>Party:</b> Ca
  staneda-Orozco\, Gonzalo (*Interpreter Needed)<br><b>AUSA:</b> Cyrus<br><b
- >ATTY:</b> Salmon<br><br><b>Case:</b> 5:26-cr-00026-FL-BM<br><b>Location:<
- /b> Hearing Room<br><b>Description:</b> Arraignment<br><b>Party:</b> Lopez
- -Garcia\, Leonel (*Interpreter Needed)<br><b>AUSA:</b> Loeser<br><b>ATTY:<
- /b> Wilson<br><br><b>Case:</b> 7:25-cr-00043-FL-KS<br><b>Location:</b> Hea
- ring Room<br><b>Description:</b> Arraignment<br><b>Party:</b> Cintron\, Jo
- hn<br><b>AUSA:</b> Renz<br><b>ATTY:</b> Greene<br><br><b>Case:</b> 5:19-cr
+ >ATTY:</b> Salmon<br><br><b>Case:</b> 7:25-cr-00043-FL-KS<br><b>Location:<
+ /b> Hearing Room<br><b>Description:</b> Arraignment<br><b>Party:</b> Cintr
+ on\, John<br><b>AUSA:</b> Renz<br><b>ATTY:</b> Greene<br><br><b>Case:</b> 
+ 5:26-cr-00026-FL-BM<br><b>Location:</b> Hearing Room<br><b>Description:</b
+ > Arraignment<br><b>Party:</b> Lopez-Garcia\, Leonel (*Interpreter Needed)
+ <br><b>AUSA:</b> Loeser<br><b>ATTY:</b> Wilson<br><br><b>Case:</b> 5:19-cr
  -00347-FL<br><b>Location:</b> Hearing Room<br><b>Description:</b> Arraignm
  ent<br><b>Party:</b> Hernandez-Castellano\, Byron (*Interpreter Needed)<br
  ><b>AUSA:</b> Warlick<br><b>ATTY:</b> Todd<br><br><b>Case:</b> 5:25-cr-001
@@ -1596,7 +1597,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:7232799b-33d5-567d-a1c0-2ddf1f1f715b@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270111T133000
 DTEND;TZID=America/New_York:20270111T153000
 SUMMARY:Judge Jones: Arraignment
@@ -1654,7 +1655,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:7913a230-68d5-565d-b8b6-d5d87507c6c4@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T093000
 DTEND;TZID=America/New_York:20270112T113000
 SUMMARY:Judge Jones: Arraignment / Plea to Criminal Information
@@ -1698,17 +1699,17 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:0bdbf20d-ed15-597c-8c59-48b5f5b2041d@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T133000
 DTEND;TZID=America/New_York:20270112T153000
 SUMMARY:Judge Jones: Arraignment / Plea to Criminal Information
 LOCATION:United States Courthouse\, 413 Middle Street\, New Bern\, NC 28560
-DESCRIPTION:Case: 5:26-cr-00167-FL-BM\nLocation: Hearing Room\nDescription:
-  Arraignment\nParty: McComas\, John\nAUSA: McKnight / Kelly\nATTY: Hill\, 
- III\n\nCase: 7:26-cr-00032-FL-RN\nLocation: Hearing Room\nDescription: Arr
- aignment\nParty: Jurgensen\, Jasent\nAUSA: Cyrus\nATTY: Donahue\n\nCase: 7
- :26-cr-00079-FL-BM\nLocation: Hearing Room\nDescription: Arraignment\nPart
- y: Leggett\, Dusty\nAUSA: Severo\nATTY: Fitzpatrick\n\nCase: 7:26-cr-00053
+DESCRIPTION:Case: 7:26-cr-00032-FL-RN\nLocation: Hearing Room\nDescription:
+  Arraignment\nParty: Jurgensen\, Jasent\nAUSA: Cyrus\nATTY: Donahue\n\nCas
+ e: 7:26-cr-00079-FL-BM\nLocation: Hearing Room\nDescription: Arraignment\n
+ Party: Leggett\, Dusty\nAUSA: Severo\nATTY: Fitzpatrick\n\nCase: 5:26-cr-0
+ 0167-FL-BM\nLocation: Hearing Room\nDescription: Arraignment\nParty: McCom
+ as\, John\nAUSA: McKnight / Kelly\nATTY: Hill\, III\n\nCase: 7:26-cr-00053
  -FL-RJ\nLocation: Hearing Room\nDescription: Arraignment\nParty: Veney\, M
  arlon Latwan\nAUSA: Cassidy / Gerarde\nATTY: Brennan\n\nCase: 4:24-cr-0006
  7-FL-BM\nLocation: Hearing Room\nDescription: Arraignment\nParty: Anthony\
@@ -1716,15 +1717,15 @@ DESCRIPTION:Case: 5:26-cr-00167-FL-BM\nLocation: Hearing Room\nDescription:
  ocation: Hearing Room\nDescription: Plea to Criminal Information\nParty: J
  ones\, Dalevele\nAUSA: Beraka\nATTY: Brennan\n\nSource: EDNC Court Schedul
  e (unofficial - subject to change\; verify with judge's case manager).
-X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-cr-00167-FL-BM<br><b>Locatio
- n:</b> Hearing Room<br><b>Description:</b> Arraignment<br><b>Party:</b> Mc
- Comas\, John<br><b>AUSA:</b> McKnight / Kelly<br><b>ATTY:</b> Hill\, III<b
- r><br><b>Case:</b> 7:26-cr-00032-FL-RN<br><b>Location:</b> Hearing Room<br
- ><b>Description:</b> Arraignment<br><b>Party:</b> Jurgensen\, Jasent<br><b
- >AUSA:</b> Cyrus<br><b>ATTY:</b> Donahue<br><br><b>Case:</b> 7:26-cr-00079
- -FL-BM<br><b>Location:</b> Hearing Room<br><b>Description:</b> Arraignment
- <br><b>Party:</b> Leggett\, Dusty<br><b>AUSA:</b> Severo<br><b>ATTY:</b> F
- itzpatrick<br><br><b>Case:</b> 7:26-cr-00053-FL-RJ<br><b>Location:</b> Hea
+X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 7:26-cr-00032-FL-RN<br><b>Locatio
+ n:</b> Hearing Room<br><b>Description:</b> Arraignment<br><b>Party:</b> Ju
+ rgensen\, Jasent<br><b>AUSA:</b> Cyrus<br><b>ATTY:</b> Donahue<br><br><b>C
+ ase:</b> 7:26-cr-00079-FL-BM<br><b>Location:</b> Hearing Room<br><b>Descri
+ ption:</b> Arraignment<br><b>Party:</b> Leggett\, Dusty<br><b>AUSA:</b> Se
+ vero<br><b>ATTY:</b> Fitzpatrick<br><br><b>Case:</b> 5:26-cr-00167-FL-BM<b
+ r><b>Location:</b> Hearing Room<br><b>Description:</b> Arraignment<br><b>P
+ arty:</b> McComas\, John<br><b>AUSA:</b> McKnight / Kelly<br><b>ATTY:</b> 
+ Hill\, III<br><br><b>Case:</b> 7:26-cr-00053-FL-RJ<br><b>Location:</b> Hea
  ring Room<br><b>Description:</b> Arraignment<br><b>Party:</b> Veney\, Marl
  on Latwan<br><b>AUSA:</b> Cassidy / Gerarde<br><b>ATTY:</b> Brennan<br><br
  ><b>Case:</b> 4:24-cr-00067-FL-BM<br><b>Location:</b> Hearing Room<br><b>D
@@ -1740,7 +1741,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:781b12eb-7f10-5ee0-8798-19d9926a1d05@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T213000
 DTEND;TZID=America/New_York:20270112T233000
 SUMMARY:Judge Jones: Arraignment
@@ -1760,7 +1761,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:2156d18a-b462-55a6-9638-50ba675dbdd4@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270113T093000
 DTEND;TZID=America/New_York:20270113T113000
 SUMMARY:Judge Jones: Arraignment
@@ -1807,7 +1808,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:80125dc1-6a3f-52a2-a02b-8780504ffc65@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270113T133000
 DTEND;TZID=America/New_York:20270113T153000
 SUMMARY:Judge Jones: Arraignment / Initial Appearance
@@ -1855,7 +1856,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:72556bab-f5e9-5963-9e1c-4207b6f11c17@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270121T100000
 DTEND;TZID=America/New_York:20270121T120000
 SUMMARY:Judge Numbers: Initial Appearance
@@ -1875,7 +1876,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:29308fda-b609-558d-b4df-fc05ff0eb20f@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T120000
 SUMMARY:Judge Numbers: Detention Hearing / Initial Appearance
@@ -1900,7 +1901,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:31384ce9-8f1a-5a24-9de6-cbaa83c70133@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270105T133000
 DTEND;TZID=America/New_York:20270105T153000
 SUMMARY:Judge Numbers: Arraignment
@@ -1942,7 +1943,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:35503359-a52d-5878-9d8a-3408cc1424f4@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T120000
 SUMMARY:Judge Numbers: Detention Hearing
@@ -1963,7 +1964,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2fa2a072-2251-506c-9706-6c7f21842465@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270108T133000
 DTEND;TZID=America/New_York:20270108T153000
 SUMMARY:Judge Numbers: Arraignment
@@ -1971,39 +1972,39 @@ LOCATION:Terry Sanford Federal Building\, 310 New Bern Ave\, Raleigh\, NC 2
  7601
 DESCRIPTION:Case: 7:25-cr-00123-D-KS\nLocation: 5th Floor Courtroom\nDescri
  ption: Arraignment\nParty: Baldwin\, Cedrique Alijujuan\nAUSA: Lester / Ja
- mes\nATTY: High\n\nCase: 5:26-cr-00143-D-RN\nLocation: 5th Floor Courtroom
- \nDescription: Arraignment\nParty: Martinez\, Domingo Cuellar\nAUSA: Van T
- rigt\nATTY: Fulton\n\nCase: 5:26-cr-00143-D-RN\nLocation: 5th Floor Courtr
- oom\nDescription: Arraignment\nParty: Morales\, Jose Gerardo\nAUSA: Van Tr
- igt\nATTY: Godwin\n\nCase: 5:26-cr-00130-D-RN\nLocation: 5th Floor Courtro
- om\nDescription: Arraignment\nParty: Hardnett\, Isa Juelz\nAUSA: Zaytoun\n
- ATTY: Dowling\n\nCase: 7:25-cr-00084-D-RN\nLocation: 5th Floor Courtroom\n
- Description: Arraignment\nParty: Brown\, William Russell\nAUSA: Liles\nATT
- Y: Gray\n\nSource: EDNC Court Schedule (unofficial - subject to change\; v
- erify with judge's case manager).
+ mes / Yelverton\nATTY: High\n\nCase: 5:26-cr-00143-D-RN\nLocation: 5th Flo
+ or Courtroom\nDescription: Arraignment\nParty: Martinez\, Domingo Cuellar\
+ nAUSA: Van Trigt\nATTY: Fulton\n\nCase: 5:26-cr-00143-D-RN\nLocation: 5th 
+ Floor Courtroom\nDescription: Arraignment\nParty: Morales\, Jose Gerardo\n
+ AUSA: Van Trigt\nATTY: Godwin\n\nCase: 5:26-cr-00130-D-RN\nLocation: 5th F
+ loor Courtroom\nDescription: Arraignment\nParty: Hardnett\, Isa Juelz\nAUS
+ A: Zaytoun\nATTY: Dowling\n\nCase: 7:25-cr-00084-D-RN\nLocation: 5th Floor
+  Courtroom\nDescription: Arraignment\nParty: Brown\, William Russell\nAUSA
+ : Liles\nATTY: Gray\n\nSource: EDNC Court Schedule (unofficial - subject t
+ o change\; verify with judge's case manager).
 X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 7:25-cr-00123-D-KS<br><b>Location
  :</b> 5th Floor Courtroom<br><b>Description:</b> Arraignment<br><b>Party:<
- /b> Baldwin\, Cedrique Alijujuan<br><b>AUSA:</b> Lester / James<br><b>ATTY
- :</b> High<br><br><b>Case:</b> 5:26-cr-00143-D-RN<br><b>Location:</b> 5th 
- Floor Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Martin
- ez\, Domingo Cuellar<br><b>AUSA:</b> Van Trigt<br><b>ATTY:</b> Fulton<br><
- br><b>Case:</b> 5:26-cr-00143-D-RN<br><b>Location:</b> 5th Floor Courtroom
- <br><b>Description:</b> Arraignment<br><b>Party:</b> Morales\, Jose Gerard
- o<br><b>AUSA:</b> Van Trigt<br><b>ATTY:</b> Godwin<br><br><b>Case:</b> 5:2
- 6-cr-00130-D-RN<br><b>Location:</b> 5th Floor Courtroom<br><b>Description:
- </b> Arraignment<br><b>Party:</b> Hardnett\, Isa Juelz<br><b>AUSA:</b> Zay
- toun<br><b>ATTY:</b> Dowling<br><br><b>Case:</b> 7:25-cr-00084-D-RN<br><b>
- Location:</b> 5th Floor Courtroom<br><b>Description:</b> Arraignment<br><b
- >Party:</b> Brown\, William Russell<br><b>AUSA:</b> Liles<br><b>ATTY:</b> 
- Gray<br><br>Source: EDNC Court Schedule (unofficial - subject to change\; 
- verify with judge's case manager).
+ /b> Baldwin\, Cedrique Alijujuan<br><b>AUSA:</b> Lester / James / Yelverto
+ n<br><b>ATTY:</b> High<br><br><b>Case:</b> 5:26-cr-00143-D-RN<br><b>Locati
+ on:</b> 5th Floor Courtroom<br><b>Description:</b> Arraignment<br><b>Party
+ :</b> Martinez\, Domingo Cuellar<br><b>AUSA:</b> Van Trigt<br><b>ATTY:</b>
+  Fulton<br><br><b>Case:</b> 5:26-cr-00143-D-RN<br><b>Location:</b> 5th Flo
+ or Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Morales\,
+  Jose Gerardo<br><b>AUSA:</b> Van Trigt<br><b>ATTY:</b> Godwin<br><br><b>C
+ ase:</b> 5:26-cr-00130-D-RN<br><b>Location:</b> 5th Floor Courtroom<br><b>
+ Description:</b> Arraignment<br><b>Party:</b> Hardnett\, Isa Juelz<br><b>A
+ USA:</b> Zaytoun<br><b>ATTY:</b> Dowling<br><br><b>Case:</b> 7:25-cr-00084
+ -D-RN<br><b>Location:</b> 5th Floor Courtroom<br><b>Description:</b> Arrai
+ gnment<br><b>Party:</b> Brown\, William Russell<br><b>AUSA:</b> Liles<br><
+ b>ATTY:</b> Gray<br><br>Source: EDNC Court Schedule (unofficial - subject 
+ to change\; verify with judge's case manager).
 TRANSP:OPAQUE
 X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
 X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:1449671c-66c5-57b2-a2b1-85b97d62f19e@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T100000
 DTEND;TZID=America/New_York:20270112T120000
 SUMMARY:Judge Numbers: Bond Hearing
@@ -2024,7 +2025,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:f55fe18b-fd94-5aa9-b418-1c34eeaed19f@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270119T100000
 DTEND;TZID=America/New_York:20270119T120000
 SUMMARY:Judge Numbers: Evidentiary Hearing
@@ -2045,69 +2046,69 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:7104324e-1a5f-5c66-9732-c8c9f48ab9e0@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270120T080000
 DTEND;TZID=America/New_York:20270120T100000
 SUMMARY:Judge Numbers: Arraignment / Revocation Probation-Final Hrg
 LOCATION:United States Courthouse\, 301 Green Street\, Fayetteville\, NC 28
  302
-DESCRIPTION:Case: 5:26-mj-02226-RN\nLocation: Courtroom\nDescription: Arrai
- gnment\nParty: Makia\, Peter\nAUSA: Howard\nATTY: MacRae\n\nCase: 5:26-mj-
- 02344-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Morales-Ru
- bio\, Rubi\nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5:26-mj-
- 01822-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Molina Luc
- as\, Sonia\nAUSA: Devney / Duarte\nATTY: Dualan\n\nCase: 5:26-mj-02536-RN\
- nLocation: Courtroom\nDescription: Arraignment\nParty: Montano\, Carlos\nA
- USA: Emmi / Howard / Peterson\nATTY: McDonald\n\nCase: 5:26-mj-02091-RN\nL
- ocation: Courtroom\nDescription: Arraignment\nParty: Del Castillo\, Gabrie
- l\nAUSA: Devney / Howard / Duarte\nATTY: Vidunas\n\nCase: 5:26-mj-02329-RN
- \nLocation: Courtroom\nDescription: Arraignment\nParty: Aradillas\, Sarai\
- nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5:26-mj-02070-RN\nL
- ocation: Courtroom\nDescription: Arraignment\nParty: Valdez\, Richard\nAUS
- A: Devney / Howard / Duarte\nATTY: Courie\n\nCase: 5:26-mj-01921-RN\nLocat
- ion: Courtroom\nDescription: Arraignment\nParty: Ford\, Charalene\nAUSA: D
- uarte / Devney / Howard\n\nCase: 5:26-mj-02078-RN\nLocation: Courtroom\nDe
- scription: Arraignment\nParty: McRae\, Dominique A.\nAUSA: Devney / Howard
-  / Duarte\nATTY: Crosby\n\nCase: 5:26-mj-01922-RN\nLocation: Courtroom\nDe
- scription: Arraignment\nParty: Hatcher\, Marcus A.\nAUSA: Devney / Duarte\
- nATTY: Murray\n\nCase: 5:26-mj-01917-RN\nLocation: Courtroom\nDescription:
-  Arraignment\nParty: Almeyda\, Miguel A.\nAUSA: Devney / Duarte\nATTY: Cro
- sby\n\nCase: 5:26-mj-01797-RN\nLocation: Courtroom\nDescription: Arraignme
- nt\nParty: Walker\, Rashad A.\nAUSA: Duarte\nATTY: Bullard\n\nCase: 5:26-m
- j-02525-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Kniffin\
- , Brea A.\nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n\nCase: 5:26-mj-0
+DESCRIPTION:Case: 5:26-mj-02091-RN\nLocation: Courtroom\nDescription: Arrai
+ gnment\nParty: Del Castillo\, Gabriel\nAUSA: Devney / Howard / Duarte\nATT
+ Y: Vidunas\n\nCase: 5:26-mj-01921-RN\nLocation: Courtroom\nDescription: Ar
+ raignment\nParty: Ford\, Charalene\nAUSA: Duarte / Devney / Howard\n\nCase
+ : 5:26-mj-02226-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: 
+ Makia\, Peter\nAUSA: Howard\nATTY: MacRae\n\nCase: 5:26-mj-02070-RN\nLocat
+ ion: Courtroom\nDescription: Arraignment\nParty: Valdez\, Richard\nAUSA: D
+ evney / Howard / Duarte\nATTY: Courie\n\nCase: 5:26-mj-01822-RN\nLocation:
+  Courtroom\nDescription: Arraignment\nParty: Molina Lucas\, Sonia\nAUSA: D
+ evney / Duarte\nATTY: Dualan\n\nCase: 5:26-mj-02329-RN\nLocation: Courtroo
+ m\nDescription: Arraignment\nParty: Aradillas\, Sarai\nAUSA: Emmi / Howard
+  / Peterson\nATTY: Courie\n\nCase: 5:26-mj-02344-RN\nLocation: Courtroom\n
+ Description: Arraignment\nParty: Morales-Rubio\, Rubi\nAUSA: Emmi / Howard
+  / Peterson\nATTY: Courie\n\nCase: 5:26-mj-02536-RN\nLocation: Courtroom\n
+ Description: Arraignment\nParty: Montano\, Carlos\nAUSA: Emmi / Howard / P
+ eterson\nATTY: McDonald\n\nCase: 5:26-mj-02525-RN\nLocation: Courtroom\nDe
+ scription: Arraignment\nParty: Kniffin\, Brea A.\nAUSA: Emmi / Howard / Pe
+ terson\nATTY: Courie\n\nCase: 5:26-mj-01917-RN\nLocation: Courtroom\nDescr
+ iption: Arraignment\nParty: Almeyda\, Miguel A.\nAUSA: Devney / Duarte\nAT
+ TY: Crosby\n\nCase: 5:26-mj-02078-RN\nLocation: Courtroom\nDescription: Ar
+ raignment\nParty: McRae\, Dominique A.\nAUSA: Devney / Howard / Duarte\nAT
+ TY: Crosby\n\nCase: 5:26-mj-01922-RN\nLocation: Courtroom\nDescription: Ar
+ raignment\nParty: Hatcher\, Marcus A.\nAUSA: Devney / Duarte\nATTY: Murray
+ \n\nCase: 5:26-mj-01797-RN\nLocation: Courtroom\nDescription: Arraignment\
+ nParty: Walker\, Rashad A.\nAUSA: Duarte\nATTY: Bullard\n\nCase: 5:26-mj-0
  2026-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Reyes\, Dar
  llyng Antonio\nAUSA: Howard / Duarte / Devney\nATTY: Murray\n\nCase: 5:26-
  mj-02229-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Martine
  z\, Jose Armundo\nAUSA: Howard\nATTY: Murray\n\nCase: 5:26-mj-02173-RN\nLo
  cation: Courtroom\nDescription: Arraignment\nParty: McCargo\, Kyle B.\nAUS
- A: Howard\n\nCase: 5:26-mj-01925-RN\nLocation: Courtroom\nDescription: Arr
- aignment\nParty: Webber\, Liam B.\nAUSA: Devney / Duarte\nATTY: Murray\n\n
- Case: 5:26-mj-02267-RN\nLocation: Courtroom\nDescription: Arraignment\nPar
- ty: Jager\, Makayla B.\nAUSA: Howard\nATTY: Murray\n\nCase: 5:26-mj-01806-
- RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Mentzer\, Scott 
- C.\nAUSA: Howard / Duarte\nATTY: Hill\n\nCase: 5:26-mj-01798-RN\nLocation:
-  Courtroom\nDescription: Arraignment\nParty: Galan-Gonzalez\, Junior C.\nA
- USA: Duarte\nATTY: Bullard\n\nCase: 5:26-mj-01823-RN\nLocation: Courtroom\
+ A: Howard\n\nCase: 5:26-mj-02267-RN\nLocation: Courtroom\nDescription: Arr
+ aignment\nParty: Jager\, Makayla B.\nAUSA: Howard\nATTY: Murray\n\nCase: 5
+ :26-mj-01925-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Web
+ ber\, Liam B.\nAUSA: Devney / Duarte\nATTY: Murray\n\nCase: 5:26-mj-01798-
+ RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Galan-Gonzalez\,
+  Junior C.\nAUSA: Duarte\nATTY: Bullard\n\nCase: 5:26-mj-01806-RN\nLocatio
+ n: Courtroom\nDescription: Arraignment\nParty: Mentzer\, Scott C.\nAUSA: H
+ oward / Duarte\nATTY: Hill\n\nCase: 5:26-mj-01823-RN\nLocation: Courtroom\
  nDescription: Arraignment\nParty: Seal\, Felicia Cheyenne\nAUSA: Devney / 
  Duarte\nATTY: Courie\n\nCase: 5:26-mj-01796-RN\nLocation: Courtroom\nDescr
  iption: Arraignment\nParty: Sanchez Montoya\, Nestor Daniel\nAUSA: Duarte\
  nATTY: Courie\n\nCase: 5:26-mj-02031-RN\nLocation: Courtroom\nDescription:
   Arraignment\nParty: Josma\, Besky E.\nAUSA: howard / Duarte / Devney\nATT
- Y: Murray\n\nCase: 5:26-mj-02122-RN\nLocation: Courtroom\nDescription: Arr
- aignment\nParty: Williams\, Alexandria E.\nATTY: Murray\n\nCase: 5:26-mj-0
- 2024-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Harris\, Ja
- ekwon E.\nAUSA: Howard / Duarte / Devney\nATTY: Murray\n\nCase: 5:26-mj-01
- 736-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Hutchinson-L
- aBoy\, Isiah E.\nAUSA: Duarte\nATTY: Crosby\n\nCase: 5:26-mj-01810-RN\nLoc
- ation: Courtroom\nDescription: Arraignment\nParty: Kmiec\, Natasha E.\nAUS
- A: Duarte\nATTY: Dualan\n\nCase: 5:26-mj-02342-RN\nLocation: Courtroom\nDe
- scription: Arraignment\nParty: Cutler\, Grant E.\nAUSA: Emmi / Howard / Pe
- terson\nATTY: Courie\n\nCase: 5:26-mj-02529-RN\nLocation: Courtroom\nDescr
- iption: Arraignment\nParty: Villanueva\, Jacob E.\nAUSA: Emmi / Howard / P
- eterson\nATTY: Murray\n\nCase: 5:26-mj-02524-RN\nLocation: Courtroom\nDesc
- ription: Arraignment\nParty: Palenzuela\, Angel E.\nAUSA: Howard / Emmi / 
- Peterson\n\nCase: 5:26-mj-02088-RN\nLocation: Courtroom\nDescription: Arra
+ Y: Murray\n\nCase: 5:26-mj-02024-RN\nLocation: Courtroom\nDescription: Arr
+ aignment\nParty: Harris\, Jaekwon E.\nAUSA: Howard / Duarte / Devney\nATTY
+ : Murray\n\nCase: 5:26-mj-02342-RN\nLocation: Courtroom\nDescription: Arra
+ ignment\nParty: Cutler\, Grant E.\nAUSA: Emmi / Howard / Peterson\nATTY: C
+ ourie\n\nCase: 5:26-mj-02122-RN\nLocation: Courtroom\nDescription: Arraign
+ ment\nParty: Williams\, Alexandria E.\nATTY: Murray\n\nCase: 5:26-mj-02529
+ -RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Villanueva\, Ja
+ cob E.\nAUSA: Emmi / Howard / Peterson\nATTY: Murray\n\nCase: 5:26-mj-0252
+ 4-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Palenzuela\, A
+ ngel E.\nAUSA: Howard / Emmi / Peterson\n\nCase: 5:26-mj-01736-RN\nLocatio
+ n: Courtroom\nDescription: Arraignment\nParty: Hutchinson-LaBoy\, Isiah E.
+ \nAUSA: Duarte\nATTY: Crosby\n\nCase: 5:26-mj-01810-RN\nLocation: Courtroo
+ m\nDescription: Arraignment\nParty: Kmiec\, Natasha E.\nAUSA: Duarte\nATTY
+ : Dualan\n\nCase: 5:26-mj-02088-RN\nLocation: Courtroom\nDescription: Arra
  ignment\nParty: Mitchell\, Alvin Elijah\nAUSA: Devney / Howard / Duarte\nA
  TTY: Courie\n\nCase: 5:26-mj-02268-RN\nLocation: Courtroom\nDescription: A
  rraignment\nParty: Williams\, Phillip G.\nAUSA: Howard\nATTY: McDonald\n\n
@@ -2116,39 +2117,39 @@ DESCRIPTION:Case: 5:26-mj-02226-RN\nLocation: Courtroom\nDescription: Arrai
  \nCase: 5:26-mj-02169-RN\nLocation: Courtroom\nDescription: Arraignment\nP
  arty: Karriem\, Mya I.\nAUSA: Howard\nATTY: Bullard\n\nCase: 5:26-mj-02413
  -RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Crawford\, Irij
- ah I.\nAUSA: howard / Emmi / Peterson\n\nCase: 5:26-mj-02532-RN\nLocation:
-  Courtroom\nDescription: Arraignment\nParty: Stewart\, Carl J.\nAUSA: Emmi
-  / Howard / Peterson\nATTY: Vidunas\n\nCase: 5:26-mj-02052-RN\nLocation: C
- ourtroom\nDescription: Arraignment\nParty: Johnson\, Jason J.\nAUSA: Devne
- y / Howard / Duarte\nATTY: McDonald\n\nCase: 5:26-mj-02032-RN\nLocation: C
- ourtroom\nDescription: Arraignment\nParty: Wilson\, Sherniece J.\nAUSA: De
- vney / Howard / Duarte\nATTY: McDonald\n\nCase: 5:26-mj-02093-RN\nLocation
- : Courtroom\nDescription: Arraignment\nParty: Murray\, Chiquanna J.\nAUSA:
-  Devney / Howard / Duarte\nATTY: Murray\n\nCase: 5:26-mj-02227-RN\nLocatio
- n: Courtroom\nDescription: Arraignment\nParty: Shaw\, Nicholas J.\nAUSA: H
- oward\nATTY: Murray\n\nCase: 5:26-mj-02090-RN\nLocation: Courtroom\nDescri
+ ah I.\nAUSA: howard / Emmi / Peterson\n\nCase: 5:26-mj-02093-RN\nLocation:
+  Courtroom\nDescription: Arraignment\nParty: Murray\, Chiquanna J.\nAUSA: 
+ Devney / Howard / Duarte\nATTY: Murray\n\nCase: 5:26-mj-02032-RN\nLocation
+ : Courtroom\nDescription: Arraignment\nParty: Wilson\, Sherniece J.\nAUSA:
+  Devney / Howard / Duarte\nATTY: McDonald\n\nCase: 5:26-mj-02227-RN\nLocat
+ ion: Courtroom\nDescription: Arraignment\nParty: Shaw\, Nicholas J.\nAUSA:
+  Howard\nATTY: Murray\n\nCase: 5:26-mj-02052-RN\nLocation: Courtroom\nDesc
+ ription: Arraignment\nParty: Johnson\, Jason J.\nAUSA: Devney / Howard / D
+ uarte\nATTY: McDonald\n\nCase: 5:26-mj-02532-RN\nLocation: Courtroom\nDesc
+ ription: Arraignment\nParty: Stewart\, Carl J.\nAUSA: Emmi / Howard / Pete
+ rson\nATTY: Vidunas\n\nCase: 5:26-mj-02090-RN\nLocation: Courtroom\nDescri
  ption: Arraignment\nParty: Haye\, Alma J.\nAUSA: Devney / Howard / Duarte\
  nATTY: Murray\n\nCase: 5:26-mj-02410-RN\nLocation: Courtroom\nDescription:
   Arraignment\nParty: Diaz Negron\, Edgardo Jose\nAUSA: Emmi / Howard / Pet
  erson\nATTY: McDonald\n\nCase: 5:26-mj-01815-RN\nLocation: Courtroom\nDesc
  ription: Arraignment\nParty: Morriss\, York L.\nAUSA: Duarte\nATTY: Courie
- \n\nCase: 5:26-mj-02298-RN\nLocation: Courtroom\nDescription: Arraignment\
- nParty: McInnis\, April L.\nAUSA: Peterson / Howard / Emmi\nATTY: Murray\n
- \nCase: 5:26-mj-02333-RN\nLocation: Courtroom\nDescription: Arraignment\nP
- arty: Rivera\, Makiel L.\nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n\n
+ \n\nCase: 5:26-mj-02333-RN\nLocation: Courtroom\nDescription: Arraignment\
+ nParty: Rivera\, Makiel L.\nAUSA: Emmi / Howard / Peterson\nATTY: Courie\n
+ \nCase: 5:26-mj-02298-RN\nLocation: Courtroom\nDescription: Arraignment\nP
+ arty: McInnis\, April L.\nAUSA: Peterson / Howard / Emmi\nATTY: Murray\n\n
  Case: 5:26-mj-01801-RN\nLocation: Courtroom\nDescription: Arraignment\nPar
  ty: McClary\, Kenneth Lamont\nAUSA: Duarte\nATTY: McDonald\n\nCase: 5:26-m
  j-02411-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Mayberry
  \, Aydin Lee\nAUSA: Emmi / Howard / Peterson\nATTY: Murray\n\nCase: 5:26-m
- j-02341-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Earley\,
-  Lisa M.\nAUSA: Emmi / Howard / Peterson\nATTY: Dualan\n\nCase: 5:26-mj-01
- 805-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Tyson\, John
-  M.\nAUSA: Duarte\n\nCase: 5:26-mj-02421-RN\nLocation: Courtroom\nDescript
- ion: Arraignment\nParty: Roberts\, Misty M.\nAUSA: Emmi / Howard / Peterso
- n\nATTY: Murray\n\nCase: 5:26-mj-02537-RN\nLocation: Courtroom\nDescriptio
- n: Arraignment\nParty: Ngong\, Manyel M.\nAUSA: Emmi / Howard / Peterson\n
- ATTY: Vidunas\n\nCase: 5:26-mj-02077-RN\nLocation: Courtroom\nDescription:
-  Arraignment\nParty: Melendez\, Adrian M.\nATTY: Dualan\n\nCase: 5:26-mj-0
+ j-02537-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Ngong\, 
+ Manyel M.\nAUSA: Emmi / Howard / Peterson\nATTY: Vidunas\n\nCase: 5:26-mj-
+ 02341-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Earley\, L
+ isa M.\nAUSA: Emmi / Howard / Peterson\nATTY: Dualan\n\nCase: 5:26-mj-0207
+ 7-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Melendez\, Adr
+ ian M.\nATTY: Dualan\n\nCase: 5:26-mj-02421-RN\nLocation: Courtroom\nDescr
+ iption: Arraignment\nParty: Roberts\, Misty M.\nAUSA: Emmi / Howard / Pete
+ rson\nATTY: Murray\n\nCase: 5:26-mj-01805-RN\nLocation: Courtroom\nDescrip
+ tion: Arraignment\nParty: Tyson\, John M.\nAUSA: Duarte\n\nCase: 5:26-mj-0
  1816-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Webster\, S
  teven P.\nAUSA: Duarte\nATTY: Plyler\n\nCase: 5:26-mj-02074-RN\nLocation: 
  Courtroom\nDescription: Arraignment\nParty: Anderson\, Isaac R.\nAUSA: Dev
@@ -2158,20 +2159,20 @@ DESCRIPTION:Case: 5:26-mj-02226-RN\nLocation: Courtroom\nDescription: Arrai
  tion: Courtroom\nDescription: Arraignment\nParty: Johnson-Williams\, Kayan
  a R.\nAUSA: Howard\nATTY: Dualan\n\nCase: 5:26-mj-01408-RN\nLocation: Cour
  troom\nDescription: Arraignment\nParty: Davis\, Sharaina R.\nAUSA: Howard\
- nATTY: Courie\n\nCase: 5:26-mj-02027-RN\nLocation: Courtroom\nDescription:
-  Arraignment\nParty: Chambers\, Madison S.\nAUSA: Devney / Howard / Duarte
- \nATTY: Courie\n\nCase: 5:26-mj-02092-RN\nLocation: Courtroom\nDescription
- : Arraignment\nParty: Peace\, Colby S.\nAUSA: Devney / Howard / Duarte\nAT
- TY: Dualan\n\nCase: 5:26-mj-02228-RN\nLocation: Courtroom\nDescription: Ar
- raignment\nParty: Whitted\, Carmen S.\nAUSA: Howard\nATTY: Murray\n\nCase:
-  5:26-mj-02266-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: A
- lford\, Aundrea S.\nAUSA: Howard\nATTY: McDonald\n\nCase: 5:26-mj-02044-RN
+ nATTY: Courie\n\nCase: 5:26-mj-02092-RN\nLocation: Courtroom\nDescription:
+  Arraignment\nParty: Peace\, Colby S.\nAUSA: Devney / Howard / Duarte\nATT
+ Y: Dualan\n\nCase: 5:26-mj-02228-RN\nLocation: Courtroom\nDescription: Arr
+ aignment\nParty: Whitted\, Carmen S.\nAUSA: Howard\nATTY: Murray\n\nCase: 
+ 5:26-mj-02266-RN\nLocation: Courtroom\nDescription: Arraignment\nParty: Al
+ ford\, Aundrea S.\nAUSA: Howard\nATTY: McDonald\n\nCase: 5:26-mj-02027-RN\
+ nLocation: Courtroom\nDescription: Arraignment\nParty: Chambers\, Madison 
+ S.\nAUSA: Devney / Howard / Duarte\nATTY: Courie\n\nCase: 5:26-mj-02044-RN
  \nLocation: Courtroom\nDescription: Arraignment\nParty: Anderson\, De'ara 
- T\nAUSA: Howard / Duarte / Devney\nATTY: McDonald\n\nCase: 5:26-mj-02528-R
- N\nLocation: Courtroom\nDescription: Arraignment\nParty: Arana\, Anthony T
- .\nAUSA: Peterson / Howard\nATTY: Murray\n\nCase: 5:26-mj-02121-RN\nLocati
- on: Courtroom\nDescription: Arraignment\nParty: Gunter\, Shaun T.\nAUSA: H
- oward\nATTY: Bullard\n\nCase: 5:26-mj-02527-RN\nLocation: Courtroom\nDescr
+ T\nAUSA: Howard / Duarte / Devney\nATTY: McDonald\n\nCase: 5:26-mj-02121-R
+ N\nLocation: Courtroom\nDescription: Arraignment\nParty: Gunter\, Shaun T.
+ \nAUSA: Howard\nATTY: Bullard\n\nCase: 5:26-mj-02528-RN\nLocation: Courtro
+ om\nDescription: Arraignment\nParty: Arana\, Anthony T.\nAUSA: Peterson / 
+ Howard\nATTY: Murray\n\nCase: 5:26-mj-02527-RN\nLocation: Courtroom\nDescr
  iption: Arraignment\nParty: Braun\, Joshua W.\nAUSA: Emmi / Howard / Peter
  son\nATTY: Dualan\n\nCase: 5:26-mj-02047-RN\nLocation: Courtroom\nDescript
  ion: Arraignment\nParty: Roebuck\, Cinterio W.\nAUSA: Devney / Howard / Du
@@ -2181,41 +2182,41 @@ DESCRIPTION:Case: 5:26-mj-02226-RN\nLocation: Courtroom\nDescription: Arrai
  n: Revocation Probation-Final Hrg\nParty: Lara\, Angel G.\nAUSA: Duarte\nA
  TTY: Murray\n\nSource: EDNC Court Schedule (unofficial - subject to change
  \; verify with judge's case manager).
-X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-02226-RN<br><b>Location:<
- /b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Makia\, 
- Peter<br><b>AUSA:</b> Howard<br><b>ATTY:</b> MacRae<br><br><b>Case:</b> 5:
- 26-mj-02344-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraig
- nment<br><b>Party:</b> Morales-Rubio\, Rubi<br><b>AUSA:</b> Emmi / Howard 
- / Peterson<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-01822-RN<br>
- <b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:
- </b> Molina Lucas\, Sonia<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> 
- Dualan<br><br><b>Case:</b> 5:26-mj-02536-RN<br><b>Location:</b> Courtroom<
- br><b>Description:</b> Arraignment<br><b>Party:</b> Montano\, Carlos<br><b
- >AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> McDonald<br><br><b>Cas
- e:</b> 5:26-mj-02091-RN<br><b>Location:</b> Courtroom<br><b>Description:</
- b> Arraignment<br><b>Party:</b> Del Castillo\, Gabriel<br><b>AUSA:</b> Dev
- ney / Howard / Duarte<br><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:26-mj-
- 02329-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<
- br><b>Party:</b> Aradillas\, Sarai<br><b>AUSA:</b> Emmi / Howard / Peterso
- n<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02070-RN<br><b>Locati
- on:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Vald
- ez\, Richard<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> Cour
- ie<br><br><b>Case:</b> 5:26-mj-01921-RN<br><b>Location:</b> Courtroom<br><
- b>Description:</b> Arraignment<br><b>Party:</b> Ford\, Charalene<br><b>AUS
- A:</b> Duarte / Devney / Howard<br><br><b>Case:</b> 5:26-mj-02078-RN<br><b
+X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-02091-RN<br><b>Location:<
+ /b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Del Cast
+ illo\, Gabriel<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> Vi
+ dunas<br><br><b>Case:</b> 5:26-mj-01921-RN<br><b>Location:</b> Courtroom<b
+ r><b>Description:</b> Arraignment<br><b>Party:</b> Ford\, Charalene<br><b>
+ AUSA:</b> Duarte / Devney / Howard<br><br><b>Case:</b> 5:26-mj-02226-RN<br
+ ><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party
+ :</b> Makia\, Peter<br><b>AUSA:</b> Howard<br><b>ATTY:</b> MacRae<br><br><
+ b>Case:</b> 5:26-mj-02070-RN<br><b>Location:</b> Courtroom<br><b>Descripti
+ on:</b> Arraignment<br><b>Party:</b> Valdez\, Richard<br><b>AUSA:</b> Devn
+ ey / Howard / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-01
+ 822-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br
+ ><b>Party:</b> Molina Lucas\, Sonia<br><b>AUSA:</b> Devney / Duarte<br><b>
+ ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-02329-RN<br><b>Location:</b> 
+ Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Aradillas\, 
+ Sarai<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Courie<br><
+ br><b>Case:</b> 5:26-mj-02344-RN<br><b>Location:</b> Courtroom<br><b>Descr
+ iption:</b> Arraignment<br><b>Party:</b> Morales-Rubio\, Rubi<br><b>AUSA:<
+ /b> Emmi / Howard / Peterson<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:
+ 26-mj-02536-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraig
+ nment<br><b>Party:</b> Montano\, Carlos<br><b>AUSA:</b> Emmi / Howard / Pe
+ terson<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:26-mj-02525-RN<br><b
  >Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</
- b> McRae\, Dominique A.<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATT
- Y:</b> Crosby<br><br><b>Case:</b> 5:26-mj-01922-RN<br><b>Location:</b> Cou
- rtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Hatcher\, Marcu
- s A.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Murray<br><br><b>Case
- :</b> 5:26-mj-01917-RN<br><b>Location:</b> Courtroom<br><b>Description:</b
- > Arraignment<br><b>Party:</b> Almeyda\, Miguel A.<br><b>AUSA:</b> Devney 
- / Duarte<br><b>ATTY:</b> Crosby<br><br><b>Case:</b> 5:26-mj-01797-RN<br><b
- >Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</
- b> Walker\, Rashad A.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Bullard<br><b
- r><b>Case:</b> 5:26-mj-02525-RN<br><b>Location:</b> Courtroom<br><b>Descri
- ption:</b> Arraignment<br><b>Party:</b> Kniffin\, Brea A.<br><b>AUSA:</b> 
- Emmi / Howard / Peterson<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-m
+ b> Kniffin\, Brea A.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:<
+ /b> Courie<br><br><b>Case:</b> 5:26-mj-01917-RN<br><b>Location:</b> Courtr
+ oom<br><b>Description:</b> Arraignment<br><b>Party:</b> Almeyda\, Miguel A
+ .<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Crosby<br><br><b>Case:</
+ b> 5:26-mj-02078-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> A
+ rraignment<br><b>Party:</b> McRae\, Dominique A.<br><b>AUSA:</b> Devney / 
+ Howard / Duarte<br><b>ATTY:</b> Crosby<br><br><b>Case:</b> 5:26-mj-01922-R
+ N<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>P
+ arty:</b> Hatcher\, Marcus A.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:<
+ /b> Murray<br><br><b>Case:</b> 5:26-mj-01797-RN<br><b>Location:</b> Courtr
+ oom<br><b>Description:</b> Arraignment<br><b>Party:</b> Walker\, Rashad A.
+ <br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Bullard<br><br><b>Case:</b> 5:26-m
  j-02026-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignmen
  t<br><b>Party:</b> Reyes\, Darllyng Antonio<br><b>AUSA:</b> Howard / Duart
  e / Devney<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02229-RN<br>
@@ -2223,17 +2224,17 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-02226-RN<br><b>Location:<
  </b> Martinez\, Jose Armundo<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Murray
  <br><br><b>Case:</b> 5:26-mj-02173-RN<br><b>Location:</b> Courtroom<br><b>
  Description:</b> Arraignment<br><b>Party:</b> McCargo\, Kyle B.<br><b>AUSA
- :</b> Howard<br><br><b>Case:</b> 5:26-mj-01925-RN<br><b>Location:</b> Cour
- troom<br><b>Description:</b> Arraignment<br><b>Party:</b> Webber\, Liam B.
- <br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Murray<br><br><b>Case:</b
- > 5:26-mj-02267-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Ar
- raignment<br><b>Party:</b> Jager\, Makayla B.<br><b>AUSA:</b> Howard<br><b
- >ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-01806-RN<br><b>Location:</b>
-  Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Mentzer\, S
- cott C.<br><b>AUSA:</b> Howard / Duarte<br><b>ATTY:</b> Hill<br><br><b>Cas
- e:</b> 5:26-mj-01798-RN<br><b>Location:</b> Courtroom<br><b>Description:</
- b> Arraignment<br><b>Party:</b> Galan-Gonzalez\, Junior C.<br><b>AUSA:</b>
-  Duarte<br><b>ATTY:</b> Bullard<br><br><b>Case:</b> 5:26-mj-01823-RN<br><b
+ :</b> Howard<br><br><b>Case:</b> 5:26-mj-02267-RN<br><b>Location:</b> Cour
+ troom<br><b>Description:</b> Arraignment<br><b>Party:</b> Jager\, Makayla 
+ B.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-
+ mj-01925-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignme
+ nt<br><b>Party:</b> Webber\, Liam B.<br><b>AUSA:</b> Devney / Duarte<br><b
+ >ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-01798-RN<br><b>Location:</b>
+  Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Galan-Gonza
+ lez\, Junior C.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Bullard<br><br><b>C
+ ase:</b> 5:26-mj-01806-RN<br><b>Location:</b> Courtroom<br><b>Description:
+ </b> Arraignment<br><b>Party:</b> Mentzer\, Scott C.<br><b>AUSA:</b> Howar
+ d / Duarte<br><b>ATTY:</b> Hill<br><br><b>Case:</b> 5:26-mj-01823-RN<br><b
  >Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</
  b> Seal\, Felicia Cheyenne<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b>
   Courie<br><br><b>Case:</b> 5:26-mj-01796-RN<br><b>Location:</b> Courtroom
@@ -2241,25 +2242,25 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-02226-RN<br><b>Location:<
  tor Daniel<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</
  b> 5:26-mj-02031-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> A
  rraignment<br><b>Party:</b> Josma\, Besky E.<br><b>AUSA:</b> howard / Duar
- te / Devney<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02122-RN<br
+ te / Devney<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02024-RN<br
  ><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party
- :</b> Williams\, Alexandria E.<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 
- 5:26-mj-02024-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arra
- ignment<br><b>Party:</b> Harris\, Jaekwon E.<br><b>AUSA:</b> Howard / Duar
- te / Devney<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-01736-RN<br
- ><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party
- :</b> Hutchinson-LaBoy\, Isiah E.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> C
- rosby<br><br><b>Case:</b> 5:26-mj-01810-RN<br><b>Location:</b> Courtroom<b
- r><b>Description:</b> Arraignment<br><b>Party:</b> Kmiec\, Natasha E.<br><
- b>AUSA:</b> Duarte<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-0234
- 2-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><
- b>Party:</b> Cutler\, Grant E.<br><b>AUSA:</b> Emmi / Howard / Peterson<br
- ><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02529-RN<br><b>Location:<
- /b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Villanue
- va\, Jacob E.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Mur
- ray<br><br><b>Case:</b> 5:26-mj-02524-RN<br><b>Location:</b> Courtroom<br>
- <b>Description:</b> Arraignment<br><b>Party:</b> Palenzuela\, Angel E.<br>
- <b>AUSA:</b> Howard / Emmi / Peterson<br><br><b>Case:</b> 5:26-mj-02088-RN
+ :</b> Harris\, Jaekwon E.<br><b>AUSA:</b> Howard / Duarte / Devney<br><b>A
+ TTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02342-RN<br><b>Location:</b> C
+ ourtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Cutler\, Gran
+ t E.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Courie<br><b
+ r><b>Case:</b> 5:26-mj-02122-RN<br><b>Location:</b> Courtroom<br><b>Descri
+ ption:</b> Arraignment<br><b>Party:</b> Williams\, Alexandria E.<br><b>ATT
+ Y:</b> Murray<br><br><b>Case:</b> 5:26-mj-02529-RN<br><b>Location:</b> Cou
+ rtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Villanueva\, Ja
+ cob E.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Murray<br>
+ <br><b>Case:</b> 5:26-mj-02524-RN<br><b>Location:</b> Courtroom<br><b>Desc
+ ription:</b> Arraignment<br><b>Party:</b> Palenzuela\, Angel E.<br><b>AUSA
+ :</b> Howard / Emmi / Peterson<br><br><b>Case:</b> 5:26-mj-01736-RN<br><b>
+ Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b
+ > Hutchinson-LaBoy\, Isiah E.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Crosb
+ y<br><br><b>Case:</b> 5:26-mj-01810-RN<br><b>Location:</b> Courtroom<br><b
+ >Description:</b> Arraignment<br><b>Party:</b> Kmiec\, Natasha E.<br><b>AU
+ SA:</b> Duarte<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-02088-RN
  <br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Pa
  rty:</b> Mitchell\, Alvin Elijah<br><b>AUSA:</b> Devney / Howard / Duarte<
  br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02268-RN<br><b>Location
@@ -2272,21 +2273,21 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-02226-RN<br><b>Location:<
  t<br><b>Party:</b> Karriem\, Mya I.<br><b>AUSA:</b> Howard<br><b>ATTY:</b>
   Bullard<br><br><b>Case:</b> 5:26-mj-02413-RN<br><b>Location:</b> Courtroo
  m<br><b>Description:</b> Arraignment<br><b>Party:</b> Crawford\, Irijah I.
- <br><b>AUSA:</b> howard / Emmi / Peterson<br><br><b>Case:</b> 5:26-mj-0253
- 2-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><
- b>Party:</b> Stewart\, Carl J.<br><b>AUSA:</b> Emmi / Howard / Peterson<br
- ><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:26-mj-02052-RN<br><b>Location:
- </b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Johnson
- \, Jason J.<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> McDon
- ald<br><br><b>Case:</b> 5:26-mj-02032-RN<br><b>Location:</b> Courtroom<br>
- <b>Description:</b> Arraignment<br><b>Party:</b> Wilson\, Sherniece J.<br>
- <b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> McDonald<br><br><b>C
- ase:</b> 5:26-mj-02093-RN<br><b>Location:</b> Courtroom<br><b>Description:
- </b> Arraignment<br><b>Party:</b> Murray\, Chiquanna J.<br><b>AUSA:</b> De
- vney / Howard / Duarte<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-
- 02227-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<
- br><b>Party:</b> Shaw\, Nicholas J.<br><b>AUSA:</b> Howard<br><b>ATTY:</b>
-  Murray<br><br><b>Case:</b> 5:26-mj-02090-RN<br><b>Location:</b> Courtroom
+ <br><b>AUSA:</b> howard / Emmi / Peterson<br><br><b>Case:</b> 5:26-mj-0209
+ 3-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><
+ b>Party:</b> Murray\, Chiquanna J.<br><b>AUSA:</b> Devney / Howard / Duart
+ e<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02032-RN<br><b>Locati
+ on:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Wils
+ on\, Sherniece J.<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b>
+  McDonald<br><br><b>Case:</b> 5:26-mj-02227-RN<br><b>Location:</b> Courtro
+ om<br><b>Description:</b> Arraignment<br><b>Party:</b> Shaw\, Nicholas J.<
+ br><b>AUSA:</b> Howard<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-
+ 02052-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<
+ br><b>Party:</b> Johnson\, Jason J.<br><b>AUSA:</b> Devney / Howard / Duar
+ te<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:26-mj-02532-RN<br><b>Loc
+ ation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> S
+ tewart\, Carl J.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> 
+ Vidunas<br><br><b>Case:</b> 5:26-mj-02090-RN<br><b>Location:</b> Courtroom
  <br><b>Description:</b> Arraignment<br><b>Party:</b> Haye\, Alma J.<br><b>
  AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b> Murray<br><br><b>Case:<
  /b> 5:26-mj-02410-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> 
@@ -2294,30 +2295,30 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-02226-RN<br><b>Location:<
  mi / Howard / Peterson<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:26-m
  j-01815-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignmen
  t<br><b>Party:</b> Morriss\, York L.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b
- > Courie<br><br><b>Case:</b> 5:26-mj-02298-RN<br><b>Location:</b> Courtroo
- m<br><b>Description:</b> Arraignment<br><b>Party:</b> McInnis\, April L.<b
- r><b>AUSA:</b> Peterson / Howard / Emmi<br><b>ATTY:</b> Murray<br><br><b>C
- ase:</b> 5:26-mj-02333-RN<br><b>Location:</b> Courtroom<br><b>Description:
- </b> Arraignment<br><b>Party:</b> Rivera\, Makiel L.<br><b>AUSA:</b> Emmi 
- / Howard / Peterson<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-018
+ > Courie<br><br><b>Case:</b> 5:26-mj-02333-RN<br><b>Location:</b> Courtroo
+ m<br><b>Description:</b> Arraignment<br><b>Party:</b> Rivera\, Makiel L.<b
+ r><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Courie<br><br><b>C
+ ase:</b> 5:26-mj-02298-RN<br><b>Location:</b> Courtroom<br><b>Description:
+ </b> Arraignment<br><b>Party:</b> McInnis\, April L.<br><b>AUSA:</b> Peter
+ son / Howard / Emmi<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-018
  01-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br>
  <b>Party:</b> McClary\, Kenneth Lamont<br><b>AUSA:</b> Duarte<br><b>ATTY:<
  /b> McDonald<br><br><b>Case:</b> 5:26-mj-02411-RN<br><b>Location:</b> Cour
  troom<br><b>Description:</b> Arraignment<br><b>Party:</b> Mayberry\, Aydin
   Lee<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Murray<br><b
- r><b>Case:</b> 5:26-mj-02341-RN<br><b>Location:</b> Courtroom<br><b>Descri
- ption:</b> Arraignment<br><b>Party:</b> Earley\, Lisa M.<br><b>AUSA:</b> E
- mmi / Howard / Peterson<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj
- -01805-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment
- <br><b>Party:</b> Tyson\, John M.<br><b>AUSA:</b> Duarte<br><br><b>Case:</
- b> 5:26-mj-02421-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> A
- rraignment<br><b>Party:</b> Roberts\, Misty M.<br><b>AUSA:</b> Emmi / Howa
- rd / Peterson<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02537-RN<
- br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Par
- ty:</b> Ngong\, Manyel M.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>A
- TTY:</b> Vidunas<br><br><b>Case:</b> 5:26-mj-02077-RN<br><b>Location:</b> 
- Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Melendez\, A
- drian M.<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-01816-RN<br><b
+ r><b>Case:</b> 5:26-mj-02537-RN<br><b>Location:</b> Courtroom<br><b>Descri
+ ption:</b> Arraignment<br><b>Party:</b> Ngong\, Manyel M.<br><b>AUSA:</b> 
+ Emmi / Howard / Peterson<br><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:26-
+ mj-02341-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignme
+ nt<br><b>Party:</b> Earley\, Lisa M.<br><b>AUSA:</b> Emmi / Howard / Peter
+ son<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-02077-RN<br><b>Loca
+ tion:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Me
+ lendez\, Adrian M.<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-0242
+ 1-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><
+ b>Party:</b> Roberts\, Misty M.<br><b>AUSA:</b> Emmi / Howard / Peterson<b
+ r><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-01805-RN<br><b>Location:
+ </b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Tyson\,
+  John M.<br><b>AUSA:</b> Duarte<br><br><b>Case:</b> 5:26-mj-01816-RN<br><b
  >Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</
  b> Webster\, Steven P.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Plyler<br><b
  r><b>Case:</b> 5:26-mj-02074-RN<br><b>Location:</b> Courtroom<br><b>Descri
@@ -2331,25 +2332,25 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-02226-RN<br><b>Location:<
  /b> Dualan<br><br><b>Case:</b> 5:26-mj-01408-RN<br><b>Location:</b> Courtr
  oom<br><b>Description:</b> Arraignment<br><b>Party:</b> Davis\, Sharaina R
  .<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-m
- j-02027-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignmen
- t<br><b>Party:</b> Chambers\, Madison S.<br><b>AUSA:</b> Devney / Howard /
-  Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02092-RN<br><b>
- Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b
- > Peace\, Colby S.<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:</b
- > Dualan<br><br><b>Case:</b> 5:26-mj-02228-RN<br><b>Location:</b> Courtroo
- m<br><b>Description:</b> Arraignment<br><b>Party:</b> Whitted\, Carmen S.<
- br><b>AUSA:</b> Howard<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-
- 02266-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<
- br><b>Party:</b> Alford\, Aundrea S.<br><b>AUSA:</b> Howard<br><b>ATTY:</b
- > McDonald<br><br><b>Case:</b> 5:26-mj-02044-RN<br><b>Location:</b> Courtr
+ j-02092-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignmen
+ t<br><b>Party:</b> Peace\, Colby S.<br><b>AUSA:</b> Devney / Howard / Duar
+ te<br><b>ATTY:</b> Dualan<br><br><b>Case:</b> 5:26-mj-02228-RN<br><b>Locat
+ ion:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Whi
+ tted\, Carmen S.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Murray<br><br><b>C
+ ase:</b> 5:26-mj-02266-RN<br><b>Location:</b> Courtroom<br><b>Description:
+ </b> Arraignment<br><b>Party:</b> Alford\, Aundrea S.<br><b>AUSA:</b> Howa
+ rd<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:26-mj-02027-RN<br><b>Loc
+ ation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> C
+ hambers\, Madison S.<br><b>AUSA:</b> Devney / Howard / Duarte<br><b>ATTY:<
+ /b> Courie<br><br><b>Case:</b> 5:26-mj-02044-RN<br><b>Location:</b> Courtr
  oom<br><b>Description:</b> Arraignment<br><b>Party:</b> Anderson\, De'ara 
  T<br><b>AUSA:</b> Howard / Duarte / Devney<br><b>ATTY:</b> McDonald<br><br
- ><b>Case:</b> 5:26-mj-02528-RN<br><b>Location:</b> Courtroom<br><b>Descrip
- tion:</b> Arraignment<br><b>Party:</b> Arana\, Anthony T.<br><b>AUSA:</b> 
- Peterson / Howard<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02121
- -RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b
- >Party:</b> Gunter\, Shaun T.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Bulla
- rd<br><br><b>Case:</b> 5:26-mj-02527-RN<br><b>Location:</b> Courtroom<br><
+ ><b>Case:</b> 5:26-mj-02121-RN<br><b>Location:</b> Courtroom<br><b>Descrip
+ tion:</b> Arraignment<br><b>Party:</b> Gunter\, Shaun T.<br><b>AUSA:</b> H
+ oward<br><b>ATTY:</b> Bullard<br><br><b>Case:</b> 5:26-mj-02528-RN<br><b>L
+ ocation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b>
+  Arana\, Anthony T.<br><b>AUSA:</b> Peterson / Howard<br><b>ATTY:</b> Murr
+ ay<br><br><b>Case:</b> 5:26-mj-02527-RN<br><b>Location:</b> Courtroom<br><
  b>Description:</b> Arraignment<br><b>Party:</b> Braun\, Joshua W.<br><b>AU
  SA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Dualan<br><br><b>Case:</b
  > 5:26-mj-02047-RN<br><b>Location:</b> Courtroom<br><b>Description:</b> Ar
@@ -2368,7 +2369,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:82bc1ebb-5b37-57c0-bd1c-e53ae71a534f@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270120T080000
 DTEND;TZID=America/New_York:20270120T100000
 SUMMARY:Judge Myers: Revocation Probation-Final Hrg
@@ -2389,7 +2390,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:4a0c14c6-3bdd-5aa4-8380-3889b3ec6850@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T120000
 SUMMARY:Judge Myers: Arraignment
@@ -2427,7 +2428,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:72103504-e2e1-5d5c-979e-766da7a881cf@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270105T140000
 DTEND;TZID=America/New_York:20270105T160000
 SUMMARY:Judge Myers: Sentencing
@@ -2448,7 +2449,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:c92f06ea-8599-5779-8d2f-203b30f6aa67@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270105T150000
 DTEND;TZID=America/New_York:20270105T170000
 SUMMARY:Judge Myers: Revocation Superv Rls-FinalHrg
@@ -2469,7 +2470,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:4d61c38a-4ad0-506a-bc79-1e708dcdf031@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270105T153000
 DTEND;TZID=America/New_York:20270105T173000
 SUMMARY:Judge Myers: Revocation Superv Rls-FinalHrg
@@ -2490,7 +2491,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:cd47152f-2e67-5eb8-bce2-12ed59aaa9ec@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T100000
 DTEND;TZID=America/New_York:20270106T120000
 SUMMARY:Judge Myers: Arraignment
@@ -2511,7 +2512,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:fdbdb19a-11fb-5544-9174-9c2329878c27@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T140000
 DTEND;TZID=America/New_York:20270106T160000
 SUMMARY:Judge Myers: Sentencing
@@ -2532,7 +2533,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:82cbd9f3-9c4c-5205-a55c-afea098f8a06@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T144500
 DTEND;TZID=America/New_York:20270106T164500
 SUMMARY:Judge Myers: Sentencing
@@ -2553,7 +2554,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:5f9d81c6-9245-5722-9e6c-7d16fdaac4d6@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T153000
 DTEND;TZID=America/New_York:20270106T173000
 SUMMARY:Judge Myers: Revocation Superv Rls-FinalHrg
@@ -2576,7 +2577,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:a612a7fe-8897-567b-9797-92ac479c4793@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T160000
 DTEND;TZID=America/New_York:20270106T180000
 SUMMARY:Judge Myers: Revocation Superv Rls-FinalHrg
@@ -2597,7 +2598,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:30761fec-a78c-5d96-85d8-01165ded34b4@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T163000
 DTEND;TZID=America/New_York:20270106T183000
 SUMMARY:Judge Myers: Revocation Superv Rls-FinalHrg
@@ -2620,7 +2621,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:92b5de9d-a148-5912-8356-4565f9049625@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T120000
 SUMMARY:Judge Myers: Arraignment
@@ -2660,7 +2661,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:3e5cc9d7-0866-5a8c-a653-288a18eac054@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270107T140000
 DTEND;TZID=America/New_York:20270107T160000
 SUMMARY:Judge Myers: Sentencing
@@ -2681,7 +2682,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:7e17f0ab-f36f-54ed-8bf4-ee03dda03086@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270107T144500
 DTEND;TZID=America/New_York:20270107T164500
 SUMMARY:Judge Myers: Restitution Hearing
@@ -2702,7 +2703,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:23db69c6-c71e-5aa2-8eda-9aaf373e562e@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270108T104500
 DTEND;TZID=America/New_York:20270108T124500
 SUMMARY:Judge Myers: Sentencing
@@ -2723,7 +2724,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:d1aea3f7-c63c-5889-b672-985cbc9806df@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270108T113000
 DTEND;TZID=America/New_York:20270108T133000
 SUMMARY:Judge Myers: Sentencing / Revocation Superv Rls-FinalHrg
@@ -2750,7 +2751,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:77729e16-6e02-58cf-b338-80da61f10882@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270108T140000
 DTEND;TZID=America/New_York:20270108T160000
 SUMMARY:Judge Myers: Sentencing
@@ -2771,7 +2772,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:207e858e-bca0-5128-9b44-47e65a551f63@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270111T100000
 DTEND;TZID=America/New_York:20270111T120000
 SUMMARY:Judge Myers: Sentencing
@@ -2792,7 +2793,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:1054265b-874b-55eb-a9ee-c16e750c4da4@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270111T104500
 DTEND;TZID=America/New_York:20270111T124500
 SUMMARY:Judge Myers: Sentencing
@@ -2813,7 +2814,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:a0609ef8-f478-536b-b6c6-a6b661441edb@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270111T113000
 DTEND;TZID=America/New_York:20270111T133000
 SUMMARY:Judge Myers: Status Conference
@@ -2834,7 +2835,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:51227a76-8d4e-523b-9764-91284f467cb2@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270111T140000
 DTEND;TZID=America/New_York:20270111T160000
 SUMMARY:Judge Myers: Sentencing
@@ -2855,7 +2856,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:d91ead7d-4e4a-5a08-abf2-311fb483eb6f@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270111T144500
 DTEND;TZID=America/New_York:20270111T164500
 SUMMARY:Judge Myers: Telephone Conference
@@ -2876,7 +2877,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:bfcec079-4bdd-53ed-8f6c-24552f953efe@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T100000
 DTEND;TZID=America/New_York:20270112T120000
 SUMMARY:Judge Myers: Sentencing
@@ -2897,7 +2898,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:3f50f137-c777-557f-abb8-465b13977847@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T104500
 DTEND;TZID=America/New_York:20270112T124500
 SUMMARY:Judge Myers: Sentencing
@@ -2918,7 +2919,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:bb22c95c-5b8a-520b-b250-9ebe96b0bb44@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T113000
 DTEND;TZID=America/New_York:20270112T133000
 SUMMARY:Judge Myers: Sentencing
@@ -2939,7 +2940,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:fbf5c2f1-02a6-5b22-9bf0-e1eb3a794d74@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T140000
 DTEND;TZID=America/New_York:20270112T160000
 SUMMARY:Judge Myers: Revocation Superv Rls-FinalHrg
@@ -2960,28 +2961,28 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:94b1d708-0e81-5643-b3ac-fe4184c7c118@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T143000
 DTEND;TZID=America/New_York:20270112T163000
 SUMMARY:Judge Myers: Revocation Superv Rls-FinalHrg
 LOCATION:Alton Lennon Federal Building and Courthouse\, 2 Princess Street\,
   Wilmington\, NC 28401
-DESCRIPTION:Case: 5:21-cr-00322-M\nLocation: Courtroom 1\nDescription: Revo
- cation Superv Rls-FinalHrg\nParty: Brown\, Nicholas Antonio\nAUSA: Duffy -
-   DO NOT USE - OLD USAO ACCOUNT / King\nATTY: Johnson\n\nCase: 5:21-cr-001
- 15-M\nLocation: Courtroom 1\nDescription: Revocation Superv Rls-FinalHrg\n
- Party: Brown\, Nicholas Antonio\nAUSA: Cogburn / Newby / Yarborough / King
-  / Asaro-DO NOT USE - FORMER AUSA / James\nATTY: Johnson\n\nSource: EDNC C
+DESCRIPTION:Case: 5:21-cr-00115-M\nLocation: Courtroom 1\nDescription: Revo
+ cation Superv Rls-FinalHrg\nParty: Brown\, Nicholas Antonio\nAUSA: Cogburn
+  / Newby / Yarborough / King / Asaro-DO NOT USE - FORMER AUSA / James\nATT
+ Y: Johnson\n\nCase: 5:21-cr-00322-M\nLocation: Courtroom 1\nDescription: R
+ evocation Superv Rls-FinalHrg\nParty: Brown\, Nicholas Antonio\nAUSA: Duff
+ y -  DO NOT USE - OLD USAO ACCOUNT / King\nATTY: Johnson\n\nSource: EDNC C
  ourt Schedule (unofficial - subject to change\; verify with judge's case m
  anager).
-X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:21-cr-00322-M<br><b>Location:</
+X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:21-cr-00115-M<br><b>Location:</
  b> Courtroom 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b
- >Party:</b> Brown\, Nicholas Antonio<br><b>AUSA:</b> Duffy -  DO NOT USE -
-  OLD USAO ACCOUNT / King<br><b>ATTY:</b> Johnson<br><br><b>Case:</b> 5:21-
- cr-00115-M<br><b>Location:</b> Courtroom 1<br><b>Description:</b> Revocati
- on Superv Rls-FinalHrg<br><b>Party:</b> Brown\, Nicholas Antonio<br><b>AUS
- A:</b> Cogburn / Newby / Yarborough / King / Asaro-DO NOT USE - FORMER AUS
- A / James<br><b>ATTY:</b> Johnson<br><br>Source: EDNC Court Schedule (unof
+ >Party:</b> Brown\, Nicholas Antonio<br><b>AUSA:</b> Cogburn / Newby / Yar
+ borough / King / Asaro-DO NOT USE - FORMER AUSA / James<br><b>ATTY:</b> Jo
+ hnson<br><br><b>Case:</b> 5:21-cr-00322-M<br><b>Location:</b> Courtroom 1<
+ br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b>Party:</b> Bro
+ wn\, Nicholas Antonio<br><b>AUSA:</b> Duffy -  DO NOT USE - OLD USAO ACCOU
+ NT / King<br><b>ATTY:</b> Johnson<br><br>Source: EDNC Court Schedule (unof
  ficial - subject to change\; verify with judge's case manager).
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -2989,7 +2990,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:d1252d8b-9735-5082-8442-530f54df7e89@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270112T150000
 DTEND;TZID=America/New_York:20270112T170000
 SUMMARY:Judge Myers: Revocation Superv Rls-FinalHrg
@@ -3010,7 +3011,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:acfa83c5-d89a-5820-baaf-d3d2b6235cd1@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270113T100000
 DTEND;TZID=America/New_York:20270113T120000
 SUMMARY:Judge Myers: Sentencing
@@ -3031,7 +3032,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:632f71f1-0c89-564f-a41c-89c8f4b1a8bf@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270119T140000
 DTEND;TZID=America/New_York:20270119T160000
 SUMMARY:Judge Myers: Pretrial Conference
@@ -3067,7 +3068,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:19fecf63-82de-5ddf-a24c-0cbb5391b73d@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270126T100000
 DTEND;TZID=America/New_York:20270126T120000
 SUMMARY:Judge Myers: Arraignment / Jury Selection / Jury Trial / Sentencing
@@ -3076,17 +3077,17 @@ LOCATION:Alton Lennon Federal Building and Courthouse\, 2 Princess Street\,
   Wilmington\, NC 28401
 DESCRIPTION:Case: 7:26-cr-00065-M-RN\nLocation: Courtroom 1\nDescription: A
  rraignment\nParty: Fregoso\, Daniel\nAUSA: Dixon\nATTY: Agosto Carreiro\n\
- nCase: 5:25-cr-00286-M-RN\nLocation: Courtroom 1\nDescription: Arraignment
- \nParty: Southerland\, Kevin\nAUSA: Peaden\nATTY: Wilson\n\nCase: 7:26-cr-
- 00043-M-RN\nLocation: Courtroom 1\nDescription: Arraignment\nParty: Garcia
- -Hernandez\, Juan\nAUSA: Dixon\nATTY: Fitzpatrick\n\nCase: 5:26-cr-00187-M
- -RJ\nLocation: Courtroom 1\nDescription: Arraignment\nParty: Mangum\, Rahe
- em\nAUSA: Marsh\nATTY: McDonald\n\nCase: 5:26-cr-00036-M-RJ\nLocation: Cou
- rtroom 1\nDescription: Arraignment\nParty: Greene\, Thomas\nAUSA: Whitehur
- st\nATTY: Dowling\n\nCase: 5:26-cr-00182-M-KS\nLocation: Courtroom 1\nDesc
- ription: Arraignment\nParty: Thompson\, Lavarius\nAUSA: Peaden\nATTY: Hosf
- ord\n\nCase: 7:26-cr-00063-M-KS\nLocation: Courtroom 1\nDescription: Arrai
- gnment\nParty: Reyes\, Fernando\nAUSA: Dixon\nATTY: Kennedy / Marcilliat\n
+ nCase: 5:26-cr-00182-M-KS\nLocation: Courtroom 1\nDescription: Arraignment
+ \nParty: Thompson\, Lavarius\nAUSA: Peaden\nATTY: Hosford\n\nCase: 5:26-cr
+ -00187-M-RJ\nLocation: Courtroom 1\nDescription: Arraignment\nParty: Mangu
+ m\, Raheem\nAUSA: Marsh\nATTY: McDonald\n\nCase: 7:26-cr-00063-M-KS\nLocat
+ ion: Courtroom 1\nDescription: Arraignment\nParty: Reyes\, Fernando\nAUSA:
+  Dixon\nATTY: Kennedy / Marcilliat\n\nCase: 5:26-cr-00036-M-RJ\nLocation: 
+ Courtroom 1\nDescription: Arraignment\nParty: Greene\, Thomas\nAUSA: White
+ hurst\nATTY: Dowling\n\nCase: 5:25-cr-00286-M-RN\nLocation: Courtroom 1\nD
+ escription: Arraignment\nParty: Southerland\, Kevin\nAUSA: Peaden\nATTY: W
+ ilson\n\nCase: 7:26-cr-00043-M-RN\nLocation: Courtroom 1\nDescription: Arr
+ aignment\nParty: Garcia-Hernandez\, Juan\nAUSA: Dixon\nATTY: Fitzpatrick\n
  \nCase: 5:26-cr-00212-M-RJ\nLocation: Courtroom 1\nDescription: Arraignmen
  t\nParty: Jones\, Michael Anthony\nAUSA: Zaytoun\nATTY: Wentz\n\nCase: 5:2
  6-cr-00251-M-RJ\nLocation: Courtroom 1\nDescription: Arraignment\nParty: S
@@ -3132,11 +3133,11 @@ DESCRIPTION:Case: 7:26-cr-00065-M-RN\nLocation: Courtroom 1\nDescription: A
  ard / James / Peaden / McCabe\nATTY: West / Greenwood\n\nCase: 5:24-cr-002
  89-M-KS\nLocation: Courtroom 1\nDescription: Jury Trial\nParty: Starks\, M
  artinus Jermaine\nAUSA: Peaden / Sandling / Wilson / Pearson / Gillard / J
- ames / McCabe\nATTY: Wilkinson / Greenwood\n\nCase: 5:25-cr-00286-M-RN\nLo
- cation: Courtroom 1\nDescription: Sentencing\nParty: Lewis\, Miah\nAUSA: P
- eaden\nATTY: Finn\n\nCase: 4:26-cr-00014-M-BM\nLocation: Courtroom 1\nDesc
- ription: Sentencing\nParty: Copeland\, Daquan\nAUSA: Ontjes / May-Parker /
-  Nucci\nATTY: Wilson\n\nCase: 4:26-cr-00014-M-BM\nLocation: Courtroom 1\nD
+ ames / McCabe\nATTY: Wilkinson / Greenwood\n\nCase: 4:26-cr-00014-M-BM\nLo
+ cation: Courtroom 1\nDescription: Sentencing\nParty: Copeland\, Daquan\nAU
+ SA: Ontjes / May-Parker / Nucci\nATTY: Wilson\n\nCase: 5:25-cr-00286-M-RN\
+ nLocation: Courtroom 1\nDescription: Sentencing\nParty: Lewis\, Miah\nAUSA
+ : Peaden\nATTY: Finn\n\nCase: 4:26-cr-00014-M-BM\nLocation: Courtroom 1\nD
  escription: Sentencing\nParty: White\, Esless Antonio\nAUSA: Ontjes / May-
  Parker / Nucci\nATTY: Weede\n\nCase: 7:26-cr-00045-M-RJ\nLocation: Courtro
  om 1\nDescription: Sentencing\nParty: Dixon\, Norman Jamar\nAUSA: Van Trig
@@ -3147,12 +3148,12 @@ DESCRIPTION:Case: 7:26-cr-00065-M-RN\nLocation: Courtroom 1\nDescription: A
  se: 5:25-cr-00236-M-KS\nLocation: Courtroom 1\nDescription: Sentencing\nPa
  rty: Knott\, Qwmaine Raekwon\nAUSA: Loeser\nATTY: Donahue\n\nCase: 7:25-cr
  -00035-M-RN\nLocation: Courtroom 2\nDescription: Sentencing\nParty: Perez\
- , Roberto\nAUSA: Severo / Devney\nATTY: Wilson / Greene\n\nCase: 7:22-cr-0
- 0059-M\nLocation: Courtroom 1\nDescription: Revocation Superv Rls-FinalHrg
- \nParty: Crabtree\, Dylan\nAUSA: Englander / Liles\nATTY: Guirguis / Water
- s\n\nCase: 7:20-cr-00074-M\nLocation: Courtroom 1\nDescription: Revocation
-  Superv Rls-FinalHrg\nParty: Fye\, Ashley\nAUSA: Newby / Dolce / King\nATT
- Y: Johnson / Weede\n\nCase: 4:19-cr-00026-M\nLocation: Courtroom 1\nDescri
+ , Roberto\nAUSA: Severo / Devney\nATTY: Wilson / Greene\n\nCase: 7:20-cr-0
+ 0074-M\nLocation: Courtroom 1\nDescription: Revocation Superv Rls-FinalHrg
+ \nParty: Fye\, Ashley\nAUSA: Newby / Dolce / King\nATTY: Johnson / Weede\n
+ \nCase: 7:22-cr-00059-M\nLocation: Courtroom 1\nDescription: Revocation Su
+ perv Rls-FinalHrg\nParty: Crabtree\, Dylan\nAUSA: Englander / Liles\nATTY:
+  Guirguis / Waters\n\nCase: 4:19-cr-00026-M\nLocation: Courtroom 1\nDescri
  ption: Revocation Superv Rls-FinalHrg\nParty: Suggs\, Demetrius Aushelle\n
  AUSA: Harris - AUSA Account-DO NOT USE / Parris-Former AUSA-DO NOT USE / K
  asper / Champaign\nATTY: Godwin / Johnson\n\nCase: 5:21-cr-00324-M\nLocati
@@ -3178,22 +3179,22 @@ DESCRIPTION:Case: 7:26-cr-00065-M-RN\nLocation: Courtroom 1\nDescription: A
 X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 7:26-cr-00065-M-RN<br><b>Location
  :</b> Courtroom 1<br><b>Description:</b> Arraignment<br><b>Party:</b> Freg
  oso\, Daniel<br><b>AUSA:</b> Dixon<br><b>ATTY:</b> Agosto Carreiro<br><br>
- <b>Case:</b> 5:25-cr-00286-M-RN<br><b>Location:</b> Courtroom 1<br><b>Desc
- ription:</b> Arraignment<br><b>Party:</b> Southerland\, Kevin<br><b>AUSA:<
- /b> Peaden<br><b>ATTY:</b> Wilson<br><br><b>Case:</b> 7:26-cr-00043-M-RN<b
- r><b>Location:</b> Courtroom 1<br><b>Description:</b> Arraignment<br><b>Pa
- rty:</b> Garcia-Hernandez\, Juan<br><b>AUSA:</b> Dixon<br><b>ATTY:</b> Fit
- zpatrick<br><br><b>Case:</b> 5:26-cr-00187-M-RJ<br><b>Location:</b> Courtr
- oom 1<br><b>Description:</b> Arraignment<br><b>Party:</b> Mangum\, Raheem<
- br><b>AUSA:</b> Marsh<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:26-cr
- -00036-M-RJ<br><b>Location:</b> Courtroom 1<br><b>Description:</b> Arraign
- ment<br><b>Party:</b> Greene\, Thomas<br><b>AUSA:</b> Whitehurst<br><b>ATT
- Y:</b> Dowling<br><br><b>Case:</b> 5:26-cr-00182-M-KS<br><b>Location:</b> 
- Courtroom 1<br><b>Description:</b> Arraignment<br><b>Party:</b> Thompson\,
-  Lavarius<br><b>AUSA:</b> Peaden<br><b>ATTY:</b> Hosford<br><br><b>Case:</
- b> 7:26-cr-00063-M-KS<br><b>Location:</b> Courtroom 1<br><b>Description:</
- b> Arraignment<br><b>Party:</b> Reyes\, Fernando<br><b>AUSA:</b> Dixon<br>
- <b>ATTY:</b> Kennedy / Marcilliat<br><br><b>Case:</b> 5:26-cr-00212-M-RJ<b
+ <b>Case:</b> 5:26-cr-00182-M-KS<br><b>Location:</b> Courtroom 1<br><b>Desc
+ ription:</b> Arraignment<br><b>Party:</b> Thompson\, Lavarius<br><b>AUSA:<
+ /b> Peaden<br><b>ATTY:</b> Hosford<br><br><b>Case:</b> 5:26-cr-00187-M-RJ<
+ br><b>Location:</b> Courtroom 1<br><b>Description:</b> Arraignment<br><b>P
+ arty:</b> Mangum\, Raheem<br><b>AUSA:</b> Marsh<br><b>ATTY:</b> McDonald<b
+ r><br><b>Case:</b> 7:26-cr-00063-M-KS<br><b>Location:</b> Courtroom 1<br><
+ b>Description:</b> Arraignment<br><b>Party:</b> Reyes\, Fernando<br><b>AUS
+ A:</b> Dixon<br><b>ATTY:</b> Kennedy / Marcilliat<br><br><b>Case:</b> 5:26
+ -cr-00036-M-RJ<br><b>Location:</b> Courtroom 1<br><b>Description:</b> Arra
+ ignment<br><b>Party:</b> Greene\, Thomas<br><b>AUSA:</b> Whitehurst<br><b>
+ ATTY:</b> Dowling<br><br><b>Case:</b> 5:25-cr-00286-M-RN<br><b>Location:</
+ b> Courtroom 1<br><b>Description:</b> Arraignment<br><b>Party:</b> Souther
+ land\, Kevin<br><b>AUSA:</b> Peaden<br><b>ATTY:</b> Wilson<br><br><b>Case:
+ </b> 7:26-cr-00043-M-RN<br><b>Location:</b> Courtroom 1<br><b>Description:
+ </b> Arraignment<br><b>Party:</b> Garcia-Hernandez\, Juan<br><b>AUSA:</b> 
+ Dixon<br><b>ATTY:</b> Fitzpatrick<br><br><b>Case:</b> 5:26-cr-00212-M-RJ<b
  r><b>Location:</b> Courtroom 1<br><b>Description:</b> Arraignment<br><b>Pa
  rty:</b> Jones\, Michael Anthony<br><b>AUSA:</b> Zaytoun<br><b>ATTY:</b> W
  entz<br><br><b>Case:</b> 5:26-cr-00251-M-RJ<br><b>Location:</b> Courtroom 
@@ -3255,12 +3256,12 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 7:26-cr-00065-M-RN<br><b>Location
  tion:</b> Courtroom 1<br><b>Description:</b> Jury Trial<br><b>Party:</b> S
  tarks\, Martinus Jermaine<br><b>AUSA:</b> Peaden / Sandling / Wilson / Pea
  rson / Gillard / James / McCabe<br><b>ATTY:</b> Wilkinson / Greenwood<br><
- br><b>Case:</b> 5:25-cr-00286-M-RN<br><b>Location:</b> Courtroom 1<br><b>D
- escription:</b> Sentencing<br><b>Party:</b> Lewis\, Miah<br><b>AUSA:</b> P
- eaden<br><b>ATTY:</b> Finn<br><br><b>Case:</b> 4:26-cr-00014-M-BM<br><b>Lo
- cation:</b> Courtroom 1<br><b>Description:</b> Sentencing<br><b>Party:</b>
-  Copeland\, Daquan<br><b>AUSA:</b> Ontjes / May-Parker / Nucci<br><b>ATTY:
- </b> Wilson<br><br><b>Case:</b> 4:26-cr-00014-M-BM<br><b>Location:</b> Cou
+ br><b>Case:</b> 4:26-cr-00014-M-BM<br><b>Location:</b> Courtroom 1<br><b>D
+ escription:</b> Sentencing<br><b>Party:</b> Copeland\, Daquan<br><b>AUSA:<
+ /b> Ontjes / May-Parker / Nucci<br><b>ATTY:</b> Wilson<br><br><b>Case:</b>
+  5:25-cr-00286-M-RN<br><b>Location:</b> Courtroom 1<br><b>Description:</b>
+  Sentencing<br><b>Party:</b> Lewis\, Miah<br><b>AUSA:</b> Peaden<br><b>ATT
+ Y:</b> Finn<br><br><b>Case:</b> 4:26-cr-00014-M-BM<br><b>Location:</b> Cou
  rtroom 1<br><b>Description:</b> Sentencing<br><b>Party:</b> White\, Esless
   Antonio<br><b>AUSA:</b> Ontjes / May-Parker / Nucci<br><b>ATTY:</b> Weede
  <br><br><b>Case:</b> 7:26-cr-00045-M-RJ<br><b>Location:</b> Courtroom 1<br
@@ -3276,13 +3277,13 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 7:26-cr-00065-M-RN<br><b>Location
  > Loeser<br><b>ATTY:</b> Donahue<br><br><b>Case:</b> 7:25-cr-00035-M-RN<br
  ><b>Location:</b> Courtroom 2<br><b>Description:</b> Sentencing<br><b>Part
  y:</b> Perez\, Roberto<br><b>AUSA:</b> Severo / Devney<br><b>ATTY:</b> Wil
- son / Greene<br><br><b>Case:</b> 7:22-cr-00059-M<br><b>Location:</b> Court
+ son / Greene<br><br><b>Case:</b> 7:20-cr-00074-M<br><b>Location:</b> Court
  room 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b>Party:<
- /b> Crabtree\, Dylan<br><b>AUSA:</b> Englander / Liles<br><b>ATTY:</b> Gui
- rguis / Waters<br><br><b>Case:</b> 7:20-cr-00074-M<br><b>Location:</b> Cou
- rtroom 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b>Party
- :</b> Fye\, Ashley<br><b>AUSA:</b> Newby / Dolce / King<br><b>ATTY:</b> Jo
- hnson / Weede<br><br><b>Case:</b> 4:19-cr-00026-M<br><b>Location:</b> Cour
+ /b> Fye\, Ashley<br><b>AUSA:</b> Newby / Dolce / King<br><b>ATTY:</b> John
+ son / Weede<br><br><b>Case:</b> 7:22-cr-00059-M<br><b>Location:</b> Courtr
+ oom 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b>Party:</
+ b> Crabtree\, Dylan<br><b>AUSA:</b> Englander / Liles<br><b>ATTY:</b> Guir
+ guis / Waters<br><br><b>Case:</b> 4:19-cr-00026-M<br><b>Location:</b> Cour
  troom 1<br><b>Description:</b> Revocation Superv Rls-FinalHrg<br><b>Party:
  </b> Suggs\, Demetrius Aushelle<br><b>AUSA:</b> Harris - AUSA Account-DO N
  OT USE / Parris-Former AUSA-DO NOT USE / Kasper / Champaign<br><b>ATTY:</b
@@ -3317,7 +3318,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:78711af1-8bc6-5c90-8968-84887f2b3d65@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270126T220000
 DTEND;TZID=America/New_York:20270127T000000
 SUMMARY:Judge Myers: Sentencing
@@ -3338,7 +3339,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:51082810-49d6-503f-9953-d1a7a7cc493e@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270127T090000
 DTEND;TZID=America/New_York:20270127T110000
 SUMMARY:Judge Myers: Jury Trial
@@ -3373,7 +3374,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:7e2d3cce-a42f-558f-99f7-2519fa03231e@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270128T090000
 DTEND;TZID=America/New_York:20270128T110000
 SUMMARY:Judge Myers: Jury Trial
@@ -3408,7 +3409,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:233c6816-c664-5477-bf85-d0178f47e4f6@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270129T090000
 DTEND;TZID=America/New_York:20270129T110000
 SUMMARY:Judge Myers: Jury Trial
@@ -3436,7 +3437,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:221ea96d-9655-5c42-8a8b-956dbe9515ed@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270129T090000
 DTEND;TZID=America/New_York:20270129T110000
 SUMMARY:Judge Meyers: Jury Trial
@@ -3458,32 +3459,8 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-UID:5f849847-c4c3-5076-8f9b-961e023cc170@ednc-feed
-DTSTAMP:20261231T022759Z
-DTSTART;TZID=America/New_York:20261230T130000
-DTEND;TZID=America/New_York:20261230T150000
-SUMMARY:Judge Meyers: Show Cause Hearing
-LOCATION:Terry Sanford Federal Building\, 310 New Bern Ave\, Raleigh\, NC 2
- 7601
-DESCRIPTION:Case: 5:26-mj-02318-BM\nLocation: 6th Floor Courtroom\nDescript
- ion: Show Cause Hearing\nParty: Wiley\, Anthony\nAUSA: Fritz\n\nCase: 5:26
- -mj-02316-BM\nLocation: 6th Floor Courtroom\nDescription: Show Cause Heari
- ng\nParty: Andrews\, Raeveon D.\nAUSA: Fritz\n\nSource: EDNC Court Schedul
- e (unofficial - subject to change\; verify with judge's case manager).
-X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-02318-BM<br><b>Location:<
- /b> 6th Floor Courtroom<br><b>Description:</b> Show Cause Hearing<br><b>Pa
- rty:</b> Wiley\, Anthony<br><b>AUSA:</b> Fritz<br><br><b>Case:</b> 5:26-mj
- -02316-BM<br><b>Location:</b> 6th Floor Courtroom<br><b>Description:</b> S
- how Cause Hearing<br><b>Party:</b> Andrews\, Raeveon D.<br><b>AUSA:</b> Fr
- itz<br><br>Source: EDNC Court Schedule (unofficial - subject to change\; v
- erify with judge's case manager).
-TRANSP:OPAQUE
-X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
-X-MICROSOFT-CDO-INTENDEDSTATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:500333e5-2a3c-5474-84ae-6df19ef7fef6@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270106T080000
 DTEND;TZID=America/New_York:20270106T100000
 SUMMARY:Judge Meyers: Arraignment / Initial Appearance
@@ -3514,7 +3491,7 @@ X-MICROSOFT-CDO-INTENDEDSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:ab8119f2-73a4-54f0-a800-c246d9f15169@ednc-feed
-DTSTAMP:20261231T022759Z
+DTSTAMP:20270101T112645Z
 DTSTART;TZID=America/New_York:20270113T080000
 DTEND;TZID=America/New_York:20270113T100000
 SUMMARY:Judge Meyers: Arraignment / Revocation Probation-Final Hrg
@@ -3522,44 +3499,44 @@ LOCATION:United States Courthouse\, 301 Green Street\, Fayetteville\, NC 28
  302
 DESCRIPTION:Case: 5:26-mj-01647-BM\nLocation: Courtroom\nDescription: Arrai
  gnment\nParty: Seviera\, Noah\nAUSA: Devney / Duarte\nATTY: McDonald\n\nCa
- se: 5:26-mj-02474-BM\nLocation: Courtroom\nDescription: Arraignment\nParty
- : Gomez\, Daniel\nAUSA: Emmi / Howard / Peterson\nATTY: Bullard\n\nCase: 5
- :26-mj-01914-BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Wil
- liamson\, Leland\nAUSA: Devney / Duarte\nATTY: McDonald\n\nCase: 5:24-mj-0
- 1598-BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Gonzalez-Go
- mez\, Robert (*Interpreter Needed)\nAUSA: Brickey\nATTY: McDonald\n\nCase:
-  5:26-mj-01913-BM\nLocation: Courtroom\nDescription: Arraignment\nParty: M
- ckoy\, Samuel\nATTY: Plyler\n\nCase: 5:26-mj-02509-BM\nLocation: Courtroom
- \nDescription: Arraignment\nParty: Ariza\, Humberto\nAUSA: Emmi / Howard /
-  Peterson\nATTY: McDonald\n\nCase: 5:26-mj-01490-BM\nLocation: Courtroom\n
- Description: Arraignment\nParty: Brown\, Justice A.\nAUSA: Devney / Howard
- \nATTY: Courie / McDonald\n\nCase: 5:26-mj-01665-BM\nLocation: Courtroom\n
+ se: 5:24-mj-01598-BM\nLocation: Courtroom\nDescription: Arraignment\nParty
+ : Gonzalez-Gomez\, Robert (*Interpreter Needed)\nAUSA: Brickey\nATTY: McDo
+ nald\n\nCase: 5:26-mj-01914-BM\nLocation: Courtroom\nDescription: Arraignm
+ ent\nParty: Williamson\, Leland\nAUSA: Devney / Duarte\nATTY: McDonald\n\n
+ Case: 5:26-mj-02509-BM\nLocation: Courtroom\nDescription: Arraignment\nPar
+ ty: Ariza\, Humberto\nAUSA: Emmi / Howard / Peterson\nATTY: McDonald\n\nCa
+ se: 5:26-mj-01913-BM\nLocation: Courtroom\nDescription: Arraignment\nParty
+ : Mckoy\, Samuel\nATTY: Plyler\n\nCase: 5:26-mj-02474-BM\nLocation: Courtr
+ oom\nDescription: Arraignment\nParty: Gomez\, Daniel\nAUSA: Emmi / Howard 
+ / Peterson\nATTY: Bullard\n\nCase: 5:26-mj-01665-BM\nLocation: Courtroom\n
  Description: Arraignment\nParty: Lloyd\, Deshon A.\nAUSA: Devney / Duarte\
  nATTY: Vidunas\n\nCase: 5:25-mj-02090-BM\nLocation: Courtroom\nDescription
  : Arraignment\nParty: Brown\, Justice A.\nAUSA: Duarte / Howard\nATTY: Cou
- rie\n\nCase: 5:26-mj-01060-BM\nLocation: Courtroom\nDescription: Arraignme
+ rie\n\nCase: 5:26-mj-01490-BM\nLocation: Courtroom\nDescription: Arraignme
+ nt\nParty: Brown\, Justice A.\nAUSA: Devney / Howard\nATTY: Courie / McDon
+ ald\n\nCase: 5:26-mj-01060-BM\nLocation: Courtroom\nDescription: Arraignme
  nt\nParty: Villalobos\, Samantha A.\nAUSA: Devney\nATTY: Courie\n\nCase: 5
  :26-mj-02515-BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Hoo
  d\, Gage A.\nAUSA: Emmi / Howard / Peterson\nATTY: McDonald\n\nCase: 5:25-
  mj-01957-BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Ryland\
- , Isabelle B.\nAUSA: Stark\nATTY: Courie / Murray\n\nCase: 5:26-mj-02476-B
- M\nLocation: Courtroom\nDescription: Arraignment\nParty: Veira\, Kaswayne 
- D.\nAUSA: Emmi / Howard / Peterson\nATTY: Murray\n\nCase: 5:26-mj-02508-BM
- \nLocation: Courtroom\nDescription: Arraignment\nParty: Maier\, Caden D.\n
- AUSA: Emmi / Howard / Peterson\nATTY: Bullard\n\nCase: 5:26-mj-01793-BM\nL
- ocation: Courtroom\nDescription: Arraignment\nParty: Pickett\, Bobby D.\nA
- USA: Duarte\nATTY: Crosby\n\nCase: 5:25-mj-01948-BM\nLocation: Courtroom\n
+ , Isabelle B.\nAUSA: Stark\nATTY: Courie / Murray\n\nCase: 5:26-mj-01793-B
+ M\nLocation: Courtroom\nDescription: Arraignment\nParty: Pickett\, Bobby D
+ .\nAUSA: Duarte\nATTY: Crosby\n\nCase: 5:26-mj-02508-BM\nLocation: Courtro
+ om\nDescription: Arraignment\nParty: Maier\, Caden D.\nAUSA: Emmi / Howard
+  / Peterson\nATTY: Bullard\n\nCase: 5:26-mj-02476-BM\nLocation: Courtroom\
+ nDescription: Arraignment\nParty: Veira\, Kaswayne D.\nAUSA: Emmi / Howard
+  / Peterson\nATTY: Murray\n\nCase: 5:25-mj-01948-BM\nLocation: Courtroom\n
  Description: Arraignment\nParty: Perry\, Jordan D.\nAUSA: Stark\nATTY: Ply
  ler\n\nCase: 5:26-mj-01475-BM\nLocation: Courtroom\nDescription: Arraignme
  nt\nParty: Lopez-Segura\, Yoshio E.\nAUSA: Duarte / Devney\nATTY: Plyler\n
  \nCase: 5:26-mj-02196-BM\nLocation: Courtroom\nDescription: Arraignment\nP
  arty: Cain\, Grayson E.\nAUSA: Howard\nATTY: Courie\n\nCase: 5:26-mj-01916
  -BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Wellington\, Mi
- chael I.\nAUSA: Devney / Duarte\nATTY: McDonald\n\nCase: 5:26-mj-01636-BM\
- nLocation: Courtroom\nDescription: Arraignment\nParty: Juskauskas\, Andrea
-  J.\nAUSA: Duarte / Devney\nATTY: McDonald / Bullard\n\nCase: 5:26-mj-0251
- 6-BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Gordon\, Mason
-  J.\nAUSA: Emmi / Howard / Peterson\nATTY: Crosby\n\nCase: 5:26-mj-01632-B
+ chael I.\nAUSA: Devney / Duarte\nATTY: McDonald\n\nCase: 5:26-mj-02516-BM\
+ nLocation: Courtroom\nDescription: Arraignment\nParty: Gordon\, Mason J.\n
+ AUSA: Emmi / Howard / Peterson\nATTY: Crosby\n\nCase: 5:26-mj-01636-BM\nLo
+ cation: Courtroom\nDescription: Arraignment\nParty: Juskauskas\, Andrea J.
+ \nAUSA: Duarte / Devney\nATTY: McDonald / Bullard\n\nCase: 5:26-mj-01632-B
  M\nLocation: Courtroom\nDescription: Arraignment\nParty: Hernandez\, Danie
  l J.\nAUSA: Devney / Duarte / Howard\nATTY: Crosby\n\nCase: 5:26-mj-01215-
  BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Elliot\, Adriana
@@ -3567,26 +3544,26 @@ DESCRIPTION:Case: 5:26-mj-01647-BM\nLocation: Courtroom\nDescription: Arrai
  room\nDescription: Arraignment\nParty: Golden\, Jeremy L.\nAUSA: Devney\nA
  TTY: Bullard\n\nCase: 5:26-mj-01209-BM\nLocation: Courtroom\nDescription: 
  Arraignment\nParty: McKinley\, Jairus Lenwood\nAUSA: Devney\nATTY: Murray\
- n\nCase: 5:26-mj-01233-BM\nLocation: Courtroom\nDescription: Arraignment\n
- Party: Burke\, Irelyn M.\nAUSA: Devney\nATTY: Plyler\n\nCase: 5:26-mj-0251
- 4-BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Walker\, Toni 
- M.\nAUSA: Emmi / Howard / Peterson\nATTY: McDonald\n\nCase: 5:26-mj-01652-
- BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Walowsky\, Zacha
- ry M.\nAUSA: Devney / Duarte\nATTY: Vidunas\n\nCase: 5:26-mj-02264-BM\nLoc
- ation: Courtroom\nDescription: Arraignment\nParty: Marsh\, Xavier M.\nAUSA
- : Howard\nATTY: Murray\n\nCase: 5:26-mj-01727-BM\nLocation: Courtroom\nDes
- cription: Arraignment\nParty: Bethea\, Latosha M.\nAUSA: Duarte\nATTY: Cro
- sby\n\nCase: 5:26-mj-01954-BM\nLocation: Courtroom\nDescription: Arraignme
- nt\nParty: Morse\, Richard M.\nATTY: Courie\n\nCase: 5:26-mj-01875-BM\nLoc
+ n\nCase: 5:26-mj-02264-BM\nLocation: Courtroom\nDescription: Arraignment\n
+ Party: Marsh\, Xavier M.\nAUSA: Howard\nATTY: Murray\n\nCase: 5:26-mj-0123
+ 3-BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Burke\, Irelyn
+  M.\nAUSA: Devney\nATTY: Plyler\n\nCase: 5:26-mj-01954-BM\nLocation: Court
+ room\nDescription: Arraignment\nParty: Morse\, Richard M.\nATTY: Courie\n\
+ nCase: 5:26-mj-02514-BM\nLocation: Courtroom\nDescription: Arraignment\nPa
+ rty: Walker\, Toni M.\nAUSA: Emmi / Howard / Peterson\nATTY: McDonald\n\nC
+ ase: 5:26-mj-01652-BM\nLocation: Courtroom\nDescription: Arraignment\nPart
+ y: Walowsky\, Zachary M.\nAUSA: Devney / Duarte\nATTY: Vidunas\n\nCase: 5:
+ 26-mj-01727-BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Beth
+ ea\, Latosha M.\nAUSA: Duarte\nATTY: Crosby\n\nCase: 5:26-mj-01875-BM\nLoc
  ation: Courtroom\nDescription: Arraignment\nParty: Porta\, Emma N.\nAUSA: 
- Devney / Duarte\nATTY: Courie\n\nCase: 5:26-mj-01794-BM\nLocation: Courtro
- om\nDescription: Arraignment\nParty: Hernandez Perez\, Zeleny R.\nAUSA: Du
- arte\nATTY: Courie\n\nCase: 5:26-mj-02200-BM\nLocation: Courtroom\nDescrip
- tion: Arraignment\nParty: Madala\, Davis R.\nAUSA: Howard\nATTY: Vidunas\n
- \nCase: 5:26-mj-01732-BM\nLocation: Courtroom\nDescription: Arraignment\nP
- arty: Wiek\, Mackenzie R.\nAUSA: Duarte\nATTY: Vidunas\n\nCase: 5:26-mj-02
- 486-BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Dietz\, Rile
- y R.\nAUSA: Emmi / Howard / Peterson\nATTY: Murray\n\nCase: 5:26-mj-01641-
+ Devney / Duarte\nATTY: Courie\n\nCase: 5:26-mj-01732-BM\nLocation: Courtro
+ om\nDescription: Arraignment\nParty: Wiek\, Mackenzie R.\nAUSA: Duarte\nAT
+ TY: Vidunas\n\nCase: 5:26-mj-01794-BM\nLocation: Courtroom\nDescription: A
+ rraignment\nParty: Hernandez Perez\, Zeleny R.\nAUSA: Duarte\nATTY: Courie
+ \n\nCase: 5:26-mj-02486-BM\nLocation: Courtroom\nDescription: Arraignment\
+ nParty: Dietz\, Riley R.\nAUSA: Emmi / Howard / Peterson\nATTY: Murray\n\n
+ Case: 5:26-mj-02200-BM\nLocation: Courtroom\nDescription: Arraignment\nPar
+ ty: Madala\, Davis R.\nAUSA: Howard\nATTY: Vidunas\n\nCase: 5:26-mj-01641-
  BM\nLocation: Courtroom\nDescription: Arraignment\nParty: Niemann\, Blaine
   S.\nAUSA: Devney / Duarte\nATTY: Courie\n\nCase: 5:26-mj-02198-BM\nLocati
  on: Courtroom\nDescription: Arraignment\nParty: Davis\, Tyrone Swan\nAUSA:
@@ -3616,27 +3593,27 @@ DESCRIPTION:Case: 5:26-mj-01647-BM\nLocation: Courtroom\nDescription: Arrai
 X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-01647-BM<br><b>Location:<
  /b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Seviera\
  , Noah<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> McDonald<br><br><b>
- Case:</b> 5:26-mj-02474-BM<br><b>Location:</b> Courtroom<br><b>Description
- :</b> Arraignment<br><b>Party:</b> Gomez\, Daniel<br><b>AUSA:</b> Emmi / H
- oward / Peterson<br><b>ATTY:</b> Bullard<br><br><b>Case:</b> 5:26-mj-01914
+ Case:</b> 5:24-mj-01598-BM<br><b>Location:</b> Courtroom<br><b>Description
+ :</b> Arraignment<br><b>Party:</b> Gonzalez-Gomez\, Robert (*Interpreter N
+ eeded)<br><b>AUSA:</b> Brickey<br><b>ATTY:</b> McDonald<br><br><b>Case:</b
+ > 5:26-mj-01914-BM<br><b>Location:</b> Courtroom<br><b>Description:</b> Ar
+ raignment<br><b>Party:</b> Williamson\, Leland<br><b>AUSA:</b> Devney / Du
+ arte<br><b>ATTY:</b> McDonald<br><br><b>Case:</b> 5:26-mj-02509-BM<br><b>L
+ ocation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b>
+  Ariza\, Humberto<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b>
+  McDonald<br><br><b>Case:</b> 5:26-mj-01913-BM<br><b>Location:</b> Courtro
+ om<br><b>Description:</b> Arraignment<br><b>Party:</b> Mckoy\, Samuel<br><
+ b>ATTY:</b> Plyler<br><br><b>Case:</b> 5:26-mj-02474-BM<br><b>Location:</b
+ > Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Gomez\, Da
+ niel<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Bullard<br><
+ br><b>Case:</b> 5:26-mj-01665-BM<br><b>Location:</b> Courtroom<br><b>Descr
+ iption:</b> Arraignment<br><b>Party:</b> Lloyd\, Deshon A.<br><b>AUSA:</b>
+  Devney / Duarte<br><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:25-mj-02090
  -BM<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b
- >Party:</b> Williamson\, Leland<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY
- :</b> McDonald<br><br><b>Case:</b> 5:24-mj-01598-BM<br><b>Location:</b> Co
- urtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Gonzalez-Gomez
- \, Robert (*Interpreter Needed)<br><b>AUSA:</b> Brickey<br><b>ATTY:</b> Mc
- Donald<br><br><b>Case:</b> 5:26-mj-01913-BM<br><b>Location:</b> Courtroom<
- br><b>Description:</b> Arraignment<br><b>Party:</b> Mckoy\, Samuel<br><b>A
- TTY:</b> Plyler<br><br><b>Case:</b> 5:26-mj-02509-BM<br><b>Location:</b> C
- ourtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Ariza\, Humbe
- rto<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> McDonald<br><
- br><b>Case:</b> 5:26-mj-01490-BM<br><b>Location:</b> Courtroom<br><b>Descr
- iption:</b> Arraignment<br><b>Party:</b> Brown\, Justice A.<br><b>AUSA:</b
- > Devney / Howard<br><b>ATTY:</b> Courie / McDonald<br><br><b>Case:</b> 5:
- 26-mj-01665-BM<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraig
- nment<br><b>Party:</b> Lloyd\, Deshon A.<br><b>AUSA:</b> Devney / Duarte<b
- r><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:25-mj-02090-BM<br><b>Location
- :</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Brown\
- , Justice A.<br><b>AUSA:</b> Duarte / Howard<br><b>ATTY:</b> Courie<br><br
+ >Party:</b> Brown\, Justice A.<br><b>AUSA:</b> Duarte / Howard<br><b>ATTY:
+ </b> Courie<br><br><b>Case:</b> 5:26-mj-01490-BM<br><b>Location:</b> Court
+ room<br><b>Description:</b> Arraignment<br><b>Party:</b> Brown\, Justice A
+ .<br><b>AUSA:</b> Devney / Howard<br><b>ATTY:</b> Courie / McDonald<br><br
  ><b>Case:</b> 5:26-mj-01060-BM<br><b>Location:</b> Courtroom<br><b>Descrip
  tion:</b> Arraignment<br><b>Party:</b> Villalobos\, Samantha A.<br><b>AUSA
  :</b> Devney<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02515-BM<b
@@ -3645,14 +3622,14 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-01647-BM<br><b>Location:<
  </b> McDonald<br><br><b>Case:</b> 5:25-mj-01957-BM<br><b>Location:</b> Cou
  rtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Ryland\, Isabel
  le B.<br><b>AUSA:</b> Stark<br><b>ATTY:</b> Courie / Murray<br><br><b>Case
- :</b> 5:26-mj-02476-BM<br><b>Location:</b> Courtroom<br><b>Description:</b
- > Arraignment<br><b>Party:</b> Veira\, Kaswayne D.<br><b>AUSA:</b> Emmi / 
- Howard / Peterson<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02508
- -BM<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b
- >Party:</b> Maier\, Caden D.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><
- b>ATTY:</b> Bullard<br><br><b>Case:</b> 5:26-mj-01793-BM<br><b>Location:</
- b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Pickett\,
-  Bobby D.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Crosby<br><br><b>Case:</b
+ :</b> 5:26-mj-01793-BM<br><b>Location:</b> Courtroom<br><b>Description:</b
+ > Arraignment<br><b>Party:</b> Pickett\, Bobby D.<br><b>AUSA:</b> Duarte<b
+ r><b>ATTY:</b> Crosby<br><br><b>Case:</b> 5:26-mj-02508-BM<br><b>Location:
+ </b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Maier\,
+  Caden D.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Bullard
+ <br><br><b>Case:</b> 5:26-mj-02476-BM<br><b>Location:</b> Courtroom<br><b>
+ Description:</b> Arraignment<br><b>Party:</b> Veira\, Kaswayne D.<br><b>AU
+ SA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Murray<br><br><b>Case:</b
  > 5:25-mj-01948-BM<br><b>Location:</b> Courtroom<br><b>Description:</b> Ar
  raignment<br><b>Party:</b> Perry\, Jordan D.<br><b>AUSA:</b> Stark<br><b>A
  TTY:</b> Plyler<br><br><b>Case:</b> 5:26-mj-01475-BM<br><b>Location:</b> C
@@ -3663,12 +3640,12 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-01647-BM<br><b>Location:<
  ward<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-01916-BM<br><b>Loc
  ation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> W
  ellington\, Michael I.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> McD
- onald<br><br><b>Case:</b> 5:26-mj-01636-BM<br><b>Location:</b> Courtroom<b
- r><b>Description:</b> Arraignment<br><b>Party:</b> Juskauskas\, Andrea J.<
- br><b>AUSA:</b> Duarte / Devney<br><b>ATTY:</b> McDonald / Bullard<br><br>
- <b>Case:</b> 5:26-mj-02516-BM<br><b>Location:</b> Courtroom<br><b>Descript
- ion:</b> Arraignment<br><b>Party:</b> Gordon\, Mason J.<br><b>AUSA:</b> Em
- mi / Howard / Peterson<br><b>ATTY:</b> Crosby<br><br><b>Case:</b> 5:26-mj-
+ onald<br><br><b>Case:</b> 5:26-mj-02516-BM<br><b>Location:</b> Courtroom<b
+ r><b>Description:</b> Arraignment<br><b>Party:</b> Gordon\, Mason J.<br><b
+ >AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Crosby<br><br><b>Case:
+ </b> 5:26-mj-01636-BM<br><b>Location:</b> Courtroom<br><b>Description:</b>
+  Arraignment<br><b>Party:</b> Juskauskas\, Andrea J.<br><b>AUSA:</b> Duart
+ e / Devney<br><b>ATTY:</b> McDonald / Bullard<br><br><b>Case:</b> 5:26-mj-
  01632-BM<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<
  br><b>Party:</b> Hernandez\, Daniel J.<br><b>AUSA:</b> Devney / Duarte / H
  oward<br><b>ATTY:</b> Crosby<br><br><b>Case:</b> 5:26-mj-01215-BM<br><b>Lo
@@ -3679,34 +3656,34 @@ X-ALT-DESC;FMTTYPE=text/html:<b>Case:</b> 5:26-mj-01647-BM<br><b>Location:<
  vney<br><b>ATTY:</b> Bullard<br><br><b>Case:</b> 5:26-mj-01209-BM<br><b>Lo
  cation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> 
  McKinley\, Jairus Lenwood<br><b>AUSA:</b> Devney<br><b>ATTY:</b> Murray<br
- ><br><b>Case:</b> 5:26-mj-01233-BM<br><b>Location:</b> Courtroom<br><b>Des
- cription:</b> Arraignment<br><b>Party:</b> Burke\, Irelyn M.<br><b>AUSA:</
- b> Devney<br><b>ATTY:</b> Plyler<br><br><b>Case:</b> 5:26-mj-02514-BM<br><
+ ><br><b>Case:</b> 5:26-mj-02264-BM<br><b>Location:</b> Courtroom<br><b>Des
+ cription:</b> Arraignment<br><b>Party:</b> Marsh\, Xavier M.<br><b>AUSA:</
+ b> Howard<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-01233-BM<br><
  b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:<
- /b> Walker\, Toni M.<br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:<
- /b> McDonald<br><br><b>Case:</b> 5:26-mj-01652-BM<br><b>Location:</b> Cour
- troom<br><b>Description:</b> Arraignment<br><b>Party:</b> Walowsky\, Zacha
- ry M.<br><b>AUSA:</b> Devney / Duarte<br><b>ATTY:</b> Vidunas<br><br><b>Ca
- se:</b> 5:26-mj-02264-BM<br><b>Location:</b> Courtroom<br><b>Description:<
- /b> Arraignment<br><b>Party:</b> Marsh\, Xavier M.<br><b>AUSA:</b> Howard<
- br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-01727-BM<br><b>Location
- :</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> Bethea
- \, Latosha M.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Crosby<br><br><b>Case
- :</b> 5:26-mj-01954-BM<br><b>Location:</b> Courtroom<br><b>Description:</b
- > Arraignment<br><b>Party:</b> Morse\, Richard M.<br><b>ATTY:</b> Courie<b
+ /b> Burke\, Irelyn M.<br><b>AUSA:</b> Devney<br><b>ATTY:</b> Plyler<br><br
+ ><b>Case:</b> 5:26-mj-01954-BM<br><b>Location:</b> Courtroom<br><b>Descrip
+ tion:</b> Arraignment<br><b>Party:</b> Morse\, Richard M.<br><b>ATTY:</b> 
+ Courie<br><br><b>Case:</b> 5:26-mj-02514-BM<br><b>Location:</b> Courtroom<
+ br><b>Description:</b> Arraignment<br><b>Party:</b> Walker\, Toni M.<br><b
+ >AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> McDonald<br><br><b>Cas
+ e:</b> 5:26-mj-01652-BM<br><b>Location:</b> Courtroom<br><b>Description:</
+ b> Arraignment<br><b>Party:</b> Walowsky\, Zachary M.<br><b>AUSA:</b> Devn
+ ey / Duarte<br><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:26-mj-01727-BM<b
+ r><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Part
+ y:</b> Bethea\, Latosha M.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Crosby<b
  r><br><b>Case:</b> 5:26-mj-01875-BM<br><b>Location:</b> Courtroom<br><b>De
  scription:</b> Arraignment<br><b>Party:</b> Porta\, Emma N.<br><b>AUSA:</b
- > Devney / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-01794
+ > Devney / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-01732
  -BM<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignment<br><b
- >Party:</b> Hernandez Perez\, Zeleny R.<br><b>AUSA:</b> Duarte<br><b>ATTY:
- </b> Courie<br><br><b>Case:</b> 5:26-mj-02200-BM<br><b>Location:</b> Court
- room<br><b>Description:</b> Arraignment<br><b>Party:</b> Madala\, Davis R.
- <br><b>AUSA:</b> Howard<br><b>ATTY:</b> Vidunas<br><br><b>Case:</b> 5:26-m
- j-01732-BM<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignmen
- t<br><b>Party:</b> Wiek\, Mackenzie R.<br><b>AUSA:</b> Duarte<br><b>ATTY:<
- /b> Vidunas<br><br><b>Case:</b> 5:26-mj-02486-BM<br><b>Location:</b> Court
- room<br><b>Description:</b> Arraignment<br><b>Party:</b> Dietz\, Riley R.<
- br><b>AUSA:</b> Emmi / Howard / Peterson<br><b>ATTY:</b> Murray<br><br><b>
+ >Party:</b> Wiek\, Mackenzie R.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Vid
+ unas<br><br><b>Case:</b> 5:26-mj-01794-BM<br><b>Location:</b> Courtroom<br
+ ><b>Description:</b> Arraignment<br><b>Party:</b> Hernandez Perez\, Zeleny
+  R.<br><b>AUSA:</b> Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26
+ -mj-02486-BM<br><b>Location:</b> Courtroom<br><b>Description:</b> Arraignm
+ ent<br><b>Party:</b> Dietz\, Riley R.<br><b>AUSA:</b> Emmi / Howard / Pete
+ rson<br><b>ATTY:</b> Murray<br><br><b>Case:</b> 5:26-mj-02200-BM<br><b>Loc
+ ation:</b> Courtroom<br><b>Description:</b> Arraignment<br><b>Party:</b> M
+ adala\, Davis R.<br><b>AUSA:</b> Howard<br><b>ATTY:</b> Vidunas<br><br><b>
  Case:</b> 5:26-mj-01641-BM<br><b>Location:</b> Courtroom<br><b>Description
  :</b> Arraignment<br><b>Party:</b> Niemann\, Blaine S.<br><b>AUSA:</b> Dev
  ney / Duarte<br><b>ATTY:</b> Courie<br><br><b>Case:</b> 5:26-mj-02198-BM<b
